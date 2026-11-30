@@ -1,8 +1,8 @@
 ---
-title: "The Connected Experience"
+title: "The ConnectEd Experience"
 description: "A 5–6 month experience combining relationship workshops, three introductory dates, real-world dating practice, weekly professional coaching, and community in Bellevue."
 kicker: "How It Works"
-section_heading: "The Connected Experience"
+section_heading: "The ConnectEd Experience"
 section_intro: "Learn new relationship skills, meet potential practice partners, and put your learning into action with professional guidance. The experience takes approximately 5–6 months, in person in Bellevue, serving the Seattle/Eastside area."
 timeline_heading: "Your experience, step by step"
 # Rendered as a responsive timeline, with the same steps as the detailed sections.
@@ -17,7 +17,7 @@ timeline_steps:
     body: "Continued social opportunities and access to our graduate community."
 # Extra buttons at the foot of the page. The scheduling button above them comes from contact.md.
 actions:
-  - label: "Questions about Connected"
+  - label: "Questions about ConnectEd"
     url: "/faq"
 phases:
   - num: "01"
@@ -64,18 +64,18 @@ phases:
       - "Guided reflection and feedback introduced with care"
       - "Support with communication, boundaries, disagreements, and repair"
     list_footnote_style: "box"
-    list_footnote: "What might a week at Connected look like?\n\nYou and your practice partner might choose a movie, make dinner together, or join friends for an evening out. Deciding what to do, sharing the planning, and spending time together all offer opportunities to practice expressing preferences, communicating boundaries, and navigating differences.\n\nIn coaching, you reflect on the experience and choose what to practice next. We recommend at least two hours of paired practice per week, with the timing arranged together."
+    list_footnote: "What might a week at ConnectEd look like?\n\nYou and your practice partner might choose a movie, make dinner together, or join friends for an evening out. Deciding what to do, sharing the planning, and spending time together all offer opportunities to practice expressing preferences, communicating boundaries, and navigating differences.\n\nIn coaching, you reflect on the experience and choose what to practice next. We recommend at least two hours of paired practice per week, with the timing arranged together."
   - num: "04"
     heading: "Stay Connected"
     body: "Continued social opportunities and access to our graduate community."
     image: "/images/journey-social-bowling.png"
     image_alt: "A relaxed group social outing"
     detail:
-      - "After the program, stay connected through the Connected Social Club, a community for graduates who share the experience and language of learning relationship skills."
+      - "After the program, stay connected through the ConnectEd Social Club, a community for graduates who share the experience and language of learning relationship skills."
       - "Join optional ticketed social events based on your interests and availability. Graduation is a beginning for putting your learning into everyday relationships, with opportunities to remain part of the community."
 value_heading: "What your investment includes"
 benefit_heading: "Have Perks at Work through your employer?"
-benefit_body: "Connected offers a program discount through Perks at Work. Log in to your account and search ConnectEd to view your offer. You can also ask us about the discount during your free introductory conversation."
+benefit_body: "ConnectEd offers a program discount through Perks at Work. Log in to your account and search ConnectEd to view your offer. You can also ask us about the discount during your free introductory conversation."
 value_intro: "The Cohort 1 investment is $6,000 for the approximately 5–6 month experience: three workshops and social experiences, three introductory dates, practice partner selection, and approximately three months of guided practice with weekly professional coaching. Graduates can attend optional ticketed Social Club events."
 value_note: "Cohort 1 begins January 2027, for heterosexual adults ages 26 and up. Ask us about the schedule and group fit during your free introductory conversation."
 ---

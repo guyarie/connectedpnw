@@ -2,7 +2,7 @@
 title: "Why First Dates Feel Like a Test, and How to Take Some of the Pressure Off"
 description: "First dates can feel like high-stakes evaluations. Shifting from performance to curiosity and mutuality can make room for more authentic connection."
 date: 2026-07-11
-author: "Connected PNW"
+author: "ConnectEd PNW"
 draft: false
 ---
 
@@ -99,7 +99,7 @@ That's enough.
 
 ## Dating Skills Need Somewhere to Be Practiced
 
-This is one of the ideas behind Connected.
+This is one of the ideas behind ConnectEd.
 
 Most adults are expected to learn dating through actual dates, where the stakes can feel high and useful feedback is almost nonexistent.
 

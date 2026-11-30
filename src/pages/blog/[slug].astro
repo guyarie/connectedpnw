@@ -23,11 +23,11 @@ const jsonLd = {
   description,
   datePublished: date.toISOString(),
   author: { '@type': 'Person', name: author },
-  publisher: { '@type': 'Organization', name: 'Connected PNW' },
+  publisher: { '@type': 'Organization', name: 'ConnectEd PNW' },
 };
 ---
 
-<Base title={`${title} — Connected PNW Blog`} description={description} ogImage={image} ogType="article">
+<Base title={`${title} — ConnectEd PNW Blog`} description={description} ogImage={image} ogType="article">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
   <div class="page-hero blog-hero">

@@ -1,11 +1,11 @@
 ---
 title: "Meet the Founders + Other Singles"
-description: "A free singles evening with Connected PNW at Bellevue Brewing Company on Wednesday, November 4, 2026, 7–8:30 pm. Register to join us."
+description: "A free singles evening with ConnectEd PNW at Bellevue Brewing Company on Wednesday, November 4, 2026, 7–8:30 pm. Register to join us."
 kicker: "Singles event · Wednesday, November 4, 2026 · Bellevue"
 section_heading: "An evening for meaningful connections"
-section_intro: "Meet Miri and Nina, the founders of Connected PNW, and connect with other singles over a relaxed evening at Bellevue Brewing Company. Enjoy real conversations, learn about Connected and our community, and meet people who are interested in meaningful connections. Come solo or bring a single friend!"
+section_intro: "Meet Miri and Nina, the founders of ConnectEd PNW, and connect with other singles over a relaxed evening at Bellevue Brewing Company. Enjoy real conversations, learn about ConnectEd and our community, and meet people who are interested in meaningful connections. Come solo or bring a single friend!"
 hero_image: "/images/meet-founders-november-4-portrait.jpg"
-hero_image_alt: "Connected Meet the Founders and Other Singles, November 4, 7–8:30 pm at Bellevue Brewing Company. Free event."
+hero_image_alt: "ConnectEd Meet the Founders and Other Singles, November 4, 7–8:30 pm at Bellevue Brewing Company. Free event."
 rsvp_details:
   - strong: "When"
     text: "Wednesday, November 4, 2026 · 7:00–8:30 pm Pacific"

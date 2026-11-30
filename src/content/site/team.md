@@ -1,10 +1,10 @@
 ---
 title: "Meet the Founders"
-description: "Connected was created by Miri Arie, PhD, CGP, and Nina Helms, MA, LMHC, as a bridge between understanding dating and actually practising it."
+description: "ConnectEd was created by Miri Arie, PhD, CGP, and Nina Helms, MA, LMHC, as a bridge between understanding dating and actually practising it."
 section_heading: "Meet the Founders"
 founders_narrative:
-  - "Connected was created by Miri Arie, PhD, CGP, and Nina Helms, MA, LMHC, after years of hearing clients describe the pressure, uncertainty, and disappointment they experienced during first dates and the early stages of dating. Many understood what they wanted to do differently, but found it much harder to put that understanding into practice when the stakes felt real."
-  - "Miri and Nina created Connected as a bridge between understanding and experience: a guided, non-clinical program where adults can learn, practice, receive thoughtful feedback, and connect alongside others."
+  - "ConnectEd was created by Miri Arie, PhD, CGP, and Nina Helms, MA, LMHC, after years of hearing clients describe the pressure, uncertainty, and disappointment they experienced during first dates and the early stages of dating. Many understood what they wanted to do differently, but found it much harder to put that understanding into practice when the stakes felt real."
+  - "Miri and Nina created ConnectEd as a bridge between understanding and experience: a guided, non-clinical program where adults can learn, practice, receive thoughtful feedback, and connect alongside others."
 
 # Short bios. The previous long-form bios (professional background,
 # philosophy, personal sections) are preserved in git history if needed.
@@ -21,7 +21,7 @@ founders:
 # Closing call-to-action band at the foot of the Founders page.
 cta_heading: "Meet us for a conversation"
 
-cta_body: "You don’t need to decide whether to join before we talk. Meet one of us for a free, informal 20-minute Zoom conversation about what you’re looking for and how Connected works. No preparation or obligation."
+cta_body: "You don’t need to decide whether to join before we talk. Meet one of us for a free, informal 20-minute Zoom conversation about what you’re looking for and how ConnectEd works. No preparation or obligation."
 
 cta_label: "Schedule a Free Introductory Conversation"
 

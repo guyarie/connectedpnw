@@ -2,7 +2,7 @@
 title: "Why Getting a First Date Isn’t the Same as Building a Connection"
 description: "Getting a first date and building a connection are different things."
 date: 2026-09-21
-author: "Connected PNW"
+author: "ConnectEd PNW"
 draft: false
 ---
 
@@ -86,7 +86,7 @@ Dating involves both agency and mutuality. The goal isn’t to convince someone 
 
 ## Some Things Can Only Be Practiced Over Time
 
-This is one reason Connected goes beyond practicing first meetings.
+This is one reason ConnectEd goes beyond practicing first meetings.
 
 Participants initially meet several potential practice partners. After choosing someone they would like to continue with, they move into a longer period of paired practice supported by coaching.
 

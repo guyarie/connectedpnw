@@ -2,7 +2,7 @@
 title: "What Does \"Practice Dating\" Actually Mean?"
 description: "Practice dating isn't role-play or a script—it's real interactions in a context built for noticing, feedback, and trying again."
 date: 2026-09-21
-author: "Connected PNW"
+author: "ConnectEd PNW"
 tags:
   - "Dating skills"
   - "Guided practice"
@@ -23,7 +23,7 @@ What if there were actually room to **practice?**
 
 ## Practice Doesn't Mean Pretending
 
-When we talk about "practice dating" at Connected, we don't mean role-playing a date or rehearsing the right things to say.
+When we talk about "practice dating" at ConnectEd, we don't mean role-playing a date or rehearsing the right things to say.
 
 The interactions are real.
 
@@ -67,7 +67,7 @@ Practice gives us an opportunity to replace some of that guessing with **curiosi
 
 ## What Are You Actually Practicing?
 
-There isn't one correct way to date, and Connected isn't designed to teach people a dating script.
+There isn't one correct way to date, and ConnectEd isn't designed to teach people a dating script.
 
 Instead, practice might involve noticing things like:
 
@@ -119,9 +119,9 @@ Sometimes it comes from something being uncomfortable.
 
 Both can be valuable.
 
-## What Practice Looks Like at Connected
+## What Practice Looks Like at ConnectEd
 
-Connected begins with workshops and social experiences where participants get to know one another while exploring some of these ideas together.
+ConnectEd begins with workshops and social experiences where participants get to know one another while exploring some of these ideas together.
 
 Then participants have a series of initial meetings with potential practice partners.
 
@@ -147,7 +147,7 @@ You might try something and discover it doesn't work for you. You might receive 
 
 The goal isn't perfect dating.
 
-And Connected doesn't promise that every interaction will go well or that you'll find a romantic partner through the program.
+And ConnectEd doesn't promise that every interaction will go well or that you'll find a romantic partner through the program.
 
 The goal is to have a place where mistakes don't automatically mean failure.
 
@@ -157,7 +157,7 @@ They can become **information**.
 
 Every date you've ever been on has taught you something, whether you realized it at the time or not.
 
-Connected makes that learning more intentional.
+ConnectEd makes that learning more intentional.
 
 You still have to take risks.
 

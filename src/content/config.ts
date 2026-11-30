@@ -205,7 +205,7 @@ const posts = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.date(),
-    author: z.string().default('Connected PNW'),
+    author: z.string().default('ConnectEd PNW'),
     image: z.string().optional(),
     tags: z.array(z.string()).optional(),
     draft: z.boolean().default(false),

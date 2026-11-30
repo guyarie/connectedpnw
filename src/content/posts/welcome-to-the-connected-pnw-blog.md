@@ -1,8 +1,8 @@
 ---
-title: "Welcome to the Connected PNW Blog"
+title: "Welcome to the ConnectEd PNW Blog"
 description: "Why we're writing about dating and relational skills, and what to expect here."
 date: 2026-07-06
-author: "Connected PNW"
+author: "ConnectEd PNW"
 draft: true
 ---
 

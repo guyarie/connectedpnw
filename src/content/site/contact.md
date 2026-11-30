@@ -1,13 +1,13 @@
 ---
 title: "Schedule a Free Introductory Conversation"
 
-description: "Meet a Connected founder for a free, informal 20-minute Zoom conversation. Choose a time directly, with no obligation to join."
+description: "Meet a ConnectEd founder for a free, informal 20-minute Zoom conversation. Choose a time directly, with no obligation to join."
 
 kicker: "Free • 20 minutes • Zoom"
 
 section_heading: "Let’s get to know each other"
 
-section_intro: "Wondering whether Connected is right for you? Meet Miri or Nina for a free, informal 20-minute Zoom conversation. We’ll hear what you’re hoping for, explain the experience, and answer your questions. No preparation or obligation to join."
+section_intro: "Wondering whether ConnectEd is right for you? Meet Miri or Nina for a free, informal 20-minute Zoom conversation. We’ll hear what you’re hoping for, explain the experience, and answer your questions. No preparation or obligation to join."
 
 contact_note: "We’ll use your information to respond to your question. Optional email updates require your consent."
 
@@ -18,13 +18,13 @@ contact_phone: "(360) 797-5175"
 tiktok_url: "https://www.tiktok.com/@connectedpnw"
 instagram_url: "https://www.instagram.com/pnw.connected"
 facebook_url: "https://www.facebook.com/people/Connected-PNW/61590472781029/"
-contact_program_details: "Connected is an in-person, guided, experiential and non-clinical relationship-skills program in Bellevue, serving the Seattle/Eastside area. Cohort 1 begins January 2027 and is for heterosexual adults ages 26 and up. Group fit is informed by life stage, dating experience, and goals."
-contact_commitment: "The Connected experience lasts 5–6 months."
+contact_program_details: "ConnectEd is an in-person, guided, experiential and non-clinical relationship-skills program in Bellevue, serving the Seattle/Eastside area. Cohort 1 begins January 2027 and is for heterosexual adults ages 26 and up. Group fit is informed by life stage, dating experience, and goals."
+contact_commitment: "The ConnectEd experience lasts 5–6 months."
 contact_button_label: "Send a question"
 
 contact_sending_label: "Sending…"
 contact_error_message: "Something went wrong — please try again."
-contact_subject: "Website question — Connected PNW"
+contact_subject: "Website question — ConnectEd PNW"
 
 cta_label: "Schedule a Free Introductory Conversation"
 
@@ -41,5 +41,5 @@ form_phone_label: "Phone number (optional)"
 form_message_label: "Your question"
 form_intro: "Send a note to Miri and Nina. Only your first name, email, and question are required."
 contact_success_message: "Thank you. Your question has been sent to Miri and Nina."
-marketing_consent_label: "Yes, I’d also like email updates about Connected programs and events."
+marketing_consent_label: "Yes, I’d also like email updates about ConnectEd programs and events."
 ---
