@@ -136,6 +136,8 @@ const site = defineCollection({
     contact_success_message: z.string().optional(),
     marketing_consent_label: z.string().optional(),
     value_heading: z.string().optional(),
+    benefit_heading: z.string().optional(),
+    benefit_body: z.string().optional(),
     value_intro: z.string().optional(),
     value_note: z.string().optional(),
     // Contact

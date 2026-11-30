@@ -37,7 +37,7 @@ npm run preview  # preview dist/ locally
 
 ## Content files (`src/content/site/`)
 - `home.md` — hero, audience split, feature rules, closing CTA band
-- `how.md` — the four program phases (plus `timeline_steps`, kept in the same order, and the `value_*` price section); the short form of each phase also renders on the home page
+- `how.md` — the four program phases (plus `timeline_steps`, kept in the same order, the `value_*` price section, and the `benefit_*` Perks at Work note inside it); the short form of each phase also renders on the home page
 - `team.md` — Founders page: intro narrative, short bios, "How We Hold the Space" values
 - `faq.md` — FAQ items
 - `contact.md` — booking/question page, the TidyCal booking URL (`contact_redirect_url`) and the shared scheduling button label (`cta_label`), Formspree/MailerLite action URLs

@@ -472,7 +472,15 @@ section { padding: clamp(3.5rem, 7vw, 6rem) 0; }
   align-items: center;
 }
 
-.hero h1 { max-width: 16ch; }
+.hero h1 {
+  font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.5rem);
+  line-height: 1.15;
+  max-width: 24ch;
+}
+.hero .lead {
+  font-size: var(--text-base);
+  line-height: 1.65;
+}
 .hero-note { font-size: var(--text-sm); max-width: 34rem; margin-top: var(--space-6); }
 
 /* ── FAQ ── */
@@ -1155,6 +1163,7 @@ footer {
 .program-steps p { margin-bottom:0; }
 .program-steps a { text-decoration:underline; text-underline-offset:0.2em; }
 .program-value { margin-top:var(--space-10); }
+.program-benefit { margin-top:var(--space-6); padding-top:var(--space-6); border-top:1px solid var(--color-border); }
 .optional-question { margin-top:var(--space-8); }
 .optional-question summary { cursor:pointer; font-weight:700; padding:var(--space-4) 0; }
 .optional-question .panel { margin-top:var(--space-4); }
