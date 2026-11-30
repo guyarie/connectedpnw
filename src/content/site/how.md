@@ -15,10 +15,8 @@ timeline_steps:
     body: "Approximately three months of real-world dating practice with weekly professional coaching."
   - heading: "Stay Connected"
     body: "Continued social opportunities and access to our graduate community."
+# Extra buttons at the foot of the page. The scheduling button above them comes from contact.md.
 actions:
-  - label: "Schedule a Free Introductory Conversation"
-    url: "https://tidycal.com/team/connectedpnw/intro-call"
-    style: "primary"
   - label: "Questions about Connected"
     url: "/faq"
 phases:
@@ -65,6 +63,7 @@ phases:
       - "Alternating weeks of separate individual coaching and joint “couple coaching”"
       - "Guided reflection and feedback introduced with care"
       - "Support with communication, boundaries, disagreements, and repair"
+    list_footnote_style: "box"
     list_footnote: "What might a week at Connected look like?\n\nYou and your practice partner might choose a movie, make dinner together, or join friends for an evening out. Deciding what to do, sharing the planning, and spending time together all offer opportunities to practice expressing preferences, communicating boundaries, and navigating differences.\n\nIn coaching, you reflect on the experience and choose what to practice next. We recommend at least two hours of paired practice per week, with the timing arranged together."
   - num: "04"
     heading: "Stay Connected"

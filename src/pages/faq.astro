@@ -50,7 +50,7 @@ const categories = [...new Set((f.faqs ?? []).map(item => item.category ?? ''))]
       <div class="program-value"><IntroCall /></div>
       {f.actions && (
         <div class="actions" style="margin-top:var(--space-10);">
-          {f.actions.filter((a) => a.style !== 'primary').map((a) => (
+          {f.actions.map((a) => (
             <a class={`btn btn-${a.style ?? 'secondary'}`} href={a.url}>{a.label}</a>
           ))}
         </div>

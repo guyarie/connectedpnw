@@ -24,7 +24,7 @@ const c = contact.data;
       <div id="schedule" class="cta-band">
         <a class="btn btn-primary" href={c.contact_redirect_url}>{c.cta_label}</a>
         <p class="call-note">{c.scheduling_note}</p>
-        <p>{c.scheduling_fallback} <a href={`tel:${c.contact_phone?.replace(/[^\d+]/g, '')}`}>{c.contact_phone}</a></p>
+        {c.contact_phone ? <p>{c.scheduling_fallback} <a href={`tel:${c.contact_phone.replace(/[^\d+]/g, '')}`}>{c.contact_phone}</a></p> : c.scheduling_fallback_no_phone && <p>{c.scheduling_fallback_no_phone}</p>}
         <a class="btn btn-secondary" href="/events">{c.events_cta_label}</a>
       </div>
       {c.contact_program_details && <p>{c.contact_program_details}</p>}

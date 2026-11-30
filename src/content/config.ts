@@ -24,6 +24,8 @@ const phase = z.object({
   list_heading: z.string().optional(),
   list: z.array(z.string()).optional(),
   list_footnote: z.string().optional(),
+  // "box" shows the footnote as a boxed aside beside the image.
+  list_footnote_style: z.enum(["box"]).optional(),
 });
 // A button. `style` defaults to secondary.
 const action = z.object({
@@ -124,6 +126,7 @@ const site = defineCollection({
     // Scheduling and optional questions
     scheduling_note: z.string().optional(),
     scheduling_fallback: z.string().optional(),
+    scheduling_fallback_no_phone: z.string().optional(),
     events_cta_label: z.string().optional(),
     form_heading: z.string().optional(),
     form_last_name_label: z.string().optional(),

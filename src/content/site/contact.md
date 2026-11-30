@@ -32,6 +32,8 @@ contact_nav_label: "Schedule a Free Introductory Conversation"
 
 scheduling_note: "Choose a time directly in our calendar. You don’t need to complete the form below to schedule."
 scheduling_fallback: "Can’t find a time that works? Send us a question below or call us."
+# Shown instead of the line above when contact_phone is blank.
+scheduling_fallback_no_phone: "Can’t find a time that works? Send us a question below."
 events_cta_label: "Meet us at an upcoming event"
 form_heading: "Prefer to ask a question first?"
 form_last_name_label: "Last name (optional)"

@@ -3,11 +3,8 @@ title: "Questions About Connected"
 description: "Common questions about Connected: what it is, what paired practice means, how long the program runs, and how groups are organized."
 kicker: "FAQ"
 section_heading: "Questions About Connected"
-# Buttons shown under the questions.
+# Extra buttons shown under the questions. The scheduling button above them comes from contact.md.
 actions:
-  - label: "Schedule a Free Introductory Conversation"
-    url: "https://tidycal.com/team/connectedpnw/intro-call"
-    style: "primary"
   - label: "See how it works"
     url: "/how-it-works"
 faqs:
@@ -40,7 +37,7 @@ faqs:
     answer: "The experience takes approximately 5–6 months. Begin with three relationship workshops and social experiences over approximately six weeks, then meet potential practice partners through three introductory dates and mutual partner selection. Continue with approximately three months of real-world dating practice and weekly professional coaching. After graduation, you can stay involved through optional ticketed community events."
   - category: "General questions"
     question: "How are groups and practice pairs organized?"
-    answer: "The first cohort is designed for heterosexual participants. Men and women learn in parallel groups and meet during Social Nights. Grouping and pairings are informed by the intake conversation, goals, participant preferences, age range, life stage, and overall fit."
+    answer: "The first cohort is designed for heterosexual participants. Men and women learn in parallel groups and meet during Social Nights. Groups are informed by goals, age range, life stage, and overall fit. Practice partnerships are chosen by mutual selection after three introductory dates."
   - category: "General questions"
     question: "What age range is Connected designed for?"
     answer: "Connected is for adults ages 26 and up. Participants may be organized into groups based on age, life stage, dating experience, and overall group fit."
