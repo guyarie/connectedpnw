@@ -4,6 +4,7 @@ import Banner from '../components/Banner.astro';
 import ImageSlot from '../components/ImageSlot.astro';
 import { getEntry } from 'astro:content';
 
+const contact = await getEntry('site', 'contact');
 const home = await getEntry('site', 'home');
 const how  = await getEntry('site', 'how');
 
@@ -122,6 +123,31 @@ const phases = how.data.phases ?? [];
     </section>
   )}
 
+  {h.founder_intro_heading && (
+    <section id="meet-founders" aria-labelledby="founder-intro-heading">
+      <div class="container">
+        <div class="page-intro is-wide">
+          <h2 id="founder-intro-heading">{h.founder_intro_heading}</h2>
+          {h.founder_intro_paragraphs?.map(paragraph => <p>{paragraph}</p>)}
+          {h.founder_intro_link_label && <a class="btn btn-secondary" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
+        </div>
+        <div class={`founder-intro-media${h.founder_intro_image && h.founder_intro_video_url ? ' has-video' : ''}`}>
+        {h.founder_intro_image && (
+          <figure class="founder-intro-photo">
+            <a href={h.founder_intro_link_url}><img src={h.founder_intro_image} alt={h.founder_intro_image_alt} loading="lazy" /></a>
+          </figure>
+        )}
+        {h.founder_intro_video_url && (
+          <figure class="founder-intro-film">
+            <video controls playsinline preload="none" class="founder-intro-video" src={h.founder_intro_video_url} poster={h.founder_intro_video_poster} aria-label={h.founder_intro_video_caption} />
+            {h.founder_intro_video_caption && <figcaption>{h.founder_intro_video_caption}</figcaption>}
+          </figure>
+        )}
+        </div>
+      </div>
+    </section>
+  )}
+
   <!-- ── The Connected Experience ── -->
   {phases.length > 0 && (
     <section id="experience">
@@ -155,31 +181,6 @@ const phases = how.data.phases ?? [];
     </section>
   )}
 
-  {h.founder_intro_heading && (
-    <section id="meet-founders" aria-labelledby="founder-intro-heading">
-      <div class="container">
-        <div class="page-intro is-wide">
-          <h2 id="founder-intro-heading">{h.founder_intro_heading}</h2>
-          {h.founder_intro_paragraphs?.map(paragraph => <p>{paragraph}</p>)}
-          {h.founder_intro_link_label && <a class="btn btn-secondary" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
-        </div>
-        <div class={`founder-intro-media${h.founder_intro_image && h.founder_intro_video_url ? ' has-video' : ''}`}>
-        {h.founder_intro_image && (
-          <figure class="founder-intro-photo">
-            <a href={h.founder_intro_link_url}><img src={h.founder_intro_image} alt={h.founder_intro_image_alt} loading="lazy" /></a>
-          </figure>
-        )}
-        {h.founder_intro_video_url && (
-          <figure class="founder-intro-film">
-            <video controls playsinline preload="none" class="founder-intro-video" src={h.founder_intro_video_url} poster={h.founder_intro_video_poster} aria-label={h.founder_intro_video_caption} />
-            {h.founder_intro_video_caption && <figcaption>{h.founder_intro_video_caption}</figcaption>}
-          </figure>
-        )}
-        </div>
-      </div>
-    </section>
-  )}
-
   <!-- ── Closing CTA ── -->
   {h.cta_heading && (
     <section id="join">
@@ -190,6 +191,7 @@ const phases = how.data.phases ?? [];
           {h.cta_label && (
             <div class="actions">
               <a class="btn btn-primary" href={h.cta_url}>{h.cta_label}</a>
+              <a class="btn btn-secondary" href="/events">{contact.data.events_cta_label}</a>
             </div>
           )}
         </div>

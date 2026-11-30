@@ -1,4 +1,6 @@
 ---
+import IntroCall from '../components/IntroCall.astro';
+import BookingAction from '../components/BookingAction.astro';
 import Base from '../layouts/Base.astro';
 import ImageSlot from '../components/ImageSlot.astro';
 import { getEntry } from 'astro:content';
@@ -16,6 +18,7 @@ const phases = w.phases ?? [];
         {w.kicker && <p class="kicker">{w.kicker}</p>}
         {w.section_heading && <h1>{w.section_heading}</h1>}
         {w.section_intro && <p class="lead" style="margin-bottom:0;">{w.section_intro}</p>}
+        <BookingAction />
       </div>
     </div>
   </div>
@@ -23,10 +26,9 @@ const phases = w.phases ?? [];
   {w.timeline_steps?.length > 0 && (
     <section class="program-timeline-section" aria-labelledby="program-timeline-heading">
       <div class="container">
-        <h2 id="program-timeline-heading" class="sr-only">{w.timeline_heading}</h2>
-        {w.timeline_image && <img src={w.timeline_image} alt="" loading="lazy" class="program-timeline-image" />}
-        <ol class="sr-only">
-          {w.timeline_steps.map(step => <li><h3>{step.heading}</h3><p>{step.body}</p></li>)}
+        <h2 id="program-timeline-heading">{w.timeline_heading}</h2>
+        <ol class="program-steps">
+          {w.timeline_steps.map((step, i) => <li><h3>{phases[i] ? <a href={`#phase-${phases[i].num}`}>{step.heading}</a> : step.heading}</h3><p>{step.body}</p></li>)}
         </ol>
       </div>
     </section>
@@ -36,7 +38,7 @@ const phases = w.phases ?? [];
     <div class="container">
       <div class="phase-flow">
         {phases.map((p) => (
-          <article class="phase">
+          <article class="phase" id={`phase-${p.num}`}>
             <div class="phase-copy">
               <p class="step-num">{p.num}</p>
               <h2>{p.heading}</h2>
@@ -51,11 +53,11 @@ const phases = w.phases ?? [];
                 </>
               )}
 
-              {p.num !== "02" && p.list_footnote && p.list_footnote.trim().split(/\n\s*\n/).map((paragraph, index, paragraphs) => (paragraphs.length > 1 && index === 0 ? <h3 style="margin-top:var(--space-5);">{paragraph}</h3> : <p style={index === 0 ? "margin-top:var(--space-5);" : undefined}>{paragraph}</p>))}
+              {p.list_footnote_style !== "box" && p.list_footnote && p.list_footnote.trim().split(/\n\s*\n/).map((paragraph, index, paragraphs) => (paragraphs.length > 1 && index === 0 ? <h3 style="margin-top:var(--space-5);">{paragraph}</h3> : <p style={index === 0 ? "margin-top:var(--space-5);" : undefined}>{paragraph}</p>))}
             </div>
             <div class="phase-media">
               <ImageSlot src={p.image} alt={p.image_alt} placeholder={p.image_placeholder} />
-              {p.num === "02" && p.list_footnote && (
+              {p.list_footnote_style === "box" && p.list_footnote && (
                 <aside class="practice-week-box">
                   {p.list_footnote.trim().split(/\n\s*\n/).map((paragraph, index) => index === 0 ? <h3>{paragraph}</h3> : <p>{paragraph}</p>)}
                 </aside>
@@ -65,6 +67,12 @@ const phases = w.phases ?? [];
         ))}
       </div>
 
+      <aside class="panel program-value">
+        <h2>{w.value_heading}</h2>
+        <p>{w.value_intro}</p>
+        <p class="muted">{w.value_note}</p>
+      </aside>
+      <div class="program-value"><IntroCall /></div>
       {w.actions && (
         <div class="actions" style="margin-top:clamp(3rem,6vw,4.5rem);">
           {w.actions.map((a) => (

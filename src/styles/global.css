@@ -1105,7 +1105,6 @@ footer {
 /* Bring upcoming events into view on desktop; preserve the mobile layout. */
 @media (min-width: 981px) {
   #top.hero { padding-top: var(--space-8); padding-bottom: var(--space-4); }
-  #top.hero .actions .btn-primary { display: none; }
   #upcoming-events { padding-top: var(--space-10); }
   #upcoming-events .page-intro { margin-bottom: var(--space-6); }
 }
@@ -1141,3 +1140,27 @@ footer {
 #meet-founders { padding-bottom:var(--space-6); }
 #meet-founders .founder-intro-photo { margin-bottom:0; }
 #join { padding-top:var(--space-6); }
+
+/* Introductory conversation and readable four-step overview. */
+.btn { max-width:100%; white-space:normal; text-align:center; overflow-wrap:anywhere; }
+.header-cta { max-width:18rem; min-height:48px; padding:0.65rem 1rem; font-size:0.875rem; }
+.mobile-nav .btn-primary { color:var(--color-text-inverse); }
+.call-note a { text-decoration:underline; text-underline-offset:0.2em; }
+.nav-links { flex-shrink:0; }
+.call-note { color:var(--color-text-muted); margin-top:var(--space-4); font-size:1rem; }
+.program-steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--space-5); list-style:none; padding:0; margin:var(--space-6) 0 0; counter-reset:program-step; }
+.program-steps li { min-width:0; padding:var(--space-5); border-top:3px solid var(--color-primary); background:var(--color-surface-offset); border-radius:var(--radius-lg); counter-increment:program-step; }
+.program-steps li::before { content:counter(program-step, decimal-leading-zero); display:block; color:var(--color-primary); font-weight:700; margin-bottom:var(--space-3); }
+.program-steps h3 { font-size:var(--text-lg); }
+.program-steps p { margin-bottom:0; }
+.program-steps a { text-decoration:underline; text-underline-offset:0.2em; }
+.program-value { margin-top:var(--space-10); }
+.optional-question { margin-top:var(--space-8); }
+.optional-question summary { cursor:pointer; font-weight:700; padding:var(--space-4) 0; }
+.optional-question .panel { margin-top:var(--space-4); }
+.form-consent { display:flex; gap:var(--space-3); align-items:flex-start; }
+.form-consent input { width:auto; margin-top:0.3rem; }
+.form-status { margin-top:var(--space-4); }
+@media (max-width:1200px) { .nav-links { display:none; } .nav-hamburger { display:flex; } }
+@media (max-width:900px) { .program-steps { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:560px) { .program-steps { grid-template-columns:1fr; } .actions .btn { width:100%; } }

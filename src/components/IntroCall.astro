@@ -1,0 +1,13 @@
+---
+import { getEntry } from 'astro:content';
+const { data: c } = await getEntry('site', 'contact');
+---
+<div class="cta-band">
+  <h2>{c.section_heading}</h2>
+  <p>{c.section_intro}</p>
+  <div class="actions">
+    <a class="btn btn-primary" href={c.contact_redirect_url}>{c.cta_label}</a>
+    <a class="btn btn-secondary" href="/events">{c.events_cta_label}</a>
+  </div>
+  <p class="call-note"><a href="/contact#questions">{c.form_heading}</a></p>
+</div>

@@ -19,10 +19,13 @@ founders:
     bio: "Nina is a licensed mental health counselor with more than a decade of experience working with adults, couples, and families. Her relational approach draws on expertise in attachment, communication, relational trauma, and neurodivergence, along with a strong belief in authenticity, friendship, and shared enjoyment as foundations for lasting connection."
 
 # Closing call-to-action band at the foot of the Founders page.
-cta_heading: "Interested in the January 2027 cohort?"
-cta_body: "A 5–6 month experience meeting in person in Bellevue, Washington. Tell us a little about yourself, then schedule a free introductory conversation."
-cta_label: "Schedule an Introductory Conversation"
-cta_url: "/contact"
+cta_heading: "Meet us for a conversation"
+
+cta_body: "You don’t need to decide whether to join before we talk. Meet one of us for a free, informal 20-minute Zoom conversation about what you’re looking for and how Connected works. No preparation or obligation."
+
+cta_label: "Schedule a Free Introductory Conversation"
+
+cta_url: "https://tidycal.com/team/connectedpnw/intro-call"
 
 values_heading: "How We Hold the Space"
 values:

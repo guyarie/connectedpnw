@@ -10,7 +10,8 @@ A multi-page static website for **Connected PNW**, a guided dating and relationa
 - **Hosting**: Self-hosted on **eli** (home mini PC). Nginx serves `dist/` on `127.0.0.1:8080` only. Visitors reach it through a **Cloudflare Tunnel** (`eli-connectedpnw`, service `cloudflared-connectedpnw` on eli) in the connectedpnw.com Cloudflare account — routes for `connectedpnw.com`, `www` and a test address `eli-test`. No port-forwards, no DuckDNS.
 - **Deploy**: A **GitHub Actions self-hosted runner runs on eli** (label `eli`). On push to `main` it builds on the box and publishes locally with `rsync` to `/var/www/connectedpnw/dist/` — no SSH, no deploy secrets (`.github/workflows/deploy.yml`).
 - **TLS**: Terminated by Cloudflare at the edge (Always Use HTTPS on); no origin certificate or certbot.
-- **Forms**: Formspree — form ID configured in `contact.md` (`contact_form_action`)
+- **Booking**: Scheduling buttons link straight to TidyCal (`contact_redirect_url` in `contact.md`), using the shared `src/components/BookingAction.astro` and `IntroCall.astro`. Booking does not go through Formspree or MailerLite.
+- **Forms**: Formspree — form ID configured in `contact.md` (`contact_form_action`). The `/contact` form is an optional question form; MailerLite only receives visitors who tick the consent box
 - **Email**: Cloudflare Email Routing → personal Gmail accounts
 - **Analytics**: Plausible CE self-hosted at `analytics.16jets.com` (mini-PC, Docker, Cloudflare Tunnel)
 - **SEO**: OG/Twitter Card tags, JSON-LD (`EducationalOrganization`), sitemap, robots.txt — all in `Base.astro` / `astro.config.mjs`
@@ -25,21 +26,21 @@ npm run preview  # preview dist/ locally
 ## Pages
 | Route | File | Content source |
 |---|---|---|
-| `/` | `src/pages/index.astro` | `home.md` + the phases from `how.md` |
+| `/` | `src/pages/index.astro` | `home.md` + the four phases from `how.md` |
 | `/how-it-works` | `src/pages/how-it-works.astro` | `how.md` |
 | `/about` | `src/pages/about.astro` | `team.md` (nav label: "Founders") |
 | `/events` | `src/pages/events.astro` | `events.md` |
 | `/faq` | `src/pages/faq.astro` | `faq.md` |
-| `/contact` | `src/pages/contact.astro` | `contact.md` (the interest list) |
+| `/contact` | `src/pages/contact.astro` | `contact.md` (booking link + optional question form) |
 | `/blog/` | `src/pages/blog/index.astro` | `blog.md` + `src/content/posts/` |
 | `/thanks` | `src/pages/thanks.astro` | Hardcoded (post-form redirect) |
 
 ## Content files (`src/content/site/`)
 - `home.md` — hero, audience split, feature rules, closing CTA band
-- `how.md` — the three program phases; the short form of each also renders on the home page
+- `how.md` — the four program phases (plus `timeline_steps`, kept in the same order, and the `value_*` price section); the short form of each phase also renders on the home page
 - `team.md` — Founders page: intro narrative, short bios, "How We Hold the Space" values
 - `faq.md` — FAQ items
-- `contact.md` — interest-list page + Formspree/MailerLite action URLs + redirect URL
+- `contact.md` — booking/question page, the TidyCal booking URL (`contact_redirect_url`) and the shared scheduling button label (`cta_label`), Formspree/MailerLite action URLs
 - `blog.md` — blog listing page heading/intro
 - `events.md` — events list (upcoming/past split by `date` at build time)
 - `banner.md` — home-page-only banner image (`enabled`, image + optional mobile image, link, dismissible, date window); rendered by `src/components/Banner.astro` at the top of `index.astro`

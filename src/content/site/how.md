@@ -1,78 +1,79 @@
 ---
 title: "The Connected Experience"
-description: "How Connected works: three workshops and Social Nights, three months of paired practice with weekly coaching, and an ongoing community for graduates."
+description: "A 5–6 month experience combining relationship workshops, three introductory dates, real-world dating practice, weekly professional coaching, and community in Bellevue."
 kicker: "How It Works"
 section_heading: "The Connected Experience"
-section_intro: "A 5–6 month, in-person experience in Bellevue: learn together, practice with support, and stay connected. Cohort 1 begins January 2027."
-timeline_heading: "Illustrative program timeline"
-timeline_image: "/images/connected-program-timeline-no-heading-v2.jpg"
+section_intro: "Learn new relationship skills, meet potential practice partners, and put your learning into action with professional guidance. The experience takes approximately 5–6 months, in person in Bellevue, serving the Seattle/Eastside area."
+timeline_heading: "Your experience, step by step"
+# Rendered as a responsive timeline, with the same steps as the detailed sections.
 timeline_steps:
-  - heading: "Beginning: Workshops and Social Nights"
-    body: "Three four-hour workshops, each followed by a social activity."
-  - heading: "Next: Meet potential practice partners"
-    body: "Guided introductions and opportunities to express preferences."
-  - heading: "Following three months: Practice and coaching"
-    body: "Repeated real-world practice with weekly coaching."
-  - heading: "After graduation: Optional Social Club"
-    body: "Opportunities to participate in future community events."
-
-# Buttons shown at the foot of the page.
+  - heading: "Learn & Meet"
+    body: "Three relationship workshops with intentional social experiences over approximately six weeks."
+  - heading: "Explore Connections"
+    body: "Three introductory dates with potential practice partners, followed by mutual partner selection."
+  - heading: "Practice Dating"
+    body: "Approximately three months of real-world dating practice with weekly professional coaching."
+  - heading: "Stay Connected"
+    body: "Continued social opportunities and access to our graduate community."
+# Extra buttons at the foot of the page. The scheduling button above them comes from contact.md.
 actions:
-  - label: "Schedule an Introductory Conversation"
-    url: "/contact"
-    style: "primary"
   - label: "Questions about Connected"
     url: "/faq"
-
-# These phases appear in short form on the home page (heading + body + image)
-# and in full on this page (detail paragraphs, list, footnote).
 phases:
   - num: "01"
-    heading: "Learn and connect"
-    body: "Build practical relationship skills through three workshops and shared Social Nights."
+    heading: "Learn & Meet"
+    body: "Three relationship workshops with intentional social experiences over approximately six weeks."
     image: "/images/journey-group-learning-wide.png"
     image_alt: "Participants in a workshop conversation"
-    image_placeholder: "Workshop + Social Night images"
     detail:
-      - "Explore your relationship goals and build practical skills across three workshops, followed by Social Nights where the learning comes to life."
-    list_heading: "What you'll explore"
+      - "Begin with three relationship workshops and intentional social experiences over approximately six weeks. Get to know other participants as you explore what you want in a relationship and practice new ways of connecting."
+      - "The workshops give you language and tools; shared social experiences give you opportunities to try them with other people."
+    list_heading: "What you’ll experience"
     list:
-      - "What you want in a relationship, and what you expect"
-      - "How you communicate, listen, and express what matters"
-      - "The habits and expectations you bring into early connection"
-      - "Understanding your experience, and responding to another's"
-      - "Boundaries, consent, attraction, intimacy, and sexuality"
-      - "How to stay present and authentic when dating feels uncertain"
-    list_footnote: "Each workshop day ends with a Social Night — a dance class, group outing, or another shared activity."
-
+      - "Three four-hour relationship workshops"
+      - "Guided exercises in listening, communication, and expressing what matters"
+      - "Exploration of patterns, boundaries, consent, attraction, and intimacy"
+      - "Social Nights where you can connect through shared activities"
+    list_footnote: "Come as you are. You don’t need to arrive feeling confident or have a particular level of dating experience."
   - num: "02"
-    heading: "Practice with support"
-    body: "Choose a practice partner, learn through repeated experience, and receive weekly coaching for approximately three months."
+    heading: "Explore Connections"
+    body: "Three introductory dates with potential practice partners, followed by mutual partner selection."
+    image: "/images/journey-practice-walk.png"
+    image_alt: "Two people walking and talking outdoors"
+    detail:
+      - "Meet potential practice partners through three introductory dates. These are opportunities to experience a conversation, notice how you connect, and consider whom you would feel comfortable learning with."
+      - "After the introductions, practice partner selection is mutual. You are choosing someone to practice relationship skills with; there is no expectation of romantic attraction or physical involvement."
+    list_heading: "What you’ll experience"
+    list:
+      - "Three introductory dates with potential practice partners"
+      - "A chance to notice your preferences, boundaries, and ways of relating"
+      - "Mutual selection of a practice partner before continuing into guided practice"
+    list_footnote: "Have questions about partner selection? We’ll talk through the process during your free introductory conversation."
+  - num: "03"
+    heading: "Practice Dating"
+    body: "Approximately three months of real-world dating practice with weekly professional coaching."
     image: "/images/journey-practice-walk-wide.png"
     image_alt: "Two people in conversation while walking outdoors"
-    image_placeholder: "Paired conversation with coaching context"
     detail:
-      - "You'll be paired for practice—not matched for dating. Beforehand you'll meet several potential partners and have a real voice in choosing whom to practice with."
-      - "Three months lets the practice move past introductions into the skills that matter later in dating: communicating needs, navigating differences, and staying connected over time."
-    list_heading: "What to expect"
+      - "Continue with your practice partner for approximately three months. Plan the kinds of outings and shared experiences you might enjoy on a date: see a movie, go out to dinner or cook together, attend a concert or a game, go dancing, or spend time with friends. Coffee and walks are options, too. Choose activities you both feel comfortable with as you practice communicating preferences, setting boundaries, navigating differences, and getting to know someone over time."
+      - "Coaching alternates each week: one week, each practice partner has an individual coaching session separately; the following week, both practice partners attend “couple coaching” together. This alternating rhythm continues throughout guided practice. Coaching helps you reflect on what happened, recognize patterns, and identify something to try next."
+    list_heading: "What you’ll experience"
     list:
-      - "Weekly individual or paired coaching"
-      - "Reflection and a plan for what to practice next"
-      - "Flexible practice outside coaching"
-      - "Feedback introduced with care and guidance"
-
-    list_footnote: |-
-      What might a week at Connected look like?
-
-      You and your practice partner might arrange a casual activity, such as coffee or a walk. During the experience, you practice something you've been learning—perhaps expressing a preference, communicating a boundary, or navigating an awkward moment.
-
-      During your coaching session, you'll reflect on what happened, explore what felt challenging, and identify something to try next time.
-  - num: "03"
-    heading: "Keep the connection going"
-    body: "After the program, graduates can join optional Social Club events and stay part of the community."
+      - "Regular real-world practice outside coaching sessions"
+      - "Alternating weeks of separate individual coaching and joint “couple coaching”"
+      - "Guided reflection and feedback introduced with care"
+      - "Support with communication, boundaries, disagreements, and repair"
+    list_footnote_style: "box"
+    list_footnote: "What might a week at Connected look like?\n\nYou and your practice partner might choose a movie, make dinner together, or join friends for an evening out. Deciding what to do, sharing the planning, and spending time together all offer opportunities to practice expressing preferences, communicating boundaries, and navigating differences.\n\nIn coaching, you reflect on the experience and choose what to practice next. We recommend at least two hours of paired practice per week, with the timing arranged together."
+  - num: "04"
+    heading: "Stay Connected"
+    body: "Continued social opportunities and access to our graduate community."
     image: "/images/journey-social-bowling.png"
     image_alt: "A relaxed group social outing"
-    image_placeholder: "Candid Connected Social Club event"
     detail:
-      - "Graduates can join the ongoing Connected Social Club for regular events, continued peer support, and opportunities to meet people who share the experience, language, and investment in building healthy relationships."
+      - "After the program, stay connected through the Connected Social Club, a community for graduates who share the experience and language of learning relationship skills."
+      - "Join optional ticketed social events based on your interests and availability. Graduation is a beginning for putting your learning into everyday relationships, with opportunities to remain part of the community."
+value_heading: "What your investment includes"
+value_intro: "The Cohort 1 investment is $6,000 for the approximately 5–6 month experience: three workshops and social experiences, three introductory dates, practice partner selection, and approximately three months of guided practice with weekly professional coaching. Graduates can attend optional ticketed Social Club events."
+value_note: "Cohort 1 begins January 2027, for heterosexual adults ages 26 and up. Ask us about the schedule and group fit during your free introductory conversation."
 ---
