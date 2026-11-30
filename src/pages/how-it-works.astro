@@ -71,9 +71,9 @@ const phases = w.phases ?? [];
         <h2>{w.value_heading}</h2>
         <p>{w.value_intro}</p>
         <p class="muted">{w.value_note}</p>
-        {w.benefit_heading && (
+        {w.benefit_body && (
           <div class="program-benefit">
-            <h3>{w.benefit_heading}</h3>
+            {w.benefit_heading && <h3>{w.benefit_heading}</h3>}
             <p>{w.benefit_body}</p>
           </div>
         )}
