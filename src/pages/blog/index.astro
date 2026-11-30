@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import IntroCall from '../../components/IntroCall.astro';
 import BlogCover from '../../components/BlogCover.astro';
 import { getCollection, getEntry } from 'astro:content';
 
@@ -69,6 +70,7 @@ const formatDate = (date: Date) =>
           ))}
         </div>
       )}
+      <div class="program-value"><IntroCall /></div>
     </div>
   </section>
 </Base>

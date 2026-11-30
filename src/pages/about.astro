@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import BookingAction from '../components/BookingAction.astro';
 import { getEntry } from 'astro:content';
 
+const contact = await getEntry('site', 'contact');
 const team = await getEntry('site', 'team');
 const t = team.data;
 ---
@@ -14,6 +16,7 @@ const t = team.data;
         {t.kicker && <p class="kicker">{t.kicker}</p>}
         {t.section_heading && <h1>{t.section_heading}</h1>}
         {t.founders_narrative?.map((para) => <p>{para}</p>)}
+        <BookingAction />
       </div>
     </div>
   </div>
@@ -72,6 +75,7 @@ const t = team.data;
           {t.cta_label && (
             <div class="actions">
               <a class="btn btn-primary" href={t.cta_url}>{t.cta_label}</a>
+              <a class="btn btn-secondary" href="/events">{contact.data.events_cta_label}</a>
             </div>
           )}
         </div>

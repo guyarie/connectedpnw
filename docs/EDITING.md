@@ -28,7 +28,7 @@ The site will rebuild and go live in about 60–90 seconds.
 | File | What it controls |
 |---|---|
 | `home.md` | The whole home page: hero, the two "starting points", the three difference points, and the closing call-to-action band |
-| `how.md` | The **How it works** page — the three program phases. The short version of each phase also appears on the home page |
+| `how.md` | The **How it works** page — the four program phases. The short version of each phase also appears on the home page |
 | `team.md` | The **Founders** page — the intro, both bios, and the "How We Hold the Space" values |
 | `faq.md` | All FAQ questions and answers |
 | `contact.md` | The introductory-conversation page headings, program details, form button labels, scheduling redirect, and privacy note |
@@ -344,11 +344,11 @@ When asking, be specific: *"Add the photo `group-session-photo.jpg` below the he
 
 ### Introductory conversation form
 
-In `src/content/site/contact.md`, `section_heading` sets the page heading and `title` sets the introductory-conversation title. `section_intro` explains the form-to-scheduling flow. `contact_program_details` and `contact_commitment` appear above the form; keep the cohort and 5–6 month duration consistent with `home.md`, `how.md`, `team.md`, and `faq.md`. Pricing belongs only in the FAQ entry “What is the investment for Cohort 1?” in `faq.md`; do not add the price to other pages or CTAs.
+In `src/content/site/contact.md`, `section_heading` sets the page heading and `title` sets the introductory-conversation title. `section_intro` explains the free 20-minute conversation. `contact_program_details` and `contact_commitment` appear below the direct booking action; keep the cohort and 5–6 month duration consistent with `home.md`, `how.md`, `team.md`, and `faq.md`. Pricing appears below the program details in `how.md` and in the FAQ investment entry. Keep those amounts and inclusions consistent; keep pricing out of hero sections and scheduling CTAs.
 
 `contact_button_label` is the submit button text; `contact_sending_label` appears while sending; `contact_error_message` appears if delivery fails. `contact_subject` is the founders’ notification subject. `contact_nav_label` supplies the header/footer link and `cta_label` supplies the events/blog button.
 
-`contact_redirect_url` is `https://tidycal.com/team/connectedpnw/intro-call`. Visitors reach this scheduling page after Formspree accepts their full submission. MailerLite still receives the existing subscriber fields. All website scheduling CTAs link to `/contact` first so visitors complete the form.
+`contact_redirect_url` is `https://tidycal.com/team/connectedpnw/intro-call`. Scheduling CTAs open this calendar directly. `/contact` offers the same booking link and an optional question form; form delivery is independent of booking. Formspree receives questions, and MailerLite receives existing subscriber fields only when visitors explicitly opt in to email updates.
 
 `contact_phone` is the phone number shown site-wide in the footer (as a tap-to-call link). Leave it blank to hide it.
 
@@ -358,10 +358,20 @@ In `src/content/site/contact.md`, `section_heading` sets the page heading and `t
 
 ## Homepage founders, program timeline, and FAQ groups
 
-In home.md, founder_intro_heading and founder_intro_paragraphs control the section below the program overview. founder_intro_link_label and founder_intro_link_url control the founders link. founder_intro_image, founder_intro_image_alt, and founder_intro_image_caption control the linked photo and caption. founder_intro_video_url points to the video in public/videos, founder_intro_video_poster sets its preview image, and founder_intro_video_caption sets its caption and accessible label. The photo and video appear side by side on larger screens and stack on phones. Leave founder_intro_video_url blank to show only the photo. Videos use playback controls and do not autoplay.
+In home.md, founder_intro_heading and founder_intro_paragraphs control the section after the differentiator and before the program overview. founder_intro_link_label and founder_intro_link_url control the founders link. founder_intro_image, founder_intro_image_alt, and founder_intro_image_caption control the linked photo and caption. founder_intro_video_url points to the video in public/videos, founder_intro_video_poster sets its preview image, and founder_intro_video_caption sets its caption and accessible label. The photo and video appear side by side on larger screens and stack on phones. Leave founder_intro_video_url blank to show only the photo. Videos use playback controls and do not autoplay.
 
-In how.md, timeline_heading and timeline_image control the illustrated timeline. Keep timeline_steps (heading and body) synchronized with the JPEG; they provide an accessible text equivalent. list_footnote supports blank-line-separated paragraphs, with its first paragraph displayed as a subheading when multiple paragraphs are supplied.
+In how.md, timeline_heading and timeline_steps control the visible four-step timeline. Keep timeline_steps (heading and body) synchronized with the four phases; headings link to each detailed phase. The previous JPEG asset is retained but no longer displayed. list_footnote supports blank-line-separated paragraphs, with its first paragraph displayed as a subheading when multiple paragraphs are supplied.
 
 In faq.md, each question retains its question and answer fields. The optional category groups questions in first-appearance order. comparison_headings contains two column headings; comparison_rows contains is and is_not text for each comparison row.
 
 The contact page section_intro can use a YAML block scalar with blank lines between paragraphs.
+
+## Introductory conversations and four program steps (November 2026)
+
+- All program copy remains in `src/content/site/*.md`. `how.md` now has four phases, shared with the homepage. `timeline_steps` supplies the linked four-step overview. Keep their headings and order aligned with `phases`. The old timeline image is retained in public assets but no longer displayed.
+- `how.md`: `value_heading`, `value_intro`, and `value_note` control the price/inclusions section below the full program.
+- `contact.md`: `contact_redirect_url` is the direct booking destination used by navigation, the contact page, and the shared IntroCall component. Scheduling buttons in `home.md`, `how.md`, `team.md`, and `faq.md` must use the same destination.
+- `scheduling_note`, `scheduling_fallback`, and `events_cta_label` explain direct booking and the alternative event route. `form_heading`, `form_intro`, `contact_success_message`, and `marketing_consent_label` control the optional question form. The form no longer gates booking. Marketing subscription requires the optional consent checkbox. Existing event registration integrations are unchanged.
+- The founder photo and video still use the existing `founder_intro_*` fields in `home.md`. Leave the video URL blank until a file is ready; the photo remains. Add captions or a transcript when replacing the introduction video.
+- Event sorting is evaluated at build time. Rebuild after event dates pass, or add a separately approved daily rebuild, so the static listings remain current.
+- Publishing requires Miri and Nina’s approval. These review changes are local only.

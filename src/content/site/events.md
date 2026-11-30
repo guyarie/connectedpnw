@@ -2,7 +2,8 @@
 title: "Events"
 kicker: "What's on"
 section_heading: "Come meet us in person"
-section_intro: "Workshops, launch nights, and meet-ups where you can meet the Connected team and ask us anything."
+section_intro: "Meet Miri and Nina, connect with other singles, or try a relationship-skills workshop. An upcoming event is another way to get to know Connected before deciding whether the full program is for you."
+
 # Shown when there are no upcoming events listed.
 events_empty_note: "No events on the calendar right now. Curious about the program? Schedule a free introductory conversation to learn more."
 events:

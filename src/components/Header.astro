@@ -33,7 +33,7 @@ const navLinks = [
 
     <div style="display:flex;align-items:center;gap:0.75rem;">
       <SocialLinks class="header-social" />
-      <a class="btn btn-primary header-cta" href="/contact" style="min-height:40px;padding:0.6rem 1rem;font-size:var(--text-xs);">
+      <a class="btn btn-primary header-cta" href={contact.data.contact_redirect_url}>
         {contact.data.contact_nav_label}
       </a>
       <button
@@ -59,7 +59,7 @@ const navLinks = [
     {navLinks.map((link) => (
       <a href={link.href} aria-current={isCurrent(link.href) ? 'page' : undefined}>{link.label}</a>
     ))}
-    <a href="/contact" class="btn btn-primary" style="margin-top:var(--space-2);">{contact.data.contact_nav_label}</a>
+    <a href={contact.data.contact_redirect_url} class="btn btn-primary" style="margin-top:var(--space-2);">{contact.data.contact_nav_label}</a>
     <button
       class="theme-toggle mobile-nav-theme-toggle"
       type="button"

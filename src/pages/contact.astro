@@ -13,7 +13,7 @@ const c = contact.data;
       <div class="page-intro" style="margin-bottom:0;">
         {c.kicker && <p class="kicker">{c.kicker}</p>}
         {c.section_heading && <h1>{c.section_heading}</h1>}
-        <h2>{c.title}</h2>
+
         {c.section_intro && c.section_intro.trim().split(/\n\s*\n/).map((paragraph, index, paragraphs) => (<p class="lead" style={index === paragraphs.length - 1 ? "margin-bottom:0;" : undefined}>{paragraph}</p>))}
       </div>
     </div>
@@ -21,15 +21,24 @@ const c = contact.data;
 
   <section>
     <div class="container" style="max-width:640px;">
+      <div id="schedule" class="cta-band">
+        <a class="btn btn-primary" href={c.contact_redirect_url}>{c.cta_label}</a>
+        <p class="call-note">{c.scheduling_note}</p>
+        <p>{c.scheduling_fallback} <a href={`tel:${c.contact_phone?.replace(/[^\d+]/g, '')}`}>{c.contact_phone}</a></p>
+        <a class="btn btn-secondary" href="/events">{c.events_cta_label}</a>
+      </div>
       {c.contact_program_details && <p>{c.contact_program_details}</p>}
       {c.contact_commitment && <p><strong>{c.contact_commitment}</strong></p>}
+      <details class="optional-question" id="questions">
+        <summary>{c.form_heading}</summary>
+        <p>{c.form_intro}</p>
       <div class="panel">
         <form
           id="contact-form"
           method="POST"
           action={c.contact_form_action ?? '#'}
           data-mailerlite={c.mailerlite_form_action ?? ''}
-          data-redirect={c.contact_redirect_url}
+          data-success={c.contact_success_message}
           data-sending={c.contact_sending_label}
           data-error={c.contact_error_message}
         >
@@ -44,8 +53,8 @@ const c = contact.data;
                 <input type="text" id="first_name" name="first_name" autocomplete="given-name" required />
               </div>
               <div class="form-field">
-                <label for="last_name">Last name</label>
-                <input type="text" id="last_name" name="last_name" autocomplete="family-name" required />
+                <label for="last_name">{c.form_last_name_label}</label>
+                <input type="text" id="last_name" name="last_name" autocomplete="family-name" />
               </div>
             </div>
 
@@ -55,8 +64,8 @@ const c = contact.data;
             </div>
 
             <div class="form-field">
-              <label for="phone">Phone number</label>
-              <input type="tel" id="phone" name="phone" autocomplete="tel" required />
+              <label for="phone">{c.form_phone_label}</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" />
             </div>
 
             <div class="form-field">
@@ -85,16 +94,18 @@ const c = contact.data;
             </div>
 
             <div class="form-field">
-              <label for="message">Anything you'd like us to know? <span class="muted">(optional)</span></label>
-              <textarea id="message" name="message"></textarea>
+              <label for="message">{c.form_message_label}</label>
+              <textarea id="message" name="message" required></textarea>
             </div>
 
+            <label class="form-consent"><input type="checkbox" name="marketing_consent" value="yes" /> <span>{c.marketing_consent_label}</span></label>
             <button type="submit" class="btn btn-primary" style="width:100%;">
               {c.contact_button_label}
             </button>
 
           </div>
         </form>
+        <p id="contact-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></p>
       </div>
 
       {c.contact_note && (
@@ -102,6 +113,7 @@ const c = contact.data;
           {c.contact_note}
         </p>
       )}
+      </details>
     </div>
   </section>
 
@@ -119,7 +131,7 @@ const c = contact.data;
 
     const data = new FormData(form);
 
-    // Dual submit: Formspree emails the founders the full submission (incl. the
+    // With explicit consent only, dual submit: Formspree emails the founders the full submission (incl. the
     // message); MailerLite adds the subscriber to the interest list group so the
     // nurture sequence starts. The message field is deliberately NOT sent to
     // MailerLite — it may contain personal detail that belongs in the founders'
@@ -134,7 +146,7 @@ const c = contact.data;
 
     const mlAction = form.dataset.mailerlite;
     const honeypotTripped = !!data.get('_gotcha');
-    if (mlAction && !honeypotTripped) {
+    if (mlAction && !honeypotTripped && data.get('marketing_consent') === 'yes') {
       const mlBody = new URLSearchParams();
       mlBody.set('fields[email]', String(data.get('email') ?? ''));
       mlBody.set('fields[name]', String(data.get('first_name') ?? ''));
@@ -152,15 +164,16 @@ const c = contact.data;
     }
 
     const results = await Promise.allSettled(submits);
-    // Formspree must receive the full submission before scheduling proceeds.
+    // Questions and scheduling are independent; only confirm a delivered question.
     const primaryResult = results[0];
     const formDelivered = primaryResult.status === 'fulfilled' && primaryResult.value.ok;
-    if (formDelivered && form.dataset.redirect) {
-      window.location.href = form.dataset.redirect;
-    } else {
-      btn.disabled = false;
-      btn.textContent = buttonLabel;
-      alert(form.dataset.error);
+    const status = document.getElementById('contact-status');
+    btn.disabled = false;
+    btn.textContent = buttonLabel;
+    if (status) {
+      status.textContent = formDelivered ? form.dataset.success ?? '' : form.dataset.error ?? '';
+      status.focus();
     }
+    if (formDelivered) form.reset();
   });
 </script>

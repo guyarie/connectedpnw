@@ -1,6 +1,7 @@
 ---
 const contact = await getEntry('site', 'contact');
 import Base from '../layouts/Base.astro';
+import BookingAction from '../components/BookingAction.astro';
 import { getEntry } from 'astro:content';
 
 const events = await getEntry('site', 'events');
@@ -20,6 +21,7 @@ const past = all.filter((ev) => ev.date < today).reverse();
         {e.kicker && <p class="kicker">{e.kicker}</p>}
         {e.section_heading && <h1>{e.section_heading}</h1>}
         {e.section_intro && <p class="lead" style="margin-bottom:0;">{e.section_intro}</p>}
+        <BookingAction />
       </div>
     </div>
   </div>
@@ -90,7 +92,7 @@ const past = all.filter((ev) => ev.date < today).reverse();
       )}
 
       <div class="actions" style="margin-top:var(--space-10);">
-        <a class="btn btn-primary" href="/contact">{contact.data.cta_label}</a>
+        <a class="btn btn-primary" href={contact.data.contact_redirect_url}>{contact.data.cta_label}</a>
         <a class="btn btn-secondary" href="/">Back to home</a>
       </div>
     </div>
