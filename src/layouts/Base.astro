@@ -12,7 +12,7 @@ export interface Props {
 
 const {
   title,
-  description = 'Connected PNW — a guided dating and relational skills program.',
+  description = 'ConnectEd PNW — a guided dating and relational skills program.',
   ogImage = '/images/og_image_1.jpeg',
   ogType = 'website',
 } = Astro.props;
@@ -24,7 +24,7 @@ const ogImageURL = new URL(ogImage, siteUrl).href;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOrganization',
-  name: 'Connected PNW',
+  name: 'ConnectEd PNW',
   description,
   url: siteUrl,
   address: {
@@ -47,11 +47,11 @@ const jsonLd = {
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL} />
     <link rel="icon" type="image/png" href="/images/ICON.png" />
-    <link rel="alternate" type="application/rss+xml" title="Connected PNW Blog" href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title="ConnectEd PNW Blog" href="/rss.xml" />
 
     <!-- Open Graph -->
     <meta property="og:type" content={ogType} />
-    <meta property="og:site_name" content="Connected PNW" />
+    <meta property="og:site_name" content="ConnectEd PNW" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />

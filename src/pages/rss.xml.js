@@ -4,8 +4,8 @@ import { getCollection } from 'astro:content';
 export async function GET(context) {
   const posts = await getCollection('posts', ({ data }) => !data.draft);
   return rss({
-    title: 'Connected PNW Blog',
-    description: 'Notes on dating and relational skills from the Connected PNW team.',
+    title: 'ConnectEd PNW Blog',
+    description: 'Notes on dating and relational skills from the ConnectEd PNW team.',
     site: context.site,
     items: posts
       .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())

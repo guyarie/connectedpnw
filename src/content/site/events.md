@@ -2,7 +2,7 @@
 title: "Events"
 kicker: "What's on"
 section_heading: "Come meet us in person"
-section_intro: "Meet Miri and Nina, connect with other singles, or try a relationship-skills workshop. An upcoming event is another way to get to know Connected before deciding whether the full program is for you."
+section_intro: "Meet Miri and Nina, connect with other singles, or try a relationship-skills workshop. An upcoming event is another way to get to know ConnectEd before deciding whether the full program is for you."
 
 # Shown when there are no upcoming events listed.
 events_empty_note: "No events on the calendar right now. Curious about the program? Schedule a free introductory conversation to learn more."
@@ -14,14 +14,14 @@ events:
     time: '7:00–8:30 pm'
     name: 'Meet the Founders + Other Singles'
     location: 'Bellevue Brewing Company · 12190 NE District Wy, Bellevue, WA 98005'
-    body: 'Meet Miri and Nina, the founders of Connected PNW, and connect with other singles over a relaxed evening at Bellevue Brewing Company. Enjoy real conversations, learn about Connected and our community, and meet people who are interested in meaningful connections. Come solo or bring a single friend!'
+    body: 'Meet Miri and Nina, the founders of ConnectEd PNW, and connect with other singles over a relaxed evening at Bellevue Brewing Company. Enjoy real conversations, learn about ConnectEd and our community, and meet people who are interested in meaningful connections. Come solo or bring a single friend!'
     perks:
       - strong: 'Free event'
         text: 'Come solo or bring a single friend.'
     link_label: 'Learn more and register'
     link_url: '/meet-founders-december-2'
     image: '/images/meet-founders-november-4-portrait.jpg'
-    image_alt: 'Connected Meet the Founders and Other Singles, December 2, 7–8:30 pm at Bellevue Brewing Company. Free event.'
+    image_alt: 'ConnectEd Meet the Founders and Other Singles, December 2, 7–8:30 pm at Bellevue Brewing Company. Free event.'
   - id: 'meet-founders-november-4'
     summary: 'Meet the founders and other singles for a relaxed evening of real conversations at Bellevue Brewing Company.'
     date: '2026-11-04'
@@ -29,14 +29,14 @@ events:
     time: '7:00–8:30 pm'
     name: 'Meet the Founders + Other Singles'
     location: 'Bellevue Brewing Company · 12190 NE District Wy, Bellevue, WA 98005'
-    body: 'Meet Miri and Nina, the founders of Connected PNW, and connect with other singles over a relaxed evening at Bellevue Brewing Company. Enjoy real conversations, learn about Connected and our community, and meet people who are interested in meaningful connections. Come solo or bring a single friend!'
+    body: 'Meet Miri and Nina, the founders of ConnectEd PNW, and connect with other singles over a relaxed evening at Bellevue Brewing Company. Enjoy real conversations, learn about ConnectEd and our community, and meet people who are interested in meaningful connections. Come solo or bring a single friend!'
     perks:
       - strong: 'Free event'
         text: 'Come solo or bring a single friend.'
     link_label: 'Learn more and register'
     link_url: '/meet-founders-november-4'
     image: '/images/meet-founders-november-4-portrait.jpg'
-    image_alt: 'Connected Meet the Founders and Other Singles, November 4, 7–8:30 pm at Bellevue Brewing Company. Free event.'
+    image_alt: 'ConnectEd Meet the Founders and Other Singles, November 4, 7–8:30 pm at Bellevue Brewing Company. Free event.'
   - id: 'clinician-founders'
     summary: 'Meet the founders and explore the move from personal insight to real-world dating and friendship skills.'
     date: '2026-11-06'
@@ -44,19 +44,19 @@ events:
     time: '10:00–11:00 am Pacific'
     name: 'Meet the Founders for Clinicians'
     location: 'Online via Zoom · Joining link provided after registration'
-    body: 'Join Miri Arie, PhD, CGP, and Nina Helms, MA, LMHC, to explore how direct skills development and structured peer practice can support clients who understand their relationship patterns but struggle with dating and building friendships. Learn how Connected pairs participants with practice partners and builds real-life community practice into the program, supporting generalization beyond the office. Bring your questions and consider how Connected may complement your clinical work.'
+    body: 'Join Miri Arie, PhD, CGP, and Nina Helms, MA, LMHC, to explore how direct skills development and structured peer practice can support clients who understand their relationship patterns but struggle with dating and building friendships. Learn how ConnectEd pairs participants with practice partners and builds real-life community practice into the program, supporting generalization beyond the office. Bring your questions and consider how ConnectEd may complement your clinical work.'
     link_label: 'Learn more and register'
     link_url: '/clinicians'
     image: '/images/meet-the-founders-clinicians-november-6.jpg'
-    image_alt: 'Connected PNW Meet the Founders for Clinicians, November 6, 2026, 10–11 am Pacific, via Zoom.'
+    image_alt: 'ConnectEd PNW Meet the Founders for Clinicians, November 6, 2026, 10–11 am Pacific, via Zoom.'
   - id: 'meet-founders-sams'
-    summary: 'Meet Miri and Nina, learn about Connected, and join a relaxed evening of Connection Bingo.'
+    summary: 'Meet Miri and Nina, learn about ConnectEd, and join a relaxed evening of Connection Bingo.'
     date: '2026-10-21'
     display_date: 'Wednesday, October 21, 2026'
     time: '7:00–8:30 pm'
     name: 'Meet the Founders at Sam’s Tavern'
     location: 'Sam’s Tavern – Capitol Hill · 1024 E. Pike Street, Seattle, WA 98122'
-    body: 'Meet Miri and Nina, the women behind Connected, and learn about the guided dating and relationship skills program. Join Connection Bingo to meet new people and find shared interests. Come solo or with friends.'
+    body: 'Meet Miri and Nina, the women behind ConnectEd, and learn about the guided dating and relationship skills program. Join Connection Bingo to meet new people and find shared interests. Come solo or with friends.'
     perks:
       - strong: 'Free to attend'
         text: 'Food and beverages are available for purchase.'
@@ -65,7 +65,7 @@ events:
     link_label: 'RSVP'
     link_url: '/rsvp'
     image: '/images/meet-founders-sams.jpg'
-    image_alt: 'Connected Meet the Founders at Sam’s Tavern. Good drinks. New faces. Real connections.'
+    image_alt: 'ConnectEd Meet the Founders at Sam’s Tavern. Good drinks. New faces. Real connections.'
   - id: 'friendsgiving'
     summary: 'Cook Thai cuisine together, then share a relaxed Friendsgiving dinner.'
     date: '2026-11-18'
@@ -101,7 +101,7 @@ events:
     link_label: 'Get tickets'
     link_url: 'https://www.tickettailor.com/events/connectedpnw/2484148'
     image: '/images/workshop-friendship-november-16.jpg'
-    image_alt: 'Connected friendship workshop, November 16, 2026. Diverse adults talking in a welcoming workshop lounge.'
+    image_alt: 'ConnectEd friendship workshop, November 16, 2026. Diverse adults talking in a welcoming workshop lounge.'
   - id: 'first-date'
     summary: 'Practice expressing interest and taking the next step with clarity and care.'
     date: '2026-12-07'
@@ -120,25 +120,25 @@ events:
     link_label: 'Get tickets'
     link_url: 'https://www.tickettailor.com/events/connectedpnw/2484151'
     image: '/images/workshop-first-date-december-7.jpg'
-    image_alt: 'Connected first-date workshop, December 7, 2026. Diverse adults practicing a guided hypothetical scenario.'
+    image_alt: 'ConnectEd first-date workshop, December 7, 2026. Diverse adults practicing a guided hypothetical scenario.'
   - date: '2026-07-31'
     display_date: 'Thursday, July 31, 2026'
     time: ''
     name: "Fika Seattle Launch Party — we'll see you on the rooftop!"
     location: 'Private rooftop · Belltown, Seattle · Seattle Tech Week'
-    body: "Connected is popping up at the Fika Seattle launch party — a private Belltown rooftop with Space Needle views, a live DJ, a cocktail bar, and sunset over the city. Come find us at our booth and say hello. Hosted by Fika, the social membership club; 21+, and RSVP is approved individually through their page."
+    body: "ConnectEd is popping up at the Fika Seattle launch party — a private Belltown rooftop with Space Needle views, a live DJ, a cocktail bar, and sunset over the city. Come find us at our booth and say hello. Hosted by Fika, the social membership club; 21+, and RSVP is approved individually through their page."
     perks:
       - strong: 'Free Entry'
-        text: "Sign up to the Connected list and we'll register you for the party"
+        text: "Sign up to the ConnectEd list and we'll register you for the party"
       - strong: 'A drink on us'
         text: '$15 off the drink package with code CONNECTED15'
       - strong: '10% off'
-        text: 'Meet us there and get 10% off the regular Connected program price'
+        text: 'Meet us there and get 10% off the regular ConnectEd program price'
       - strong: 'Win big'
-        text: 'Meet us there for a chance at a free spot in the Connected program'
+        text: 'Meet us there for a chance at a free spot in the ConnectEd program'
     # Optional photo — put the file in public/images/ and reference it as /images/your-file.jpg
     image: '/images/miri-nina-fika-collage-bright-v2.jpg'
-    image_alt: 'Miri and Nina, co-founders of Connected, at Fika’s Seattle launch party, alongside the Connected event table. Caption: celebrating new beginnings and opportunities to connect.'
+    image_alt: 'Miri and Nina, co-founders of ConnectEd, at Fika’s Seattle launch party, alongside the ConnectEd event table. Caption: celebrating new beginnings and opportunities to connect.'
     link_label: 'RSVP on Luma'
     link_url: 'https://luma.com/itloxxxw'
 ---

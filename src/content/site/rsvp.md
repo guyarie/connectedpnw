@@ -1,9 +1,9 @@
 ---
 title: "Meet the Founders at Sam’s Tavern"
-description: "RSVP to meet the founders of Connected PNW at Sam’s Tavern, Capitol Hill, Seattle. Wednesday, October 21, 2026, 7:00–8:30 PM. Free to attend."
+description: "RSVP to meet the founders of ConnectEd PNW at Sam’s Tavern, Capitol Hill, Seattle. Wednesday, October 21, 2026, 7:00–8:30 PM. Free to attend."
 kicker: "Wednesday, October 21, 2026 • 7:00–8:30 PM • Free"
 section_heading: "You’re invited"
-section_intro: "Come meet the two women behind Connected and learn more about our guided dating and relational skills experience. Good drinks, new faces, real connections — come solo or with friends."
+section_intro: "Come meet the two women behind ConnectEd and learn more about our guided dating and relational skills experience. Good drinks, new faces, real connections — come solo or with friends."
 rsvp_details:
   - strong: 'When'
     text: 'Wednesday, October 21, 2026, 7:00–8:30 PM'
@@ -14,7 +14,7 @@ rsvp_details:
   - strong: 'Connection Bingo'
     text: 'A fun, low-pressure way to meet new people, find shared interests, and win a prize.'
 contact_form_action: "https://formspree.io/f/maqkzqvl"
-contact_subject: "New RSVP: Meet the Founders at Sam’s Tavern — Connected PNW"
+contact_subject: "New RSVP: Meet the Founders at Sam’s Tavern — ConnectEd PNW"
 contact_button_label: "RSVP"
 contact_sending_label: "Sending…"
 contact_error_message: "Something went wrong — please try again."
