@@ -67,10 +67,16 @@ const phases = w.phases ?? [];
         ))}
       </div>
 
-      <aside class="panel program-value">
+      <aside class="panel program-value" id="program-investment">
         <h2>{w.value_heading}</h2>
         <p>{w.value_intro}</p>
         <p class="muted">{w.value_note}</p>
+        {w.benefit_heading && (
+          <div class="program-benefit">
+            <h3>{w.benefit_heading}</h3>
+            <p>{w.benefit_body}</p>
+          </div>
+        )}
       </aside>
       <div class="program-value"><IntroCall /></div>
       {w.actions && (

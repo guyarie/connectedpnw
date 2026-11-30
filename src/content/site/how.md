@@ -52,8 +52,8 @@ phases:
   - num: "03"
     heading: "Practice Dating"
     body: "Approximately three months of real-world dating practice with weekly professional coaching."
-    image: "/images/journey-practice-walk-wide.png"
-    image_alt: "Two people in conversation while walking outdoors"
+    image: "/images/journey-practice-dinner-date.webp"
+    image_alt: "Two adults smiling and talking over dinner at a neighborhood restaurant"
     detail:
       - "Continue with your practice partner for approximately three months. Plan the kinds of outings and shared experiences you might enjoy on a date: see a movie, go out to dinner or cook together, attend a concert or a game, go dancing, or spend time with friends. Coffee and walks are options, too. Choose activities you both feel comfortable with as you practice communicating preferences, setting boundaries, navigating differences, and getting to know someone over time."
       - "Coaching alternates each week: one week, each practice partner has an individual coaching session separately; the following week, both practice partners attend “couple coaching” together. This alternating rhythm continues throughout guided practice. Coaching helps you reflect on what happened, recognize patterns, and identify something to try next."
@@ -74,6 +74,8 @@ phases:
       - "After the program, stay connected through the Connected Social Club, a community for graduates who share the experience and language of learning relationship skills."
       - "Join optional ticketed social events based on your interests and availability. Graduation is a beginning for putting your learning into everyday relationships, with opportunities to remain part of the community."
 value_heading: "What your investment includes"
+benefit_heading: "Have Perks at Work through your employer?"
+benefit_body: "Connected offers a program discount through Perks at Work. Log in to your account and search ConnectEd to view your offer. You can also ask us about the discount during your free introductory conversation."
 value_intro: "The Cohort 1 investment is $6,000 for the approximately 5–6 month experience: three workshops and social experiences, three introductory dates, practice partner selection, and approximately three months of guided practice with weekly professional coaching. Graduates can attend optional ticketed Social Club events."
 value_note: "Cohort 1 begins January 2027, for heterosexual adults ages 26 and up. Ask us about the schedule and group fit during your free introductory conversation."
 ---
