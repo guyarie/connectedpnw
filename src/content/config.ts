@@ -7,6 +7,7 @@ const card = z.object({ heading: z.string(), body: z.string() });
 const audience = z.object({
   label: z.string(),
   body: z.string(),
+  support: z.string().optional(),
   image: z.string().optional(),
   image_alt: z.string().optional(),
 });
@@ -75,6 +76,7 @@ const site = defineCollection({
     eyebrow: z.string().optional(),
     hero_heading: z.string().optional(),
     hero_lead: z.string().optional(),
+    hero_paragraphs: z.array(z.string()).optional(),
     hero_note: z.string().optional(),
     cta_primary_label: z.string().optional(),
     cta_primary_url: z.string().optional(),
@@ -91,11 +93,27 @@ const site = defineCollection({
     cards: z.array(card).optional(),
     // "Different starting points" (home)
     audience_heading: z.string().optional(),
+    audience_problem_label: z.string().optional(),
+    audience_support_label: z.string().optional(),
     audiences: z.array(audience).optional(),
     // "Most dating advice..." three feature rules (home)
     features_heading: z.string().optional(),
     features_intro: z.string().optional(),
     features: z.array(card).optional(),
+    // A useful example visitors can try before deciding whether to join.
+    practice_tip: z.object({
+      heading: z.string(),
+      subtitle: z.string().optional(),
+      intro: z.string(),
+      example: z.string(),
+      followup: z.string(),
+      followup_example: z.string().optional(),
+      followup_note: z.string().optional(),
+      self_share: z.string().optional(),
+      takeaway: z.string(),
+      link_label: z.string(),
+      link_url: z.string(),
+    }).optional(),
     timeline_heading: z.string().optional(),
     timeline_image: z.string().optional(),
     timeline_steps: z.array(card).optional(),
@@ -207,6 +225,7 @@ const posts = defineCollection({
     date: z.date(),
     author: z.string().default('ConnectEd PNW'),
     image: z.string().optional(),
+    image_alt: z.string().optional(),
     tags: z.array(z.string()).optional(),
     draft: z.boolean().default(false),
   }),

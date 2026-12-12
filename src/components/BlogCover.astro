@@ -1,16 +1,17 @@
 ---
 export interface Props {
   image?: string;
+  alt?: string;
   title: string;
   class?: string;
 }
 
-const { image, title, class: className = '' } = Astro.props;
+const { image, alt, title, class: className = '' } = Astro.props;
 ---
 
 <div class:list={['blog-cover', className]}>
   {image ? (
-    <img src={image} alt={title} loading="lazy" />
+    <img src={image} alt={alt ?? title} loading="lazy" decoding="async" />
   ) : (
     <div class="blog-cover-placeholder" aria-hidden="true">
       <img src="/images/ICON.png" alt="" />

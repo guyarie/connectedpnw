@@ -40,7 +40,6 @@ const phases = w.phases ?? [];
         {phases.map((p) => (
           <article class="phase" id={`phase-${p.num}`}>
             <div class="phase-copy">
-              <p class="step-num">{p.num}</p>
               <h2>{p.heading}</h2>
               {(p.detail ?? [p.body]).map((para) => <p>{para}</p>)}
 

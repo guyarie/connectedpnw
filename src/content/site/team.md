@@ -1,10 +1,13 @@
 ---
-title: "Meet the Founders"
-description: "ConnectEd was created by Miri Arie, PhD, CGP, and Nina Helms, MA, LMHC, as a bridge between understanding dating and actually practising it."
-section_heading: "Meet the Founders"
+title: "Meet Miri and Nina"
+description: "We’re Miri Arie and Nina Helms. Get to know us and why we created a place to learn, practice, and build connection together."
+section_heading: "Hi, we’re Miri and Nina"
+founder_intro_video_url: "/videos/why-we-started-connected-no-repeat.mp4"
+founder_intro_video_poster: "/images/why-we-started-connected-poster-uppercase.webp"
+founder_intro_video_caption: "WHY WE STARTED CONNECTED"
 founders_narrative:
-  - "ConnectEd was created by Miri Arie, PhD, CGP, and Nina Helms, MA, LMHC, after years of hearing clients describe the pressure, uncertainty, and disappointment they experienced during first dates and the early stages of dating. Many understood what they wanted to do differently, but found it much harder to put that understanding into practice when the stakes felt real."
-  - "Miri and Nina created ConnectEd as a bridge between understanding and experience: a guided, non-clinical program where adults can learn, practice, receive thoughtful feedback, and connect alongside others."
+  - "For years, we’ve listened to people describe the pressure, uncertainty, and disappointment they’ve felt when dating. Often, they understood what they wanted to do differently. Trying it with another person, when the stakes felt real, was much harder."
+  - "We created ConnectEd to give you a place to take that next step. You can learn, try things out, receive thoughtful feedback, and get to know other people who are practicing alongside you. We bring our experience as therapists to this work, while offering an educational program that’s separate from our therapy practices."
 
 # Short bios. The previous long-form bios (professional background,
 # philosophy, personal sections) are preserved in git history if needed.
@@ -12,29 +15,29 @@ founders:
   - name: "Miri Arie, PhD, CGP"
     image: "/images/miri-headshot.jpg"
     image_alt: "Miri Arie"
-    bio: "Miri is a psychologist with 20 years of experience helping people recognize how established patterns shape their relationships and experiment with more intentional ways of connecting. As a Certified Group Psychotherapist, she brings particular expertise in group process, interpersonal feedback, and creating experiences where people can learn with and from one another."
+    bio: "I’m a psychologist and Certified Group Psychotherapist with 20 years of experience helping people understand the patterns they bring to relationships and try new ways of connecting. I’m especially interested in what we can learn with and from one another in a group, and how thoughtful feedback can help us see possibilities we might miss on our own."
   - name: "Nina Helms, MA, LMHC"
     image: "/images/nina-headshot.png"
     image_alt: "Nina Helms"
-    bio: "Nina is a licensed mental health counselor with more than a decade of experience working with adults, couples, and families. Her relational approach draws on expertise in attachment, communication, relational trauma, and neurodivergence, along with a strong belief in authenticity, friendship, and shared enjoyment as foundations for lasting connection."
+    bio: "I’m a licensed mental health counselor with more than a decade of experience working with adults, couples, and families. My work draws on attachment, communication, relational trauma, and neurodivergence. I believe that being yourself, building friendship, and enjoying time together are important foundations for a lasting connection."
 
 # Closing call-to-action band at the foot of the Founders page.
 cta_heading: "Meet us for a conversation"
 
-cta_body: "You don’t need to decide whether to join before we talk. Meet one of us for a free, informal 20-minute Zoom conversation about what you’re looking for and how ConnectEd works. No preparation or obligation."
+cta_body: "We’d like to hear what you’re looking for. Meet one of us for a free 20-minute Zoom conversation, ask your questions, and get a feel for how we work. You don’t need to prepare anything or decide whether to join."
 
-cta_label: "Schedule a Free Introductory Conversation"
+cta_label: "Book a free conversation"
 
 cta_url: "https://tidycal.com/team/connectedpnw/intro-call"
 
-values_heading: "How We Hold the Space"
+values_heading: "What you can expect from us"
 values:
   - heading: "Honest and kind"
-    body: "Feedback is clear, caring, and attentive to its impact."
+    body: "We’ll offer clear, caring feedback and pay attention to how it feels to receive it."
   - heading: "Practice over perfection"
-    body: "We value experimentation, reflection, and trying again."
+    body: "You’ll have room to try something, talk it through, and try again."
   - heading: "Mutuality matters"
-    body: "Healthy relationships and communities make room for each person."
+    body: "Your needs matter, and so do the other person’s. We’ll help you practice making room for both."
   - heading: "Consent and boundaries"
-    body: "Consent, pacing, and boundaries are core skills, not add-ons."
+    body: "We’ll help you practice saying what feels right for you, respecting each other’s boundaries, and checking in along the way."
 ---

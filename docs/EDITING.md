@@ -49,6 +49,26 @@ using a screen reader.
 
 ---
 
+## Writing voice
+
+The practical example’s optional `practice_tip.subtitle` appears above its heading (currently “Tips for a first date”).
+
+For an example about moving beyond small talk, `example` is the opening question shown as smaller setup text. Optional `followup_example` is the prominently highlighted deeper question, and `followup_note` adds the guidance beneath it. `self_share` appears as a quieter example of sharing something about yourself.
+
+In the homepage audience cards, `body` describes a recognizable starting point and optional `support` explains how we help. `audience_problem_label` and `audience_support_label` supply the labels. The support text appears in a lightly tinted area with a green border so both parts are easy to scan.
+
+Published blog posts use individual illustrations in `public/images/blog/`. Set each post’s `image` to `/images/blog/filename.webp` and its `image_alt` to a short description of the scene. The same image appears on the blog listing, article page, and social preview. Keep titles and tags in text fields rather than embedding them in the artwork.
+
+The homepage opening keeps its tagline in `hero_heading`, first paragraph in `hero_lead`, and any additional paragraphs in `hero_paragraphs` (one quoted list item per paragraph). Keep location information in the separate `eyebrow` text field; it appears below the introduction.
+
+The homepage includes a practical example in `home.md` under `practice_tip`. Its `heading`, `intro`, `example`, `followup`, optional `self_share`, `takeaway`, `link_label`, and `link_url` are all text you can edit. `self_share` adds a second example showing how to share something about yourself. Keep the example useful on its own and use a real internal link for further reading. The homepage uses a short, unnumbered program overview; the full sequence remains on “How it works.” The origin video’s `founder_intro_video_url`, `founder_intro_video_poster`, and `founder_intro_video_caption` now live in `team.md` and appear on the Founders page.
+
+Write as Miri and Nina speaking with one person: use “we,” “us,” and “you.” Use **ConnectEd** as the program name where it helps identify the offering; keep paragraphs focused on the reader’s experience. Prefer familiar language such as “choosing a practice partner together,” “our first group,” and “what it costs.”
+
+Welcome people who are new to dating, hanging back, starting again, or finding that first dates don’t lead further. Offer hope without promising a romantic match or a lasting relationship. Explain how practice over time helps with communication, boundaries, differences, and building connection beyond the first few dates.
+
+Keep costs, eligibility, schedules, coaching arrangements, consent, and the distinction from therapy clear and accurate. Locations and tags should remain visible HTML text. Use **ConnectEd**, with a capital C and E, in public copy.
+
 ## The events page
 
 `src/content/site/events.md` controls everything on the **Events** page. Each event is one block in the `events:` list:
@@ -81,6 +101,10 @@ events:
 | `link_label` / `link_url` | Optional button, e.g. an RSVP or ticket link. Both must be filled in for the button to appear. |
 
 Events whose `date` has passed move to a **Past events** section at the bottom of the page automatically — you don't have to delete them. To remove one entirely, delete its whole block (the `- date:` line and every indented line under it).
+
+Dates follow Pacific time. The homepage shows only current/upcoming events and hides its event section and upcoming-event button when there are none. The browser rechecks dates when the page opens, every minute, and when returning to the tab, so events expire even between site builds. Past events retain their names, dates, locations, and images without registration buttons.
+
+Keep locations and tags in the text fields even when they also appear in artwork. The homepage and Events page render each event's `location` as selectable, searchable text. The homepage's `eyebrow` location line appears below the main introduction as plain text.
 
 If there are no upcoming events, the page shows the `events_empty_note` text instead.
 

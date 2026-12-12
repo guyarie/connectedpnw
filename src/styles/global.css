@@ -482,6 +482,7 @@ section { padding: clamp(3.5rem, 7vw, 6rem) 0; }
   line-height: 1.65;
 }
 .hero-note { font-size: var(--text-sm); max-width: 34rem; margin-top: var(--space-6); }
+.hero-intro { font-size: var(--text-base); line-height: 1.65; margin-top: var(--space-4); }
 
 /* ── FAQ ── */
 
@@ -699,13 +700,13 @@ footer {
 
 .blog-featured {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
+  grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
   gap: var(--space-8);
   align-items: center;
   margin-bottom: var(--space-12);
 }
 
-.blog-featured .blog-cover { aspect-ratio: 4 / 3; }
+.blog-featured .blog-cover { width: 100%; aspect-ratio: 16 / 9; }
 
 .blog-featured-body .kicker { margin-bottom: var(--space-3); }
 .blog-featured-body h2 { font-size: var(--text-xl); margin-bottom: var(--space-4); }
@@ -742,7 +743,7 @@ footer {
 
 @media (max-width: 780px) {
   .blog-featured { grid-template-columns: 1fr; }
-  .blog-featured .blog-cover { aspect-ratio: 16 / 9; }
+  .blog-featured .blog-cover { max-width: 22rem; }
 }
 
 /* ── Page intro (shared section/page opener) ── */
@@ -811,7 +812,7 @@ footer {
   display: grid;
   grid-template-columns: 9.6rem minmax(0, 1fr);
   gap: var(--space-5);
-  align-items: center;
+  align-items: start;
 }
 
 .audience-item .image-slot { aspect-ratio: 1; }
@@ -822,6 +823,12 @@ footer {
   color: var(--color-text-muted);
   font-size: calc(var(--text-base) + 2pt);
 }
+
+.audience-item h3 { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 700; margin: 0 0 var(--space-2); }
+.audience-challenge h3 { color: var(--color-accent); }
+.audience-support { grid-column: 1 / -1; padding: var(--space-5); border-left: 3px solid var(--color-primary); border-radius: var(--radius-sm); background: color-mix(in srgb, var(--color-primary) 7%, var(--color-surface)); }
+.audience-support h3 { color: var(--color-primary); }
+.audience-support p { color: var(--color-text); }
 
 /* ── Feature rules (coral top border) ── */
 
@@ -1122,6 +1129,15 @@ footer {
 
 /* Compact program overview and founder media. */
 .program-timeline-image { display:block; width:100%; max-width:900px; height:auto; margin-inline:auto; }
+.practice-tip { max-width: 52rem; margin-inline: auto; }
+.practice-tip-subtitle { font-size: var(--text-sm); font-weight: 600; color: var(--color-text-muted); margin: 0 0 var(--space-3); }
+.practice-tip > p + p { margin-top: var(--space-4); }
+.practice-tip > a { display: inline-block; margin-top: var(--space-4); color: var(--color-primary); text-decoration: underline; text-underline-offset: 0.2em; }
+.practice-tip blockquote { margin: var(--space-6) 0; padding: var(--space-4) var(--space-6); border-left: 3px solid var(--color-accent); background: var(--color-surface-offset); border-radius: var(--radius-sm); }
+.practice-tip blockquote p { margin: 0; font-size: var(--text-lg); color: var(--color-primary); }
+.practice-tip-opening { font-size: var(--text-base); color: var(--color-text-muted); }
+.practice-tip blockquote.practice-tip-share { border-left-color: var(--color-border); background: transparent; }
+.practice-tip blockquote.practice-tip-share p { font-size: var(--text-base); color: var(--color-text-muted); }
 .founder-intro-photo { width:100%; max-width:560px; margin:0; }
 .founder-intro-media { max-width:960px; margin-inline:auto; }
 .founder-intro-media.has-video { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:var(--space-6); align-items:start; }
@@ -1156,9 +1172,8 @@ footer {
 .call-note a { text-decoration:underline; text-underline-offset:0.2em; }
 .nav-links { flex-shrink:0; }
 .call-note { color:var(--color-text-muted); margin-top:var(--space-4); font-size:1rem; }
-.program-steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--space-5); list-style:none; padding:0; margin:var(--space-6) 0 0; counter-reset:program-step; }
-.program-steps li { min-width:0; padding:var(--space-5); border-top:3px solid var(--color-primary); background:var(--color-surface-offset); border-radius:var(--radius-lg); counter-increment:program-step; }
-.program-steps li::before { content:counter(program-step, decimal-leading-zero); display:block; color:var(--color-primary); font-weight:700; margin-bottom:var(--space-3); }
+.program-steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--space-5); list-style:none; padding:0; margin:var(--space-6) 0 0; }
+.program-steps li { min-width:0; padding:var(--space-5); border-top:3px solid var(--color-primary); background:var(--color-surface-offset); border-radius:var(--radius-lg); }
 .program-steps h3 { font-size:var(--text-lg); }
 .program-steps p { margin-bottom:0; }
 .program-steps a { text-decoration:underline; text-underline-offset:0.2em; }
@@ -1173,3 +1188,5 @@ footer {
 @media (max-width:1200px) { .nav-links { display:none; } .nav-hamburger { display:flex; } }
 @media (max-width:900px) { .program-steps { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:560px) { .program-steps { grid-template-columns:1fr; } .actions .btn { width:100%; } }
+/* Keep expired event cards and their calls to action out of flex/grid layouts. */
+[hidden] { display: none !important; }

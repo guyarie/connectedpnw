@@ -3,15 +3,15 @@ import Base from '../layouts/Base.astro';
 import Banner from '../components/Banner.astro';
 import ImageSlot from '../components/ImageSlot.astro';
 import { getEntry } from 'astro:content';
+import { isUpcoming } from '../lib/events.js';
 
 const contact = await getEntry('site', 'contact');
 const home = await getEntry('site', 'home');
 const how  = await getEntry('site', 'how');
 
 const events = await getEntry('site', 'events');
-const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' });
 const upcoming = [...(events.data.events ?? [])]
-  .filter((ev) => ev.date >= today && ev.id && ev.summary)
+  .filter((ev) => isUpcoming(ev.date) && ev.id && ev.summary)
   .sort((a, b) => a.date.localeCompare(b.date))
   .slice(0, 8);
 const h = home.data;
@@ -26,9 +26,10 @@ const phases = how.data.phases ?? [];
   <section class="hero" id="top">
     <div class="container hero-grid">
       <div>
-        {h.eyebrow && <div class="eyebrow">{h.eyebrow}</div>}
         {h.hero_heading && <h1>{h.hero_heading}</h1>}
         {h.hero_lead && <p class="lead">{h.hero_lead}</p>}
+        {h.hero_paragraphs?.map(paragraph => <p class="hero-intro">{paragraph}</p>)}
+        {h.eyebrow && <p class="muted hero-location">{h.eyebrow}</p>}
         {h.hero_note && <p class="muted hero-note">{h.hero_note}</p>}
         <div class="actions">
           {h.cta_primary_label && (
@@ -50,7 +51,7 @@ const phases = how.data.phases ?? [];
   </section>
 
   {upcoming.length > 0 && (
-    <section id="upcoming-events" aria-labelledby="upcoming-events-heading">
+    <section id="upcoming-events" aria-labelledby="upcoming-events-heading" data-event-section="upcoming">
       <div class="container">
         <div class="page-intro is-wide">
           <h2 id="upcoming-events-heading">{h.events_heading}</h2>
@@ -62,13 +63,14 @@ const phases = how.data.phases ?? [];
           </button>
           <div class="home-event-track" data-carousel-track tabindex="0" role="region" aria-label={h.events_heading}>
           {upcoming.map((ev) => (
-            <article class="card home-event-card">
+            <article class="card home-event-card" data-event-date={ev.date} data-event-status="upcoming">
               {ev.image && (
                 <img class="home-event-image" src={ev.image} alt={ev.image_alt || ev.name} loading="lazy" />
               )}
               <p class="mini event-date"><time datetime={ev.date}>{ev.display_date || ev.date}</time></p>
               <h3>{ev.name}</h3>
               {ev.time && <p class="muted home-event-time">{ev.time}</p>}
+              {ev.location && <p class="event-location">{ev.location}</p>}
               <p class="muted home-event-summary">{ev.summary}</p>
               <a class="btn btn-secondary" href={`/events#${ev.id}`}>
                 {h.events_link_label}<span class="sr-only">: {ev.name}</span>
@@ -95,10 +97,42 @@ const phases = how.data.phases ?? [];
           {h.audiences.map((a) => (
             <article class="audience-item">
               <ImageSlot src={a.image} alt={a.image_alt} placeholder={a.label} />
-              <p>{a.body}</p>
+              <div class="audience-challenge">
+                {h.audience_problem_label && <h3>{h.audience_problem_label}</h3>}
+                <p>{a.body}</p>
+              </div>
+              {a.support && (
+                <div class="audience-support">
+                  {h.audience_support_label && <h3>{h.audience_support_label}</h3>}
+                  <p>{a.support}</p>
+                </div>
+              )}
             </article>
           ))}
         </div>
+      </div>
+    </section>
+  )}
+
+  {h.practice_tip && (
+    <section id="try-this" aria-labelledby="practice-tip-heading">
+      <div class="container">
+        <article class="panel practice-tip">
+          {h.practice_tip.subtitle && <p class="practice-tip-subtitle">{h.practice_tip.subtitle}</p>}
+          <h2 id="practice-tip-heading">{h.practice_tip.heading}</h2>
+          <p>{h.practice_tip.intro}</p>
+          {h.practice_tip.followup_example ? (
+            <p class="practice-tip-opening"><q>{h.practice_tip.example}</q></p>
+          ) : (
+            <blockquote><p>{h.practice_tip.example}</p></blockquote>
+          )}
+          <p>{h.practice_tip.followup}</p>
+          {h.practice_tip.followup_example && <blockquote><p>{h.practice_tip.followup_example}</p></blockquote>}
+          {h.practice_tip.followup_note && <p>{h.practice_tip.followup_note}</p>}
+          {h.practice_tip.self_share && <blockquote class="practice-tip-share"><p>{h.practice_tip.self_share}</p></blockquote>}
+          <p>{h.practice_tip.takeaway}</p>
+          <a href={h.practice_tip.link_url}>{h.practice_tip.link_label}</a>
+        </article>
       </div>
     </section>
   )}
@@ -131,16 +165,10 @@ const phases = how.data.phases ?? [];
           {h.founder_intro_paragraphs?.map(paragraph => <p>{paragraph}</p>)}
           {h.founder_intro_link_label && <a class="btn btn-secondary" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
         </div>
-        <div class={`founder-intro-media${h.founder_intro_image && h.founder_intro_video_url ? ' has-video' : ''}`}>
+        <div class="founder-intro-media">
         {h.founder_intro_image && (
           <figure class="founder-intro-photo">
             <a href={h.founder_intro_link_url}><img src={h.founder_intro_image} alt={h.founder_intro_image_alt} loading="lazy" /></a>
-          </figure>
-        )}
-        {h.founder_intro_video_url && (
-          <figure class="founder-intro-film">
-            <video controls playsinline preload="none" class="founder-intro-video" src={h.founder_intro_video_url} poster={h.founder_intro_video_poster} aria-label={h.founder_intro_video_caption} />
-            {h.founder_intro_video_caption && <figcaption>{h.founder_intro_video_caption}</figcaption>}
           </figure>
         )}
         </div>
@@ -156,17 +184,11 @@ const phases = how.data.phases ?? [];
           {h.phases_heading && <h2>{h.phases_heading}</h2>}
           {h.phases_intro && <p>{h.phases_intro}</p>}
         </div>
-        <div class="story-flow">
+        <div class="feature-grid is-four">
           {phases.map((p) => (
-            <article class="story">
-              <div class="story-copy">
-                <p class="step-num">{p.num}</p>
-                <h3>{p.heading}</h3>
-                <p>{p.body}</p>
-              </div>
-              <div class="story-media">
-                <ImageSlot src={p.image} alt={p.image_alt} placeholder={p.image_placeholder} />
-              </div>
+            <article class="feature">
+              <h3>{p.heading}</h3>
+              <p>{p.body}</p>
             </article>
           ))}
         </div>
@@ -191,7 +213,7 @@ const phases = how.data.phases ?? [];
           {h.cta_label && (
             <div class="actions">
               <a class="btn btn-primary" href={h.cta_url}>{h.cta_label}</a>
-              <a class="btn btn-secondary" href="/events">{contact.data.events_cta_label}</a>
+              <a class="btn btn-secondary" href="/events" data-event-upcoming-only hidden={upcoming.length === 0}>{contact.data.events_cta_label}</a>
             </div>
           )}
         </div>
@@ -202,6 +224,7 @@ const phases = how.data.phases ?? [];
 </Base>
 
 <script>
+  import '../scripts/events.js';
   document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((carousel) => {
     const track = carousel.querySelector<HTMLElement>('[data-carousel-track]');
     const prev = carousel.querySelector<HTMLButtonElement>('[data-carousel-prev]');
@@ -209,7 +232,7 @@ const phases = how.data.phases ?? [];
     if (!track || !prev || !next) return;
 
     const step = () => {
-      const card = track.firstElementChild as HTMLElement | null;
+      const card = track.querySelector<HTMLElement>('[data-event-date]:not([hidden])');
       const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
       return card ? card.offsetWidth + gap : track.clientWidth;
     };
@@ -224,6 +247,7 @@ const phases = how.data.phases ?? [];
     next.addEventListener('click', () => track.scrollBy({ left: step() }));
     track.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
+    window.addEventListener('events:updated', update);
     update();
   });
 </script>
