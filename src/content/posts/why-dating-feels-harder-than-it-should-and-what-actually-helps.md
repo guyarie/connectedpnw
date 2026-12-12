@@ -3,6 +3,8 @@ title: "Why First Dates Feel Like a Test, and How to Take Some of the Pressure O
 description: "First dates can feel like high-stakes evaluations. Shifting from performance to curiosity and mutuality can make room for more authentic connection."
 date: 2026-07-11
 author: "ConnectEd PNW"
+image: "/images/blog/first-date-pressure.webp"
+image_alt: "Illustration of two adults sharing a relaxed conversation over coffee at a cafe."
 draft: false
 ---
 

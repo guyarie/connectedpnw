@@ -2,10 +2,10 @@
 title: "Events"
 kicker: "What's on"
 section_heading: "Come meet us in person"
-section_intro: "Meet Miri and Nina, connect with other singles, or try a relationship-skills workshop. An upcoming event is another way to get to know ConnectEd before deciding whether the full program is for you."
+section_intro: "Come spend some time with us, meet other singles, or try a relationship-skills workshop. Our events are a chance to get to know each other and see what learning with us feels like."
 
 # Shown when there are no upcoming events listed.
-events_empty_note: "No events on the calendar right now. Curious about the program? Schedule a free introductory conversation to learn more."
+events_empty_note: "We don’t have any upcoming events on the calendar right now. We’d still love to meet you—book a free conversation with one of us to talk about what you’re looking for."
 events:
   - id: 'meet-founders-december-2'
     summary: 'Meet the founders and other singles for a relaxed evening of real conversations at Bellevue Brewing Company.'

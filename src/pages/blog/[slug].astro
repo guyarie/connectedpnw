@@ -14,7 +14,7 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await post.render();
-const { title, description, date, author, image, tags } = post.data;
+const { title, description, date, author, image, image_alt, tags } = post.data;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -44,7 +44,7 @@ const jsonLd = {
 
   <section class="blog-posts-section">
     <div class="container" style="max-width:720px;margin-bottom:var(--space-8);">
-      <BlogCover image={image} title={title} />
+      <BlogCover image={image} alt={image_alt} title={title} />
     </div>
     <div class="container prose" style="max-width:720px;">
       <Content />

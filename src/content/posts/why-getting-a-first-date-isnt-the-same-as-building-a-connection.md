@@ -3,6 +3,8 @@ title: "Why Getting a First Date Isn’t the Same as Building a Connection"
 description: "Getting a first date and building a connection are different things."
 date: 2026-09-21
 author: "ConnectEd PNW"
+image: "/images/blog/building-connection.webp"
+image_alt: "Illustration of two adults sharing a thoughtful conversation on a waterfront park bench."
 draft: false
 ---
 

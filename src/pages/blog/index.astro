@@ -32,7 +32,7 @@ const formatDate = (date: Date) =>
 
       {featured && (
         <article class="blog-featured">
-          <BlogCover image={featured.data.image} title={featured.data.title} />
+          <BlogCover image={featured.data.image} alt={featured.data.image_alt} title={featured.data.title} />
           <div class="blog-featured-body">
             <p class="kicker">Latest</p>
             <h2><a href={`/blog/${featured.slug}/`}>{featured.data.title}</a></h2>
@@ -56,7 +56,7 @@ const formatDate = (date: Date) =>
           {rest.map((post) => (
             <article class="card blog-card">
               <a href={`/blog/${post.slug}/`} aria-hidden="true" tabindex="-1">
-                <BlogCover image={post.data.image} title={post.data.title} />
+                <BlogCover image={post.data.image} alt={post.data.image_alt} title={post.data.title} />
               </a>
               <div class="blog-card-body">
                 <div class="blog-meta">

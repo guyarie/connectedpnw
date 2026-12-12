@@ -21,6 +21,17 @@ const t = team.data;
     </div>
   </div>
 
+  {t.founder_intro_video_url && (
+    <section id="our-story" aria-labelledby="our-story-heading">
+      <div class="container">
+        <div class="page-intro"><h2 id="our-story-heading">{t.founder_intro_video_caption}</h2></div>
+        <figure class="founder-intro-film">
+          <video controls playsinline preload="none" class="founder-intro-video" src={t.founder_intro_video_url} poster={t.founder_intro_video_poster} aria-label={t.founder_intro_video_caption} />
+        </figure>
+      </div>
+    </section>
+  )}
+
   {t.founders && t.founders.length > 0 && (
     <section id="founders">
       <div class="container">
