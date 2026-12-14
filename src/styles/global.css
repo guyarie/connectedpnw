@@ -914,6 +914,18 @@ footer {
 .experience-toggle::after { transform: rotate(90deg); }
 .experience-disclosure[open] .experience-toggle::after { transform: rotate(0); }
 .experience-content { margin-top: var(--space-8); padding: var(--space-8); background: var(--color-brand-cream); border-radius: var(--radius-xl); }
+/* The cream panel stays light in dark mode, so keep the light-theme text colours inside it. */
+[data-theme="dark"] .experience-content {
+  --color-border: #d4d1ca;
+  --color-text: #28251d;
+  --color-text-muted: #6d6a63;
+  --color-text-inverse: #f9f8f4;
+  --color-primary: #163F32;
+  --color-primary-hover: #1e3b2b;
+  --color-primary-highlight: #f0e8e6;
+  --color-accent: #b0563d;
+  color: var(--color-text);
+}
 @media (max-width:640px) {
   .brand-heading-banner { padding: var(--space-8) var(--space-5); }
   .experience-content { padding: var(--space-6); }
