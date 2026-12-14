@@ -1126,6 +1126,13 @@ footer {
 
   .story-copy { max-width: none; }
   .image-slot.is-hero.is-placeholder { min-height: 16rem; }
+  /* Single column: lift the hero photo up to sit right after the lead
+     paragraph instead of below all the hero copy. The copy wrapper dissolves
+     so its children and the photo can be ordered together. */
+  .hero-grid { gap: 0; }
+  .hero-copy { display: contents; }
+  .hero h1, .hero .lead { order: -2; }
+  .image-slot.is-hero { order: -1; margin-top: var(--space-2); margin-bottom: var(--space-2); }
   .nav-links { display: none; }
   .nav-hamburger { display: flex; }
   .header-theme-toggle { display: none; }

@@ -25,7 +25,7 @@ const phases = how.data.phases ?? [];
   <!-- ── Hero ── -->
   <section class="hero" id="top">
     <div class="container hero-grid">
-      <div>
+      <div class="hero-copy">
         {h.hero_heading && <h1>{h.hero_heading}</h1>}
         {h.hero_lead && <p class="lead">{h.hero_lead}</p>}
         {h.hero_paragraphs?.map(paragraph => <p class="hero-intro">{paragraph}</p>)}
