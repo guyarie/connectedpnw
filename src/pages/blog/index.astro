@@ -1,7 +1,9 @@
 ---
+import BrandHeading from '../../components/BrandHeading.astro';
 import Base from '../../layouts/Base.astro';
 import IntroCall from '../../components/IntroCall.astro';
 import BlogCover from '../../components/BlogCover.astro';
+import PracticeTip from '../../components/PracticeTip.astro';
 import { getCollection, getEntry } from 'astro:content';
 
 const blog = await getEntry('site', 'blog');
@@ -18,13 +20,18 @@ const formatDate = (date: Date) =>
 <Base title={`${b.title} — ConnectEd PNW`} description={b.description}>
   <div class="page-hero blog-hero">
     <div class="container">
+      <BrandHeading eyebrow={b.kicker} heading={b.section_heading} />
       <div class="page-intro" style="margin-bottom:0;">
-        {b.kicker && <p class="kicker">{b.kicker}</p>}
-        {b.section_heading && <h1>{b.section_heading}</h1>}
         {b.section_intro && <p class="lead" style="margin-bottom:0;">{b.section_intro}</p>}
       </div>
     </div>
   </div>
+
+  {b.practice_tip && (
+    <section id="first-date-tip" aria-labelledby="practice-tip-heading">
+      <div class="container"><PracticeTip tip={b.practice_tip} /></div>
+    </section>
+  )}
 
   <section class="blog-posts-section">
     <div class="container">

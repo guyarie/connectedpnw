@@ -1,12 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import BrandHeading from '../components/BrandHeading.astro';
 ---
 
 <Base title="You're on the list — ConnectEd PNW">
   <div class="page-hero" style="text-align:center;padding-bottom:clamp(4rem,8vw,7rem);">
     <div class="container" style="max-width:560px;">
-      <div class="eyebrow" style="margin-bottom:var(--space-6);display:inline-flex;">Thank you</div>
-      <h1 style="max-width:none;font-size:var(--text-xl);">You're on the interest list.</h1>
+      <BrandHeading eyebrow="Thank you" heading="You're on the interest list." compact />
       <p class="lead" style="margin-inline:auto;">
         We'll be in touch when a new cohort opens. In the meantime, feel free to read more about the program below.
       </p>

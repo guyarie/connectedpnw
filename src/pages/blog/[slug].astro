@@ -2,6 +2,8 @@
 const contact = await getEntry('site', 'contact');
 import Base from '../../layouts/Base.astro';
 import BlogCover from '../../components/BlogCover.astro';
+import BrandHeading from '../../components/BrandHeading.astro';
+const tips = await getEntry('site', 'blog');
 import { getCollection, getEntry } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -27,13 +29,12 @@ const jsonLd = {
 };
 ---
 
-<Base title={`${title} — ConnectEd PNW Blog`} description={description} ogImage={image} ogType="article">
+<Base title={`${title} — ConnectEd PNW — Tips`} description={description} ogImage={image} ogType="article">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
   <div class="page-hero blog-hero">
     <div class="container" style="max-width:720px;">
-      <p class="kicker">Blog</p>
-      <h1 style="max-width:none;font-size:var(--text-xl);">{title}</h1>
+      <BrandHeading eyebrow={tips.data.kicker} heading={title} compact />
       <p class="lead" style="margin-top:var(--space-4);">{description}</p>
       <p class="muted" style="font-size:var(--text-xs);margin-top:var(--space-3);">
         {date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} · {author}
@@ -50,8 +51,8 @@ const jsonLd = {
       <Content />
     </div>
     <div class="container" style="max-width:720px;">
-      <div class="actions" style="margin-top:var(--space-10);">
-        <a class="btn btn-secondary" href="/blog/">Back to the blog</a>
+      <div class="actions article-next-steps">
+        <a class="btn btn-secondary" href="/blog/">{tips.data.back_to_tips_label}</a>
         <a class="btn btn-primary" href={contact.data.contact_redirect_url}>{contact.data.cta_label}</a>
       </div>
     </div>

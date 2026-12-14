@@ -4,7 +4,7 @@ description: "Getting a first date and building a connection are different thing
 date: 2026-09-21
 author: "ConnectEd PNW"
 image: "/images/blog/building-connection.webp"
-image_alt: "Illustration of two adults sharing a thoughtful conversation on a waterfront park bench."
+image_alt: "Two adults sharing a thoughtful conversation on a waterfront park bench."
 draft: false
 ---
 

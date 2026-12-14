@@ -1,4 +1,5 @@
 ---
+import BrandHeading from '../components/BrandHeading.astro';
 import Base from '../layouts/Base.astro';
 import { getEntry } from 'astro:content';
 
@@ -9,9 +10,8 @@ const r = entry.data;
 <Base title={`${r.title} — ConnectEd PNW`} description={r.description}>
   <div class="page-hero">
     <div class="container">
+      <BrandHeading eyebrow={r.kicker} heading={r.title} />
       <div class="page-intro">
-        <p class="kicker">{r.kicker}</p>
-        <h1>{r.title}</h1>
         <h2>{r.section_heading}</h2>
         <p class="lead">{r.section_intro}</p>
       </div>

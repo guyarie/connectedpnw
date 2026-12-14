@@ -4,7 +4,7 @@ description: "Practice dating isn't role-play or a script—it's real interactio
 date: 2026-09-21
 author: "ConnectEd PNW"
 image: "/images/blog/practice-dating.webp"
-image_alt: "Illustration of two adults preparing dinner together and enjoying a conversation."
+image_alt: "Two adults preparing dinner together and enjoying a conversation."
 tags:
   - "Dating skills"
   - "Guided practice"

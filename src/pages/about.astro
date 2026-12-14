@@ -1,4 +1,5 @@
 ---
+import BrandHeading from '../components/BrandHeading.astro';
 import Base from '../layouts/Base.astro';
 import BookingAction from '../components/BookingAction.astro';
 import { getEntry } from 'astro:content';
@@ -12,11 +13,13 @@ const t = team.data;
 
   <div class="page-hero">
     <div class="container">
-      <div class="page-intro is-wide" style="margin-bottom:0;">
-        {t.kicker && <p class="kicker">{t.kicker}</p>}
-        {t.section_heading && <h1>{t.section_heading}</h1>}
-        {t.founders_narrative?.map((para) => <p>{para}</p>)}
-        <BookingAction />
+      <BrandHeading eyebrow={t.kicker} heading={t.section_heading} />
+      <div class="founders-opening">
+        {t.founder_intro_image && <img class="founders-opening-photo" src={t.founder_intro_image} alt={t.founder_intro_image_alt || ''} width="800" height="1000" />}
+        <div class="page-intro" style="margin-bottom:0;">
+          {t.founders_narrative?.map((para) => <p>{para}</p>)}
+          <BookingAction />
+        </div>
       </div>
     </div>
   </div>

@@ -3,7 +3,7 @@ title: "ConnectEd PNW — Hoping to build a lasting relationship?"
 description: "Want more than a first date? Learn and practice the skills that help you build a lasting relationship, with coaching and community in Bellevue. Meet us for a free conversation."
 
 # ── Hero ──────────────────────────────────────────────────────────────
-eyebrow: "Seattle area • In person in Bellevue"
+eyebrow: "Join us for an in-person experience in Bellevue."
 hero_heading: "A first date opens the door. Learn how to build what comes next."
 hero_lead: "Dating should be more than awkward first dates, endless swiping, and wondering where you stand. It should be fun, exciting, and an opportunity to discover more about yourself and others."
 hero_paragraphs:
@@ -30,52 +30,55 @@ events_link_label: "Learn more"
 events_prev_label: "Previous events"
 events_next_label: "More events"
 
-# ── Different starting points ─────────────────────────────────────────
-audience_heading: "Whether you’re finding your footing or starting again"
-audience_problem_label: "Sound familiar?"
-audience_support_label: "How we can help"
-audiences:
-  - label: "Early dating"
-    body: "You can get a first date. But maybe you’re wondering why those dates rarely turn into something more."
-    support: "We’ll help you explore what happens next and practice ways to build a connection that can grow."
-    image: "/images/journey-practice-walk.png"
-    image_alt: "Two people walking and talking outdoors"
-  - label: "Getting started"
-    body: "Maybe you’ve been hanging back, or have very little dating experience."
-    support: "You don’t have to figure out every step on your own. We’ll give you people to practice with, guidance, and room to find your footing."
-    image: "/images/journey-group-learning.png"
-    image_alt: "A small group learning together"
+# ── Dating, reimagined ────────────────────────────────────────────────
+reimagined:
+  eyebrow: "Dating, reimagined."
+  heading: "What if dating was actually something you looked forward to?"
+  cards:
+    - heading: "Enjoy the moment."
+      image: "/images/home/nina-group.webp"
+      image_alt: "Nina talking with a small group at a ConnectEd gathering."
+    - heading: "Try something new."
+      image: "/images/home/miri-cooking-experience-original.webp"
+      image_alt: "Miri and three participants in aprons at a shared cooking event."
+    - heading: "Find your people."
+      image: "/images/home/find-your-people.webp"
+      image_alt: "Friends smiling around a table while playing a board game."
+  paragraphs:
+    - "Whether you’re tired of the apps, wondering what comes after the first date, getting back into dating, or simply looking for a different way to meet people, there’s a place for you at ConnectEd."
+    - "We’re bringing people together to share new experiences, build confidence, and explore what dating can look like when there’s less pressure and more room to be yourself."
+  closing_lines:
+    - "Meet people."
+    - "Try new things."
+    - "See what happens."
 
-# ── A small, useful example ──────────────────────────────────────────
-practice_tip:
-  heading: "Show interest with intention"
-  subtitle: "Tips for a first date"
-  intro: "A simple question can open the way to getting to know someone a little better. Start with something easy:"
-  example: "What do you like to do in your free time?"
-  followup: "If they mention hiking, stay curious about that. Invite them to share a little more:"
-  followup_example: "How did you get into it?"
-  followup_note: "You could also ask “What do you enjoy about it?” Listen to what they share, then offer a little about yourself. For example:"
-  self_share: "I enjoy being outdoors too. A walk helps me slow down after a busy week. What I love most is having a little space to clear my head."
-  takeaway: "Follow what catches your interest, take turns asking and sharing, and let the conversation deepen a little at a time. You’re giving each other a chance to discover what you enjoy and what matters to you, at a pace that feels comfortable for both of you."
-  link_label: "More ideas for taking the pressure off a date"
-  link_url: "/blog/more-ideas-for-taking-the-pressure-off-a-date/"
+tips_heading: "You want a relationship. What keeps getting in the way?"
+tips_link_label: "Tips"
+tips_link_url: "/blog/#first-date-tip"
 
 # ── What makes ConnectEd different ────────────────────────────────────
 features_heading: "Dating is a skill worth doing right."
 
-features_intro: "Getting started takes courage. Building something lasting takes practice. A first date is an important step; staying curious, sharing what matters, and working through differences help a relationship grow. That’s where we focus our work together."
+features_intro: "A first date is just the beginning. Practice the skills that help a connection grow—with support, shared experiences, and room to be yourself."
 
 features:
   - heading: "Practice, not just talk."
-    body: "Plan dinner, take a walk, or try an activity you both enjoy. As you spend time with your practice partner, you’ll get to try sharing what matters, listening, and working through differences in everyday moments."
+    body: "Try sharing what matters, listening, and navigating differences as you spend time together in real life."
+    image: "/images/home/practice-mini-golf.webp"
+    image_alt: "Two adults talking together during a relaxed outdoor mini-golf date."
   - heading: "Feedback you can use."
-    body: "You’ll have coaching every week. One week, you and your practice partner each meet separately with a coach; the next, you come together for “couple coaching.” You’ll talk through real experiences and choose what to try next."
+    body: "Talk through real experiences with a coach each week, and find something useful to try next."
+    image: "/images/home/event-nina-miri.webp"
+    image_alt: "Nina and Miri welcoming people at a ConnectEd event."
   - heading: "A real community."
-    body: "There’s room for laughter, shared interests, and enjoying each other’s company as you learn. Get to know other singles along the way, and keep in touch afterward through optional events with fellow graduates."
+    body: "Get to know other singles, share a laugh, and enjoy learning alongside people who want connection too."
+    image: "/images/home/find-your-people.webp"
+    image_alt: "A small group enjoying a board game together around a table."
 
 # ── A brief overview; the full sequence lives on /how-it-works ──────────
-phases_heading: "Here’s how we’ll work together"
-phases_intro: "Over about 5–6 months, you’ll learn with others, go on introductory dates, and practice with a continuing partner, with professional coaching along the way. When the program ends, there are ways to stay connected."
+phases_heading: "A little learning. A little adventure. A lot of connection."
+experience_button_label: "The ConnectEd experience"
+phases_intro: "Here’s how we’ll work together: over about 5–6 months, you’ll learn, meet people, and practice connection—with coaching along the way."
 
 # Buttons shown under the brief program overview.
 actions:
@@ -89,10 +92,10 @@ actions:
 
 
 # A brief personal introduction. The origin video lives on the Founders page.
-founder_intro_heading: "Hi, we’re Miri and Nina"
+founder_intro_heading: "Hi, we’re Nina and Miri"
 founder_intro_paragraphs:
-  - "We’re Miri Arie, PhD, CGP, a psychologist and Certified Group Psychotherapist, and Nina Helms, MA, LMHC, a licensed mental health counselor. We’ve spent decades helping people understand themselves and build better relationships."
-  - "Over the years, we’ve heard how hard it can be to put that understanding into practice when you’re dating. We created ConnectEd to give you room to try something different, talk it through with support, and try again—with other people learning alongside you."
+  - "We’re therapists by day, and we’re passionate about helping people break out of isolation and loneliness—and find more connection, joy, and possibility in their lives."
+  - "We created ConnectEd because we’ve seen how hard it can be to want a relationship and feel unsure how to get there. We wanted to create a place where you can meet people, try something new, laugh a little, and practice building connection—with support along the way."
 founder_intro_link_label: "Get to know us"
 founder_intro_link_url: "/about#founders"
 founder_intro_image: "/images/miri-nina-video-placeholder.jpg"

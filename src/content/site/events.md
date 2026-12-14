@@ -7,6 +7,16 @@ section_intro: "Come spend some time with us, meet other singles, or try a relat
 # Shown when there are no upcoming events listed.
 events_empty_note: "We don’t have any upcoming events on the calendar right now. We’d still love to meet you—book a free conversation with one of us to talk about what you’re looking for."
 events:
+  - id: 'what-if-session-december-11'
+    summary: 'A coffee meetup for therapists to meet colleagues, share referral interests, and explore ideas together.'
+    date: '2026-12-11'
+    display_date: 'Friday, December 11, 2026'
+    time: '9:00 am'
+    name: 'The What-If Session: A Coffee Meetup for Therapists'
+    location: 'Dilettante Mocha Café · Bellefield Office Park · Bellevue, WA'
+    body: 'Hosted by Miri Arie and Nina Helms, this coffee meetup brought therapists together to meet colleagues, share referral interests, and explore ideas for what they would love to try next.'
+    image: '/images/what-if-session-december-11.webp'
+    image_alt: 'The What-If Session, a coffee meetup for therapists hosted by Miri Arie and Nina Helms, Friday, December 11 at 9:00 am at Dilettante Mocha Café, Bellefield Office Park, Bellevue.'
   - id: 'meet-founders-december-2'
     summary: 'Meet the founders and other singles for a relaxed evening of real conversations at Bellevue Brewing Company.'
     date: '2026-12-02'

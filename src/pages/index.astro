@@ -29,7 +29,7 @@ const phases = how.data.phases ?? [];
         {h.hero_heading && <h1>{h.hero_heading}</h1>}
         {h.hero_lead && <p class="lead">{h.hero_lead}</p>}
         {h.hero_paragraphs?.map(paragraph => <p class="hero-intro">{paragraph}</p>)}
-        {h.eyebrow && <p class="muted hero-location">{h.eyebrow}</p>}
+        {h.eyebrow && <p class="hero-location">{h.eyebrow}</p>}
         {h.hero_note && <p class="muted hero-note">{h.hero_note}</p>}
         <div class="actions">
           {h.cta_primary_label && (
@@ -49,6 +49,23 @@ const phases = how.data.phases ?? [];
       />
     </div>
   </section>
+
+  {h.founder_intro_heading && (
+    <section id="meet-founders" aria-labelledby="founder-intro-heading">
+      <div class="container founder-intro-grid">
+        {h.founder_intro_image && (
+          <figure class="founder-intro-photo">
+            <a href={h.founder_intro_link_url}><img src={h.founder_intro_image} alt={h.founder_intro_image_alt} loading="lazy" /></a>
+          </figure>
+        )}
+        <div class="founder-intro-copy">
+          <h2 id="founder-intro-heading">{h.founder_intro_heading}</h2>
+          {h.founder_intro_paragraphs?.map(paragraph => <p>{paragraph}</p>)}
+          {h.founder_intro_link_label && <a class="btn btn-secondary" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
+        </div>
+      </div>
+    </section>
+  )}
 
   {upcoming.length > 0 && (
     <section id="upcoming-events" aria-labelledby="upcoming-events-heading" data-event-section="upcoming">
@@ -86,53 +103,37 @@ const phases = how.data.phases ?? [];
     </section>
   )}
 
-  <!-- ── Different starting points ── -->
-  {h.audiences && h.audiences.length > 0 && (
-    <section id="who">
+  {h.reimagined && (
+    <section id="who" class="reimagined-section" aria-labelledby="reimagined-heading">
       <div class="container">
-        {h.audience_heading && (
-          <div class="page-intro is-wide"><h2>{h.audience_heading}</h2></div>
-        )}
-        <div class="audience-grid">
-          {h.audiences.map((a) => (
-            <article class="audience-item">
-              <ImageSlot src={a.image} alt={a.image_alt} placeholder={a.label} />
-              <div class="audience-challenge">
-                {h.audience_problem_label && <h3>{h.audience_problem_label}</h3>}
-                <p>{a.body}</p>
-              </div>
-              {a.support && (
-                <div class="audience-support">
-                  {h.audience_support_label && <h3>{h.audience_support_label}</h3>}
-                  <p>{a.support}</p>
-                </div>
-              )}
-            </article>
-          ))}
+        <div class="reimagined-panel">
+          <div class="reimagined-header">
+            <p class="reimagined-eyebrow">{h.reimagined.eyebrow}</p>
+            <h2 id="reimagined-heading">{h.reimagined.heading}</h2>
+          </div>
+          <div class="reimagined-body">
+            <div class="reimagined-grid">
+              {h.reimagined.cards.map(card => (
+                <figure class="reimagined-card">
+                  <img src={card.image} alt={card.image_alt} loading="lazy" width="600" height="400" />
+                  <figcaption>{card.heading}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <div class="reimagined-copy">
+              {h.reimagined.paragraphs.map(paragraph => <p>{paragraph}</p>)}
+            </div>
+          </div>
+          <div class="reimagined-closing">
+            {h.reimagined.closing_lines.map(line => <p>{line}</p>)}
+          </div>
         </div>
-      </div>
-    </section>
-  )}
-
-  {h.practice_tip && (
-    <section id="try-this" aria-labelledby="practice-tip-heading">
-      <div class="container">
-        <article class="panel practice-tip">
-          {h.practice_tip.subtitle && <p class="practice-tip-subtitle">{h.practice_tip.subtitle}</p>}
-          <h2 id="practice-tip-heading">{h.practice_tip.heading}</h2>
-          <p>{h.practice_tip.intro}</p>
-          {h.practice_tip.followup_example ? (
-            <p class="practice-tip-opening"><q>{h.practice_tip.example}</q></p>
-          ) : (
-            <blockquote><p>{h.practice_tip.example}</p></blockquote>
-          )}
-          <p>{h.practice_tip.followup}</p>
-          {h.practice_tip.followup_example && <blockquote><p>{h.practice_tip.followup_example}</p></blockquote>}
-          {h.practice_tip.followup_note && <p>{h.practice_tip.followup_note}</p>}
-          {h.practice_tip.self_share && <blockquote class="practice-tip-share"><p>{h.practice_tip.self_share}</p></blockquote>}
-          <p>{h.practice_tip.takeaway}</p>
-          <a href={h.practice_tip.link_url}>{h.practice_tip.link_label}</a>
-        </article>
+        {h.tips_link_label && (
+          <div class="reimagined-tips">
+            {h.tips_heading && <h3>{h.tips_heading}</h3>}
+            <div class="actions reimagined-actions"><a class="btn btn-primary" href={h.tips_link_url}>{h.tips_link_label}</a></div>
+          </div>
+        )}
       </div>
     </section>
   )}
@@ -147,7 +148,8 @@ const phases = how.data.phases ?? [];
         </div>
         <div class="feature-grid">
           {h.features.map((f) => (
-            <article class="feature">
+            <article class="feature skill-feature">
+              {f.image && <img src={f.image} alt={f.image_alt || ''} loading="lazy" width="900" height="600" />}
               <h3>{f.heading}</h3>
               <p>{f.body}</p>
             </article>
@@ -157,29 +159,13 @@ const phases = how.data.phases ?? [];
     </section>
   )}
 
-  {h.founder_intro_heading && (
-    <section id="meet-founders" aria-labelledby="founder-intro-heading">
-      <div class="container">
-        <div class="page-intro is-wide">
-          <h2 id="founder-intro-heading">{h.founder_intro_heading}</h2>
-          {h.founder_intro_paragraphs?.map(paragraph => <p>{paragraph}</p>)}
-          {h.founder_intro_link_label && <a class="btn btn-secondary" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
-        </div>
-        <div class="founder-intro-media">
-        {h.founder_intro_image && (
-          <figure class="founder-intro-photo">
-            <a href={h.founder_intro_link_url}><img src={h.founder_intro_image} alt={h.founder_intro_image_alt} loading="lazy" /></a>
-          </figure>
-        )}
-        </div>
-      </div>
-    </section>
-  )}
-
   <!-- ── The ConnectEd Experience ── -->
   {phases.length > 0 && (
     <section id="experience">
       <div class="container">
+        <details class="experience-disclosure">
+          <summary class="btn btn-primary"><span>{h.experience_button_label || 'The ConnectEd experience'}</span><span class="experience-toggle" aria-hidden="true"></span></summary>
+          <div class="experience-content">
         <div class="page-intro">
           {h.phases_heading && <h2>{h.phases_heading}</h2>}
           {h.phases_intro && <p>{h.phases_intro}</p>}
@@ -199,6 +185,8 @@ const phases = how.data.phases ?? [];
             ))}
           </div>
         )}
+          </div>
+        </details>
       </div>
     </section>
   )}

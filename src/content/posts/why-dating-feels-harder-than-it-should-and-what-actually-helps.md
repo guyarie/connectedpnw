@@ -4,7 +4,7 @@ description: "First dates can feel like high-stakes evaluations. Shifting from p
 date: 2026-07-11
 author: "ConnectEd PNW"
 image: "/images/blog/first-date-pressure.webp"
-image_alt: "Illustration of two adults sharing a relaxed conversation over coffee at a cafe."
+image_alt: "Two adults sharing a relaxed conversation over coffee at a cafe."
 draft: false
 ---
 

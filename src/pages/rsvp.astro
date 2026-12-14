@@ -1,4 +1,5 @@
 ---
+import BrandHeading from '../components/BrandHeading.astro';
 import Base from '../layouts/Base.astro';
 import { getEntry } from 'astro:content';
 
@@ -10,9 +11,8 @@ const r = rsvp.data;
 
   <div class="page-hero">
     <div class="container">
+      <BrandHeading eyebrow={r.kicker} heading={r.section_heading} />
       <div class="page-intro" style="margin-bottom:0;">
-        {r.kicker && <p class="kicker">{r.kicker}</p>}
-        {r.section_heading && <h1>{r.section_heading}</h1>}
         <h2>{r.title}</h2>
         {r.section_intro && <p class="lead" style="margin-bottom:0;">{r.section_intro}</p>}
       </div>

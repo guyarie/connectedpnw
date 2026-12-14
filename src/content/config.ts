@@ -1,13 +1,14 @@
 import { defineCollection, z } from 'astro:content';
 
 const bulletItem = z.object({ strong: z.string(), text: z.string() });
-const card = z.object({ heading: z.string(), body: z.string() });
+const card = z.object({ heading: z.string(), body: z.string(), image: z.string().optional(), image_alt: z.string().optional() });
 
 // One of the two "different starting points" panels on the home page.
 const audience = z.object({
   label: z.string(),
   body: z.string(),
   support: z.string().optional(),
+  image_with_support: z.boolean().optional(),
   image: z.string().optional(),
   image_alt: z.string().optional(),
 });
@@ -87,6 +88,7 @@ const site = defineCollection({
     hero_image_placeholder: z.string().optional(),
     // Section common fields
     kicker: z.string().optional(),
+    back_to_tips_label: z.string().optional(),
     section_heading: z.string().optional(),
     section_intro: z.string().optional(),
     // Card grids
@@ -96,13 +98,25 @@ const site = defineCollection({
     audience_problem_label: z.string().optional(),
     audience_support_label: z.string().optional(),
     audiences: z.array(audience).optional(),
+    reimagined: z.object({
+      eyebrow: z.string(),
+      heading: z.string(),
+      cards: z.array(z.object({ heading: z.string(), image: z.string(), image_alt: z.string() })),
+      paragraphs: z.array(z.string()),
+      closing_lines: z.array(z.string()),
+    }).optional(),
     // "Most dating advice..." three feature rules (home)
     features_heading: z.string().optional(),
     features_intro: z.string().optional(),
     features: z.array(card).optional(),
-    // A useful example visitors can try before deciding whether to join.
+    tips_heading: z.string().optional(),
+    tips_link_label: z.string().optional(),
+    tips_link_url: z.string().optional(),
+    // A useful example on the Tips page.
     practice_tip: z.object({
       heading: z.string(),
+      image: z.string().optional(),
+      image_alt: z.string().optional(),
       subtitle: z.string().optional(),
       intro: z.string(),
       example: z.string(),
@@ -119,6 +133,7 @@ const site = defineCollection({
     timeline_steps: z.array(card).optional(),
     // Program phases — short form on home, long form on /how-it-works
     phases_heading: z.string().optional(),
+    experience_button_label: z.string().optional(),
     phases_intro: z.string().optional(),
     phases: z.array(phase).optional(),
     // Buttons shown at the foot of a section/page
