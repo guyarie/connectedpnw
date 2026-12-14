@@ -2,6 +2,8 @@
 title: "Meet Miri and Nina"
 description: "We’re Miri Arie and Nina Helms. Get to know us and why we created a place to learn, practice, and build connection together."
 section_heading: "Hi, we’re Miri and Nina"
+founder_intro_image: "/images/miri-nina-blue-yellow.webp"
+founder_intro_image_alt: "Nina in a blue dress and Miri in a yellow dress, standing together at a ConnectEd event."
 founder_intro_video_url: "/videos/why-we-started-connected-no-repeat.mp4"
 founder_intro_video_poster: "/images/why-we-started-connected-poster-uppercase.webp"
 founder_intro_video_caption: "WHY WE STARTED CONNECTED"

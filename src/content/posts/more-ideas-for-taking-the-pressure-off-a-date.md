@@ -4,7 +4,7 @@ description: "What can you say when a conversation stalls, you want something di
 date: 2026-12-11T12:00:00Z
 author: "Miri and Nina"
 image: "/images/blog/taking-pressure-off-a-date.webp"
-image_alt: "Illustration of two adults enjoying a relaxed conversation at an outdoor cafe table."
+image_alt: "Two adults enjoying a relaxed conversation at an outdoor cafe table."
 tags:
   - "First dates"
   - "Showing interest"

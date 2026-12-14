@@ -51,17 +51,19 @@ using a screen reader.
 
 ## Writing voice
 
+Interior page titles use the shared `BrandHeading.astro` component: forest-green background, pink eyebrow text, cream heading text, and rounded corners. Invitation sections use the shared pink `.cta-band` style with green text and buttons. The palette is defined once through `--color-brand-forest`, `--color-brand-pink`, and `--color-brand-cream` in `global.css`. Keep longer explanatory paragraphs outside the green title banner. Existing content fields remain the source for titles and labels.
+
 The practical example’s optional `practice_tip.subtitle` appears above its heading (currently “Tips for a first date”).
 
-For an example about moving beyond small talk, `example` is the opening question shown as smaller setup text. Optional `followup_example` is the prominently highlighted deeper question, and `followup_note` adds the guidance beneath it. `self_share` appears as a quieter example of sharing something about yourself.
+For an example about moving beyond small talk, `example` is the opening question. Optional `followup_example` is the deeper question, emphasized within the paragraph, and `followup_note` adds guidance. `self_share` gives an example of sharing something about yourself. The tip uses regular paragraphs without a surrounding box. Optional `image` and `image_alt` provide its illustration.
 
-In the homepage audience cards, `body` describes a recognizable starting point and optional `support` explains how we help. `audience_problem_label` and `audience_support_label` supply the labels. The support text appears in a lightly tinted area with a green border so both parts are easy to scan.
+The homepage’s “Dating, reimagined” section lives under `reimagined` in `home.md`. Edit `eyebrow`, `heading`, the three `cards` (`heading`, `image`, and `image_alt`), `paragraphs`, and `closing_lines`. The layout uses the brand green, cream, and pink variables from the shared stylesheet. Photos are separate assets; headings, captions, and paragraphs remain real searchable text. This replaces the older problem/support audience cards.
 
 Published blog posts use individual illustrations in `public/images/blog/`. Set each post’s `image` to `/images/blog/filename.webp` and its `image_alt` to a short description of the scene. The same image appears on the blog listing, article page, and social preview. Keep titles and tags in text fields rather than embedding them in the artwork.
 
 The homepage opening keeps its tagline in `hero_heading`, first paragraph in `hero_lead`, and any additional paragraphs in `hero_paragraphs` (one quoted list item per paragraph). Keep location information in the separate `eyebrow` text field; it appears below the introduction.
 
-The homepage includes a practical example in `home.md` under `practice_tip`. Its `heading`, `intro`, `example`, `followup`, optional `self_share`, `takeaway`, `link_label`, and `link_url` are all text you can edit. `self_share` adds a second example showing how to share something about yourself. Keep the example useful on its own and use a real internal link for further reading. The homepage uses a short, unnumbered program overview; the full sequence remains on “How it works.” The origin video’s `founder_intro_video_url`, `founder_intro_video_poster`, and `founder_intro_video_caption` now live in `team.md` and appear on the Founders page.
+The Tips page includes a practical example in `blog.md` under `practice_tip`. Its `heading`, `intro`, `example`, `followup`, optional `self_share`, `takeaway`, `link_label`, and `link_url` are all text you can edit. `self_share` adds a second example showing how to share something about yourself. Keep the example useful on its own and use a real internal link for further reading. The homepage links to this example using `tips_link_label` and `tips_link_url` in `home.md`. The homepage uses a short, unnumbered program overview; the full sequence remains on “How it works.” The origin video’s `founder_intro_video_url`, `founder_intro_video_poster`, and `founder_intro_video_caption` now live in `team.md` and appear on the Founders page.
 
 Write as Miri and Nina speaking with one person: use “we,” “us,” and “you.” Use **ConnectEd** as the program name where it helps identify the offering; keep paragraphs focused on the reader’s experience. Prefer familiar language such as “choosing a practice partner together,” “our first group,” and “what it costs.”
 

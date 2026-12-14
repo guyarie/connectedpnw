@@ -1,0 +1,15 @@
+---
+interface Props {
+  eyebrow?: string;
+  heading?: string;
+  compact?: boolean;
+}
+const { eyebrow, heading, compact = false } = Astro.props;
+---
+
+{heading && (
+  <div class:list={["brand-heading-banner", { "is-compact": compact }]}>
+    {eyebrow && <p class="brand-heading-eyebrow">{eyebrow}</p>}
+    <h1>{heading}</h1>
+  </div>
+)}

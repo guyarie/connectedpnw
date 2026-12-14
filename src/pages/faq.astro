@@ -1,4 +1,5 @@
 ---
+import BrandHeading from '../components/BrandHeading.astro';
 import IntroCall from '../components/IntroCall.astro';
 import BookingAction from '../components/BookingAction.astro';
 import Base from '../layouts/Base.astro';
@@ -13,9 +14,8 @@ const categories = [...new Set((f.faqs ?? []).map(item => item.category ?? ''))]
 
   <div class="page-hero">
     <div class="container">
+      <BrandHeading eyebrow={f.kicker} heading={f.section_heading} />
       <div class="page-intro" style="margin-bottom:0;">
-        {f.kicker && <p class="kicker">{f.kicker}</p>}
-        {f.section_heading && <h1>{f.section_heading}</h1>}
         {f.section_intro && <p class="lead" style="margin-bottom:0;">{f.section_intro}</p>}
         <BookingAction />
       </div>

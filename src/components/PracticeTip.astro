@@ -1,0 +1,14 @@
+---
+const { tip } = Astro.props;
+---
+
+<article class="practice-tip">
+  {tip.subtitle && <p class="practice-tip-subtitle">{tip.subtitle}</p>}
+  <h2 id="practice-tip-heading">{tip.heading}</h2>
+  {tip.image && <img class="practice-tip-image" src={tip.image} alt={tip.image_alt || tip.heading} loading="lazy" />}
+  <p>{tip.intro}</p>
+  <p><q>{tip.example}</q> {tip.followup} {tip.followup_example && <strong><q>{tip.followup_example}</q></strong>}</p>
+  {tip.followup_note && <p>{tip.followup_note}</p>}
+  {tip.self_share && <p><q>{tip.self_share}</q></p>}
+  <p>{tip.takeaway}</p>
+</article>
