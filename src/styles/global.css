@@ -475,7 +475,7 @@ section { padding: clamp(3.5rem, 7vw, 6rem) 0; }
   align-items: center;
 }
 
-.hero h1 {
+.hero h2 {
   font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.5rem);
   line-height: 1.15;
   max-width: 24ch;
@@ -824,7 +824,7 @@ footer {
 .reimagined-panel { overflow: hidden; border: 1px solid var(--color-border); border-radius: var(--radius-xl); background: var(--color-brand-cream); }
 .reimagined-header { padding: var(--space-10) var(--space-8); text-align: center; background: var(--color-brand-forest); }
 .reimagined-eyebrow { color: var(--color-brand-pink); text-transform: uppercase; font-weight: 700; letter-spacing: 0.04em; margin: 0 0 var(--space-5); }
-.reimagined-header h2 { color: var(--color-brand-cream); font-family: var(--font-body); font-size: clamp(1.5rem, 2.5vw, 2.25rem); font-weight: 700; line-height: 1.3; margin: 0; }
+.reimagined-header h1 { max-width: none; letter-spacing: normal; color: var(--color-brand-cream); font-family: var(--font-body); font-size: clamp(1.5rem, 2.5vw, 2.25rem); font-weight: 700; line-height: 1.3; margin: 0; }
 .reimagined-body { padding: var(--space-6); }
 .reimagined-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); }
 .reimagined-card { margin: 0; min-width: 0; }
@@ -1131,7 +1131,7 @@ footer {
      so its children and the photo can be ordered together. */
   .hero-grid { gap: 0; }
   .hero-copy { display: contents; }
-  .hero h1, .hero .lead { order: -2; }
+  .hero h2, .hero .lead { order: -2; }
   .image-slot.is-hero { order: -1; margin-top: var(--space-2); margin-bottom: var(--space-2); }
   .nav-links { display: none; }
   .nav-hamburger { display: flex; }
@@ -1290,7 +1290,24 @@ footer {
 .form-consent { display:flex; gap:var(--space-3); align-items:flex-start; }
 .form-consent input { width:auto; margin-top:0.3rem; }
 .form-status { margin-top:var(--space-4); }
-@media (max-width:1200px) { .nav-links { display:none; } .nav-hamburger { display:flex; } }
+@media (min-width: 981px) and (max-width: 1200px) {
+  .nav .brand-logo { height: 36px; }
+  .nav-links { gap: var(--space-3); }
+  .nav .header-cta { padding-inline: 0.75rem; }
+}
+@media (min-width: 981px) {
+  .mobile-nav { display: none; }
+}
+@media (min-width: 768px) {
+  .faq-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+}
+.reimagined-actions .btn-primary {
+  min-height: 56px;
+  min-width: min(100%, 12rem);
+  padding-inline: var(--space-8);
+  font-size: var(--text-lg);
+}
+#questions { scroll-margin-top: 6rem; }
 @media (max-width:900px) { .program-steps { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:560px) { .program-steps { grid-template-columns:1fr; } .actions .btn { width:100%; } }
 /* Keep expired event cards and their calls to action out of flex/grid layouts. */
