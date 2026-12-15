@@ -22,11 +22,63 @@ const phases = how.data.phases ?? [];
 
   <Banner />
 
+  {h.reimagined && (
+    <section id="who" class="reimagined-section" aria-labelledby="reimagined-heading">
+      <div class="container">
+        <div class="reimagined-panel">
+          <div class="reimagined-header">
+            <p class="reimagined-eyebrow">{h.reimagined.eyebrow}</p>
+            <h1 id="reimagined-heading">{h.reimagined.heading}</h1>
+          </div>
+          <div class="reimagined-body">
+            <div class="reimagined-grid">
+              {h.reimagined.cards.map(card => (
+                <figure class="reimagined-card">
+                  <img src={card.image} alt={card.image_alt} loading="lazy" width="600" height="400" />
+                  <figcaption>{card.heading}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <div class="reimagined-copy">
+              {h.reimagined.paragraphs.map(paragraph => <p>{paragraph}</p>)}
+            </div>
+          </div>
+          <div class="reimagined-closing">
+            {h.reimagined.closing_lines.map(line => <p>{line}</p>)}
+          </div>
+        </div>
+        {h.tips_link_label && (
+          <div class="reimagined-tips">
+            {h.tips_heading && <h3>{h.tips_heading}</h3>}
+            <div class="actions reimagined-actions"><a class="btn btn-primary" href={h.tips_link_url}>{h.tips_link_label}</a></div>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  {h.founder_intro_heading && (
+    <section id="meet-founders" aria-labelledby="founder-intro-heading">
+      <div class="container founder-intro-grid">
+        {h.founder_intro_image && (
+          <figure class="founder-intro-photo">
+            <a href={h.founder_intro_link_url}><img src={h.founder_intro_image} alt={h.founder_intro_image_alt} loading="lazy" /></a>
+          </figure>
+        )}
+        <div class="founder-intro-copy">
+          <h2 id="founder-intro-heading">{h.founder_intro_heading}</h2>
+          {h.founder_intro_paragraphs?.map(paragraph => <p>{paragraph}</p>)}
+          {h.founder_intro_link_label && <a class="btn btn-secondary" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
+        </div>
+      </div>
+    </section>
+  )}
+
   <!-- ── Hero ── -->
   <section class="hero" id="top">
     <div class="container hero-grid">
       <div class="hero-copy">
-        {h.hero_heading && <h1>{h.hero_heading}</h1>}
+        {h.hero_heading && <h2>{h.hero_heading}</h2>}
         {h.hero_lead && <p class="lead">{h.hero_lead}</p>}
         {h.hero_paragraphs?.map(paragraph => <p class="hero-intro">{paragraph}</p>)}
         {h.eyebrow && <p class="hero-location">{h.eyebrow}</p>}
@@ -49,23 +101,6 @@ const phases = how.data.phases ?? [];
       />
     </div>
   </section>
-
-  {h.founder_intro_heading && (
-    <section id="meet-founders" aria-labelledby="founder-intro-heading">
-      <div class="container founder-intro-grid">
-        {h.founder_intro_image && (
-          <figure class="founder-intro-photo">
-            <a href={h.founder_intro_link_url}><img src={h.founder_intro_image} alt={h.founder_intro_image_alt} loading="lazy" /></a>
-          </figure>
-        )}
-        <div class="founder-intro-copy">
-          <h2 id="founder-intro-heading">{h.founder_intro_heading}</h2>
-          {h.founder_intro_paragraphs?.map(paragraph => <p>{paragraph}</p>)}
-          {h.founder_intro_link_label && <a class="btn btn-secondary" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
-        </div>
-      </div>
-    </section>
-  )}
 
   {upcoming.length > 0 && (
     <section id="upcoming-events" aria-labelledby="upcoming-events-heading" data-event-section="upcoming">
@@ -99,41 +134,6 @@ const phases = how.data.phases ?? [];
             <span aria-hidden="true">›</span>
           </button>
         </div>
-      </div>
-    </section>
-  )}
-
-  {h.reimagined && (
-    <section id="who" class="reimagined-section" aria-labelledby="reimagined-heading">
-      <div class="container">
-        <div class="reimagined-panel">
-          <div class="reimagined-header">
-            <p class="reimagined-eyebrow">{h.reimagined.eyebrow}</p>
-            <h2 id="reimagined-heading">{h.reimagined.heading}</h2>
-          </div>
-          <div class="reimagined-body">
-            <div class="reimagined-grid">
-              {h.reimagined.cards.map(card => (
-                <figure class="reimagined-card">
-                  <img src={card.image} alt={card.image_alt} loading="lazy" width="600" height="400" />
-                  <figcaption>{card.heading}</figcaption>
-                </figure>
-              ))}
-            </div>
-            <div class="reimagined-copy">
-              {h.reimagined.paragraphs.map(paragraph => <p>{paragraph}</p>)}
-            </div>
-          </div>
-          <div class="reimagined-closing">
-            {h.reimagined.closing_lines.map(line => <p>{line}</p>)}
-          </div>
-        </div>
-        {h.tips_link_label && (
-          <div class="reimagined-tips">
-            {h.tips_heading && <h3>{h.tips_heading}</h3>}
-            <div class="actions reimagined-actions"><a class="btn btn-primary" href={h.tips_link_url}>{h.tips_link_label}</a></div>
-          </div>
-        )}
       </div>
     </section>
   )}

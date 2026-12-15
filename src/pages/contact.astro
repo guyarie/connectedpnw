@@ -120,6 +120,17 @@ const c = contact.data;
 </Base>
 
 <script>
+  const questionForm = document.querySelector<HTMLDetailsElement>('details#questions');
+  const openQuestionForm = () => {
+    if (location.hash !== '#questions' || !questionForm) return;
+    questionForm.open = true;
+    questionForm.scrollIntoView({ block: 'start' });
+  };
+
+  openQuestionForm();
+  window.addEventListener('hashchange', openQuestionForm);
+  window.addEventListener('pageshow', openQuestionForm);
+
   const form = document.getElementById('contact-form') as HTMLFormElement;
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();

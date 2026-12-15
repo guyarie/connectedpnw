@@ -42,7 +42,7 @@ reimagined:
       image: "/images/home/miri-cooking-experience-original.webp"
       image_alt: "Miri and three participants in aprons at a shared cooking event."
     - heading: "Find your people."
-      image: "/images/home/find-your-people.webp"
+      image: "/images/home/find-your-people-board-game.webp"
       image_alt: "Friends smiling around a table while playing a board game."
   paragraphs:
     - "Whether you’re tired of the apps, wondering what comes after the first date, getting back into dating, or simply looking for a different way to meet people, there’s a place for you at ConnectEd."

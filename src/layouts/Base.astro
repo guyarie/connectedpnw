@@ -42,6 +42,15 @@ const jsonLd = {
 <html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
+    <script is:inline>
+      try {
+        if (localStorage.getItem('connected-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch {
+        // Keep the default when browser storage is unavailable.
+      }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -89,13 +98,24 @@ const jsonLd = {
     <script>
       (function () {
         const root = document.documentElement;
-        let dark = false;
-        root.setAttribute('data-theme', 'light');
+        const toggles = document.querySelectorAll('[data-theme-toggle]');
+        const updateToggles = () => {
+          toggles.forEach((button) => {
+            button.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+          });
+        };
+        updateToggles();
 
-        document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+        toggles.forEach((btn) => {
           btn.addEventListener('click', function () {
-            dark = !dark;
-            root.setAttribute('data-theme', dark ? 'dark' : 'light');
+            const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+            root.dataset.theme = theme;
+            updateToggles();
+            try {
+              localStorage.setItem('connected-theme', theme);
+            } catch {
+              // The toggle still works on this page without browser storage.
+            }
           });
         });
       })();
