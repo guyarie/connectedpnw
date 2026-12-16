@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import Banner from '../components/Banner.astro';
-import ImageSlot from '../components/ImageSlot.astro';
 import { getEntry } from 'astro:content';
 import { isUpcoming } from '../lib/events.js';
 
@@ -68,37 +67,60 @@ const phases = how.data.phases ?? [];
         <div class="founder-intro-copy">
           <h2 id="founder-intro-heading">{h.founder_intro_heading}</h2>
           {h.founder_intro_paragraphs?.map(paragraph => <p>{paragraph}</p>)}
-          {h.founder_intro_link_label && <a class="btn btn-secondary" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
+          {h.founder_intro_link_label && <a class="btn btn-secondary pink-outline" href={h.founder_intro_link_url}>{h.founder_intro_link_label}</a>}
         </div>
       </div>
     </section>
   )}
 
-  <!-- ── Hero ── -->
-  <section class="hero" id="top">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        {h.hero_heading && <h2>{h.hero_heading}</h2>}
-        {h.hero_lead && <p class="lead">{h.hero_lead}</p>}
-        {h.hero_paragraphs?.map(paragraph => <p class="hero-intro">{paragraph}</p>)}
-        {h.eyebrow && <p class="hero-location">{h.eyebrow}</p>}
-        {h.hero_note && <p class="muted hero-note">{h.hero_note}</p>}
-        <div class="actions">
-          {h.cta_primary_label && (
-            <a class="btn btn-primary" href={h.cta_primary_url}>{h.cta_primary_label}</a>
-          )}
-          {h.cta_secondary_label && (
-            <a class="btn btn-secondary" href={h.cta_secondary_url}>{h.cta_secondary_label}</a>
-          )}
+  <section class="hero combined-home-section" id="top">
+    <div class="container" id="difference">
+      {h.hero_heading && <h2>{h.hero_heading}</h2>}
+      {h.hero_lead && <p class="lead">{h.hero_lead}</p>}
+      {h.hero_paragraphs?.map(paragraph => <p class="hero-intro">{paragraph}</p>)}
+      {h.features?.length > 0 && (
+        <div class="feature-grid">
+          {h.features.map((f) => (
+            <article class="feature skill-feature">
+              {f.image && <img src={f.image} alt={f.image_alt || ''} loading="lazy" width="900" height="600" />}
+              <h3>{f.heading}</h3>
+              <p>{f.body}</p>
+            </article>
+          ))}
         </div>
+      )}
+      {h.features_heading && <p class="combined-conclusion">{h.features_heading}</p>}
+      <div class="combined-experience" id="experience">
+        {phases.length > 0 && (
+          <details class="experience-disclosure">
+            <summary class="btn btn-primary"><span>{h.experience_button_label || 'The ConnectEd experience'}</span><span class="experience-toggle" aria-hidden="true"></span></summary>
+            <div class="experience-content">
+              <div class="page-intro">
+                {h.phases_heading && <h2>{h.phases_heading}</h2>}
+                {h.phases_intro && <p>{h.phases_intro}</p>}
+              </div>
+              <div class="feature-grid is-four">
+                {phases.map((p) => (
+                  <article class="feature">
+                    <h3>{p.heading}</h3>
+                    <p>{p.body}</p>
+                  </article>
+                ))}
+              </div>
+              {h.actions && (
+                <div class="actions">
+                  {h.actions.map((a) => (
+                    <a class={`btn btn-${a.style ?? 'secondary'}`} href={a.url}>{a.label}</a>
+                  ))}
+                </div>
+              )}
+            </div>
+          </details>
+        )}
+        {h.cta_secondary_label && (
+          <a class="btn btn-secondary pink-outline" href={h.cta_secondary_url}>{h.cta_secondary_label}</a>
+        )}
       </div>
-
-      <ImageSlot
-        src={h.hero_image}
-        alt={h.hero_image_alt}
-        placeholder={h.hero_image_placeholder}
-        class="is-hero"
-      />
     </div>
   </section>
 
@@ -134,59 +156,6 @@ const phases = how.data.phases ?? [];
             <span aria-hidden="true">›</span>
           </button>
         </div>
-      </div>
-    </section>
-  )}
-
-  <!-- ── What makes ConnectEd different ── -->
-  {h.features && h.features.length > 0 && (
-    <section id="difference">
-      <div class="container">
-        <div class="page-intro">
-          {h.features_heading && <h2>{h.features_heading}</h2>}
-          {h.features_intro && <p>{h.features_intro}</p>}
-        </div>
-        <div class="feature-grid">
-          {h.features.map((f) => (
-            <article class="feature skill-feature">
-              {f.image && <img src={f.image} alt={f.image_alt || ''} loading="lazy" width="900" height="600" />}
-              <h3>{f.heading}</h3>
-              <p>{f.body}</p>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  )}
-
-  <!-- ── The ConnectEd Experience ── -->
-  {phases.length > 0 && (
-    <section id="experience">
-      <div class="container">
-        <details class="experience-disclosure">
-          <summary class="btn btn-primary"><span>{h.experience_button_label || 'The ConnectEd experience'}</span><span class="experience-toggle" aria-hidden="true"></span></summary>
-          <div class="experience-content">
-        <div class="page-intro">
-          {h.phases_heading && <h2>{h.phases_heading}</h2>}
-          {h.phases_intro && <p>{h.phases_intro}</p>}
-        </div>
-        <div class="feature-grid is-four">
-          {phases.map((p) => (
-            <article class="feature">
-              <h3>{p.heading}</h3>
-              <p>{p.body}</p>
-            </article>
-          ))}
-        </div>
-        {h.actions && (
-          <div class="actions">
-            {h.actions.map((a) => (
-              <a class={`btn btn-${a.style ?? 'secondary'}`} href={a.url}>{a.label}</a>
-            ))}
-          </div>
-        )}
-          </div>
-        </details>
       </div>
     </section>
   )}
@@ -239,3 +208,36 @@ const phases = how.data.phases ?? [];
     update();
   });
 </script>
+
+<style>
+  .combined-home-section h2,
+  .combined-home-section .lead,
+  .combined-home-section .hero-intro { width: 100%; max-width: none; }
+
+  .combined-home-section .feature-grid { margin-block: 2rem; }
+  .combined-conclusion {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-brand-forest);
+    background: var(--color-brand-pink);
+    border-radius: 12px;
+  }
+
+  .combined-experience {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .combined-experience .experience-disclosure { margin: 0; text-align: center; }
+  .combined-experience .experience-disclosure[open] { flex-basis: 100%; }
+  .combined-experience .experience-content { text-align: left; }
+
+  a.btn.pink-outline { border: 2px solid #bc6e68; }
+  :global([data-theme="dark"]) a.btn.pink-outline { border-color: #e8a6a0; }
+  a.btn.pink-outline:hover { box-shadow: 0 0 0 2px #bc6e6840; }
+</style>
