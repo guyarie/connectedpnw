@@ -906,8 +906,21 @@ footer {
 .skill-feature img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-lg); margin-bottom: var(--space-5); }
 .skill-feature p { color: var(--color-text); }
 #difference { padding-bottom: var(--space-6); }
+#top.combined-home-section {
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, var(--color-brand-forest), var(--color-brand-pink) 58%, var(--color-brand-cream)) top / 100% 8px no-repeat,
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--color-brand-forest) 10%, var(--color-brand-cream)),
+      color-mix(in srgb, var(--color-brand-pink) 16%, var(--color-brand-cream)) 18%,
+      var(--color-brand-cream) 48%
+    );
+}
+#top.combined-home-section #difference { background: transparent; }
 #experience { padding-top: var(--space-4); }
 .experience-disclosure > summary { display: flex; width: fit-content; max-width: 100%; margin-inline: auto; gap: var(--space-4); cursor: pointer; list-style: none; }
+.combined-experience .btn { border-color: var(--color-brand-pink); }
 .experience-disclosure > summary::-webkit-details-marker { display: none; }
 .experience-toggle { width: 12px; height: 12px; position: relative; flex: 0 0 12px; }
 .experience-toggle::before, .experience-toggle::after { content: ''; position: absolute; background: currentColor; left: 0; top: 5px; width: 12px; height: 2px; }
