@@ -3,25 +3,13 @@ title: "ConnectEd PNW — Hoping to build a lasting relationship?"
 description: "Want more than a first date? Learn and practice the skills that help you build a lasting relationship, with coaching and community in Bellevue. Meet us for a free conversation."
 
 # ── Hero ──────────────────────────────────────────────────────────────
-eyebrow: "Join us for an in-person experience in Bellevue."
 hero_heading: "A first date opens the door. Learn how to build what comes next."
 hero_lead: "Dating should be more than awkward first dates, endless swiping, and wondering where you stand. It should be fun, exciting, and an opportunity to discover more about yourself and others."
 hero_paragraphs:
-  - "At ConnectEd, we’re bringing dating back to real life. We bring small groups of singles together to learn, laugh, explore, and practice the skills that make great relationships possible. Think fun nights out, meaningful conversations, guided practice dates, interactive workshops, and expert coaching to help you navigate it all."
-  - "We’ve created a space where you can be curious, take chances, try something different, and grow alongside others—all while having fun."
-
-hero_note: "Free introductory conversation • 20 minutes on Zoom • No obligation"
-
-cta_primary_label: "Book a free conversation"
-
-cta_primary_url: "https://tidycal.com/team/connectedpnw/intro-call"
+  - "At ConnectEd, we’re bringing dating back to real life. We bring small groups of singles together in person in Bellevue to learn, laugh, explore, and practice the skills that make great relationships possible. Think fun nights out, meaningful conversations, guided practice dates, interactive workshops, and expert coaching to help you navigate it all."
 
 cta_secondary_label: "See how it works"
 cta_secondary_url: "/how-it-works"
-hero_image: "/images/new-hero-image.png"
-hero_image_alt: "Participants talking together around a table"
-# Shown in place of the image if hero_image is left blank.
-hero_image_placeholder: "Warm candid image of a diverse cohort interacting"
 
 # ── Upcoming events ──────────────────────────────────────────────────
 events_heading: "Come connect with us"
@@ -59,8 +47,6 @@ tips_link_url: "/blog/#first-date-tip"
 # ── What makes ConnectEd different ────────────────────────────────────
 features_heading: "Dating is a skill worth doing right."
 
-features_intro: "A first date is just the beginning. Practice the skills that help a connection grow—with support, shared experiences, and room to be yourself."
-
 features:
   - heading: "Practice, not just talk."
     body: "Try sharing what matters, listening, and navigating differences as you spend time together in real life."
@@ -72,8 +58,8 @@ features:
     image_alt: "Nina and Miri welcoming people at a ConnectEd event."
   - heading: "A real community."
     body: "Get to know other singles, share a laugh, and enjoy learning alongside people who want connection too."
-    image: "/images/home/find-your-people.webp"
-    image_alt: "A small group enjoying a board game together around a table."
+    image: "/images/new-hero-image.png"
+    image_alt: "People chatting on a porch overlooking a lake."
 
 # ── A brief overview; the full sequence lives on /how-it-works ──────────
 phases_heading: "A little learning. A little adventure. A lot of connection."
@@ -89,7 +75,6 @@ actions:
     url: "/how-it-works"
   - label: "Have questions?"
     url: "/faq"
-
 
 # A brief personal introduction. The origin video lives on the Founders page.
 founder_intro_heading: "Hi, we’re Nina and Miri"
