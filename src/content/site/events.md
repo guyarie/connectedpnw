@@ -7,6 +7,19 @@ section_intro: "Come spend some time with us, meet other singles, or try a relat
 # Shown when there are no upcoming events listed.
 events_empty_note: "We don’t have any upcoming events on the calendar right now. We’d still love to meet you—book a free conversation with one of us to talk about what you’re looking for."
 events:
+  - id: "sip-sparkle-connect"
+    summary: "A relaxed evening to meet other single women, enjoy good conversation, and learn more about Connected."
+    date: "2026-12-29"
+    display_date: "Tuesday, December 29, 2026"
+    time: "7:00 pm Pacific"
+    name: "Sip, Sparkle, Connect: A Ladies’ Night"
+    location: "Cypress Lounge & Wine Bar at The Westin Bellevue · 600 Bellevue Way NE, Bellevue, WA 98004"
+    body: "A relaxed evening to meet other single women, enjoy good conversation, and learn more about Connected."
+    perks: [{"strong":"Free to attend","text":"Food and beverages will be available for purchase."}]
+    link_label: "RSVP for Ladies’ Night"
+    link_url: "/sip-sparkle-connect/"
+    image: "/images/sip-sparkle-connect.webp"
+    image_alt: "Sip, Sparkle, Connect: A Ladies’ Night by Connected PNW"
   - id: 'what-if-session-december-11'
     summary: 'A coffee meetup for therapists to meet colleagues, share referral interests, and explore ideas together.'
     date: '2026-12-11'

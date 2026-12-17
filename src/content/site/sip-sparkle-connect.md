@@ -1,0 +1,21 @@
+---
+title: "Sip, Sparkle, Connect: A Ladies’ Night"
+description: "A relaxed evening to meet other single women, enjoy good conversation, and learn more about Connected. Free to attend, December 29 at 7 pm in Bellevue."
+kicker: "Tuesday, December 29, 2026 · 7:00 pm · Free"
+section_heading: "Join us for a ladies’ night"
+section_intro: "A relaxed evening to meet other single women, enjoy good conversation, and learn more about Connected."
+hero_image: "/images/sip-sparkle-connect.webp"
+hero_image_alt: "Sip, Sparkle, Connect: A Ladies’ Night by Connected PNW"
+rsvp_details: [{"strong":"When","text":"Tuesday, December 29, 2026 · 7:00 pm Pacific"},{"strong":"Where","text":"Cypress Lounge & Wine Bar at The Westin Bellevue · 600 Bellevue Way NE, Bellevue, WA 98004"},{"strong":"Admission","text":"Free to attend. Food and beverages will be available for purchase."}]
+contact_form_action: "https://formspree.io/f/maqkzqvl"
+contact_subject: "New RSVP: Sip, Sparkle, Connect · December 29, 2026"
+contact_button_label: "RSVP for Ladies’ Night"
+contact_sending_label: "Registering…"
+contact_error_message: "We couldn’t complete your RSVP. Please try again."
+contact_note: "We’ll use your name and email to manage your RSVP and contact you about this event."
+rsvp_first_name_label: "First name"
+rsvp_last_name_label: "Last name"
+rsvp_email_label: "Email address"
+rsvp_success_heading: "You’re on the list!"
+rsvp_success_body: "See you Tuesday, December 29 at 7:00 pm at Cypress Lounge & Wine Bar at The Westin Bellevue · 600 Bellevue Way NE, Bellevue, WA 98004."
+---
