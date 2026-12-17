@@ -944,6 +944,7 @@ footer {
 @media (max-width:640px) {
   .brand-heading-banner { padding: var(--space-8) var(--space-5); }
   .experience-content { padding: var(--space-6); }
+  .combined-experience .experience-content .page-intro { display: none; }
 }
 
 /* ── Alternating story rows (home) ── */
