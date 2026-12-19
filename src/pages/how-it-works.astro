@@ -1,90 +1,124 @@
 ---
-import BrandHeading from '../components/BrandHeading.astro';
-import IntroCall from '../components/IntroCall.astro';
-import BookingAction from '../components/BookingAction.astro';
 import Base from '../layouts/Base.astro';
+import BrandHeading from '../components/BrandHeading.astro';
+import FoundingCohortCall from '../components/FoundingCohortCall.astro';
 import ImageSlot from '../components/ImageSlot.astro';
 import { getEntry } from 'astro:content';
 
-const how = await getEntry('site', 'how');
-const w = how.data;
-const phases = w.phases ?? [];
+const { data: how } = await getEntry('site', 'how');
+const phases = how.phases ?? [];
 ---
 
-<Base title={`${w.title} — ConnectEd PNW`} description={w.description}>
-
+<Base title={`${how.title} | ConnectEd PNW`} description={how.description}>
   <div class="page-hero how-page-hero">
     <div class="container">
-      <BrandHeading eyebrow={w.kicker} heading={w.section_heading} />
-      <div class="page-intro" style="margin-bottom:0;">
-        <BookingAction />
-      </div>
+      <BrandHeading eyebrow={how.kicker} heading={how.section_heading} />
     </div>
   </div>
 
-  {w.timeline_steps?.length > 0 && (
-    <section class="program-timeline-section" aria-labelledby="program-timeline-heading">
-      <div class="container">
-        <h2 id="program-timeline-heading">{w.timeline_heading}</h2>
-        <ol class="program-steps">
-          {w.timeline_steps.map((step, i) => <li><h3>{phases[i] ? <a href={`#phase-${phases[i].num}`}>{step.heading}</a> : step.heading}</h3><p>{step.body}</p></li>)}
-        </ol>
-      </div>
-    </section>
-  )}
-
-  <section class="program-details-section">
+  <section class="program-details-section" aria-label="Program steps">
     <div class="container">
-      <div class="phase-flow">
-        {phases.map((p) => (
-          <article class="phase" id={`phase-${p.num}`}>
-            <div class="phase-copy">
-              <h2>{p.heading}</h2>
-              {(p.detail ?? [p.body]).map((para) => <p>{para}</p>)}
-
-              {p.list && p.list.length > 0 && (
-                <>
-                  {p.list_heading && <h3>{p.list_heading}</h3>}
-                  <ul class="phase-list">
-                    {p.list.map((item) => <li>{item}</li>)}
-                  </ul>
-                </>
-              )}
-
-              {p.list_footnote_style !== "box" && p.list_footnote && p.list_footnote.trim().split(/\n\s*\n/).map((paragraph, index, paragraphs) => (paragraphs.length > 1 && index === 0 ? <h3 style="margin-top:var(--space-5);">{paragraph}</h3> : <p style={index === 0 ? "margin-top:var(--space-5);" : undefined}>{paragraph}</p>))}
-            </div>
-            <div class="phase-media">
-              <ImageSlot src={p.image} alt={p.image_alt} placeholder={p.image_placeholder} />
-              {p.list_footnote_style === "box" && p.list_footnote && (
-                <aside class="practice-week-box">
-                  {p.list_footnote.trim().split(/\n\s*\n/).map((paragraph, index) => index === 0 ? <h3>{paragraph}</h3> : <p>{paragraph}</p>)}
-                </aside>
-              )}
-            </div>
-          </article>
+      <ol class="phase-flow program-progression">
+        {phases.map((phase) => (
+          <li class="program-step" id={`phase-${phase.num}`}>
+            <span class="step-number" aria-hidden="true">{Number(phase.num)}</span>
+            <h2>{phase.heading}</h2>
+            {phase.coaching ? (
+              <>
+                <div class="step-content">
+                  <div>
+                    <h3>Practice in everyday life</h3>
+                    <p>{phase.body}</p>
+                  </div>
+                  <ImageSlot src={phase.image} alt={phase.image_alt} placeholder={phase.image_placeholder} />
+                </div>
+                <div class="step-content coaching-row">
+                  <div>
+                    <h3>{phase.coaching.heading}</h3>
+                    <p>{phase.coaching.body}</p>
+                  </div>
+                  <ImageSlot src={phase.coaching.image} alt={phase.coaching.image_alt} />
+                </div>
+              </>
+            ) : (
+              <div class="step-content">
+                <div>
+                  {(phase.detail ?? [phase.body]).map((paragraph) => <p>{paragraph}</p>)}
+                  {phase.list?.length > 0 && (
+                    <>
+                      {phase.list_heading && <h3>{phase.list_heading}</h3>}
+                      <ul class="phase-list">
+                        {phase.list.map((item) => <li>{item}</li>)}
+                      </ul>
+                    </>
+                  )}
+                  {phase.list_footnote && <p class="step-note">{phase.list_footnote}</p>}
+                </div>
+                <ImageSlot src={phase.image} alt={phase.image_alt} placeholder={phase.image_placeholder} />
+              </div>
+            )}
+          </li>
         ))}
+      </ol>
+
+      <div class="program-value pricing-link" id="program-investment">
+        <p><em>Now enrolling our founding spring cohort for singles 26+</em></p>
+        <a class="btn btn-secondary pink-outline" href="/pricing/">See what’s included and what it costs</a>
       </div>
 
-      <aside class="panel program-value" id="program-investment">
-        <h2>{w.value_heading}</h2>
-        <p>{w.value_intro}</p>
-        <p class="muted">{w.value_note}</p>
-        {w.benefit_body && (
-          <div class="program-benefit">
-            {w.benefit_heading && <h3>{w.benefit_heading}</h3>}
-            <p>{w.benefit_body}</p>
-          </div>
-        )}
-      </aside>
-      <div class="program-value"><IntroCall /></div>
-      {w.actions && (
-        <div class="actions" style="margin-top:clamp(3rem,6vw,4.5rem);">
-          {w.actions.map((a) => (
-            <a class={`btn btn-${a.style ?? 'secondary'}`} href={a.url}>{a.label}</a>
+      <div class="program-value"><FoundingCohortCall founder="Nina" /></div>
+      {how.actions && (
+        <div class="actions page-actions">
+          {how.actions.map((action) => (
+            <a class={`btn btn-${action.style ?? 'secondary'}`} href={action.url}>{action.label}</a>
           ))}
         </div>
       )}
     </div>
   </section>
-
 </Base>
+
+<style>
+  .how-page-hero { padding-block: clamp(1.4rem, 3.5vw, 3rem); }
+  .how-page-hero :global(.brand-heading-banner) { padding-block: clamp(1rem, 3.5vw, 2rem); }
+  .how-page-hero :global(.brand-heading-eyebrow) { text-transform: none; margin-bottom: .35rem; }
+  .program-progression {
+    --rail-inset: clamp(1.5rem, 4vw, 3rem);
+    position: relative;
+    list-style: none;
+    padding-inline-start: var(--rail-inset);
+    border-inline-start: 2px solid var(--color-brand-pink);
+    margin-inline-start: 1rem;
+  }
+  .program-step { position: relative; scroll-margin-top: 7rem; }
+  .step-number {
+    position: absolute;
+    inset-inline-start: calc(-1 * var(--rail-inset) - 1.0625rem);
+    inset-block-start: .15rem;
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: var(--color-brand-pink);
+    color: var(--color-brand-forest);
+    font-weight: 700;
+  }
+  h2 { max-width: none; }
+  .step-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(1rem, 4vw, 3rem);
+  }
+  .step-content h3 { font-size: 1.125rem; }
+  .coaching-row { margin-top: clamp(1rem, 4vw, 3rem); }
+  .step-note { margin-top: 1rem; }
+  .pricing-link, .page-actions { text-align: center; }
+  .page-actions { justify-content: center; margin-top: 2rem; }
+  .pink-outline { border: 2px solid #bc6e68; }
+  :global([data-theme="dark"]) .pink-outline { border-color: #e8a6a0; }
+  @media (max-width: 760px) {
+    .step-content { grid-template-columns: 1fr; }
+  }
+</style>

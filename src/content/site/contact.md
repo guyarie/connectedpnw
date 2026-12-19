@@ -18,7 +18,7 @@ contact_phone: "(360) 797-5175"
 tiktok_url: "https://www.tiktok.com/@connectedpnw"
 instagram_url: "https://www.instagram.com/pnw.connected"
 facebook_url: "https://www.facebook.com/people/Connected-PNW/61590472781029/"
-contact_program_details: "We meet in person in Bellevue, serving the Seattle/Eastside area. You’ll learn and practice relationship skills with coaching and support in an educational program separate from therapy. Our first group begins in January 2027 and is for heterosexual adults ages 26 and up. We’ll talk with you about your life stage, dating experience, and goals to see whether the group feels right."
+contact_program_details: "We meet in person in Bellevue, serving the Seattle/Eastside area. You’ll learn and practice relationship skills with coaching and support in an educational program separate from therapy. Our founding spring cohort is for straight singles ages 26 and up. We’ll talk with you about your life stage, dating experience, and goals to see whether the group feels right."
 contact_commitment: "We’ll work together over approximately 5–6 months."
 contact_button_label: "Send a question"
 
@@ -26,9 +26,9 @@ contact_sending_label: "Sending…"
 contact_error_message: "Something went wrong — please try again."
 contact_subject: "Website question — ConnectEd PNW"
 
-cta_label: "Book a free conversation"
+cta_label: "Book a free intro Zoom"
 
-contact_nav_label: "Book a free conversation"
+contact_nav_label: "Book a free intro Zoom"
 
 scheduling_note: "Choose a time in our calendar. That’s all you need to do to book a conversation."
 scheduling_fallback: "Can’t find a time that works? Send us a question below or call us."

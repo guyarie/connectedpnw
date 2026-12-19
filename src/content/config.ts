@@ -23,6 +23,7 @@ const phase = z.object({
   image_alt: z.string().optional(),
   image_placeholder: z.string().optional(),
   detail: z.array(z.string()).optional(),
+  coaching: card.optional(),
   list_heading: z.string().optional(),
   list: z.array(z.string()).optional(),
   list_footnote: z.string().optional(),
@@ -76,6 +77,7 @@ const site = defineCollection({
     // Hero (home)
     eyebrow: z.string().optional(),
     hero_heading: z.string().optional(),
+    hero_accent: z.string().optional(),
     hero_lead: z.string().optional(),
     hero_paragraphs: z.array(z.string()).optional(),
     hero_note: z.string().optional(),
@@ -172,6 +174,8 @@ const site = defineCollection({
     benefit_heading: z.string().optional(),
     benefit_body: z.string().optional(),
     value_intro: z.string().optional(),
+    value_inclusions: z.array(z.string()).optional(),
+    value_after: z.string().optional(),
     value_note: z.string().optional(),
     // Contact
     contact_program_details: z.string().optional(),
