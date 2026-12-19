@@ -3,9 +3,6 @@ title: How it works
 description: See how singles 26+ learn and practice relationship skills through workshops, Social Nights, and weekly coaching in Bellevue.
 kicker: How it works
 section_heading: Your experience, step by step
-actions:
-  - label: Have questions?
-    url: /faq
 phases:
   - num: '01'
     heading: Learn & Meet

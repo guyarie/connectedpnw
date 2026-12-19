@@ -2,6 +2,7 @@
 import BrandHeading from '../components/BrandHeading.astro';
 import Base from '../layouts/Base.astro';
 import BookingAction from '../components/BookingAction.astro';
+import FoundingCohortCall from '../components/FoundingCohortCall.astro';
 import { getEntry } from 'astro:content';
 
 const contact = await getEntry('site', 'contact');
@@ -80,21 +81,10 @@ const t = team.data;
     </section>
   )}
 
-  {t.cta_heading && (
-    <section>
-      <div class="container">
-        <div class="cta-band">
-          <h2>{t.cta_heading}</h2>
-          {t.cta_body && <p>{t.cta_body}</p>}
-          {t.cta_label && (
-            <div class="actions">
-              <a class="btn btn-primary" href={t.cta_url}>{t.cta_label}</a>
-              <a class="btn btn-secondary" href="/events">{contact.data.events_cta_label}</a>
-            </div>
-          )}
-        </div>
-      </div>
-    </section>
-  )}
+  <section>
+    <div class="container">
+      <FoundingCohortCall founder="Miri" />
+    </div>
+  </section>
 
 </Base>
