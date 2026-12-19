@@ -7,9 +7,9 @@ kicker: "Free • 20 minutes • Zoom"
 
 section_heading: "Let’s get to know each other"
 
-section_intro: "Maybe you’re ready to try something different. Maybe you’re still figuring out what you need. Either way, we’d be glad to talk. You’ll meet one of us, Miri or Nina, for a free 20-minute Zoom conversation about what you’re hoping for and how we can help. Bring your questions; there’s nothing to prepare and no obligation to join."
+section_intro: "Whether you’re ready to try something different or still figuring out what you need, we’d be glad to talk. You’ll meet one of us, Miri or Nina, to talk about what you’re hoping for and how we can help. Bring your questions. There’s nothing to prepare and no obligation to join."
 
-contact_note: "We’ll use your information to respond to your question. Optional email updates require your consent."
+contact_note: "We’ll use your information only to respond to your question, and we’ll only send you updates if you check the box above."
 
 contact_form_action: "https://formspree.io/f/maqkzqvl"
 mailerlite_form_action: "https://assets.mailerlite.com/jsonp/2489001/forms/192032452080830159/subscribe"
@@ -18,9 +18,9 @@ contact_phone: "(360) 797-5175"
 tiktok_url: "https://www.tiktok.com/@connectedpnw"
 instagram_url: "https://www.instagram.com/pnw.connected"
 facebook_url: "https://www.facebook.com/people/Connected-PNW/61590472781029/"
-contact_program_details: "We meet in person in Bellevue, serving the Seattle/Eastside area. You’ll learn and practice relationship skills with coaching and support in an educational program separate from therapy. Our founding spring cohort is for straight singles ages 26 and up. We’ll talk with you about your life stage, dating experience, and goals to see whether the group feels right."
+contact_program_details: "We meet in person in Bellevue, serving the Seattle/Eastside area. ConnectEd is a coaching program, separate from our clinical work, where you’ll learn and practice relationship skills with support along the way. The program runs about five to six months. Our founding Spring cohort is for singles ages 26 and up, and founding pricing and payment plans are available. During your intro call, we’ll talk about your life stage, dating experience, and goals to see whether the group is a good fit."
 contact_commitment: "We’ll work together over approximately 5–6 months."
-contact_button_label: "Send a question"
+contact_button_label: "Send my question"
 
 contact_sending_label: "Sending…"
 contact_error_message: "Something went wrong — please try again."
@@ -30,8 +30,8 @@ cta_label: "Book a free intro Zoom"
 
 contact_nav_label: "Book a free intro Zoom"
 
-scheduling_note: "Choose a time in our calendar. That’s all you need to do to book a conversation."
-scheduling_fallback: "Can’t find a time that works? Send us a question below or call us."
+scheduling_note: "Just pick a time on our calendar. That’s it."
+scheduling_fallback: "Can’t find a time that works? Send us a question below or call us at"
 # Shown instead of the line above when contact_phone is blank.
 scheduling_fallback_no_phone: "Can’t find a time that works? Send us a question below."
 events_cta_label: "Meet us at an upcoming event"

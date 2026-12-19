@@ -1,8 +1,7 @@
 ---
 import BrandHeading from '../components/BrandHeading.astro';
-const contact = await getEntry('site', 'contact');
 import Base from '../layouts/Base.astro';
-import BookingAction from '../components/BookingAction.astro';
+import FoundingCohortCall from '../components/FoundingCohortCall.astro';
 import { getEntry } from 'astro:content';
 import { isUpcoming } from '../lib/events.js';
 
@@ -21,7 +20,6 @@ const past = all.filter((ev) => !isUpcoming(ev.date)).reverse();
       <BrandHeading eyebrow={e.kicker} heading={e.section_heading} />
       <div class="page-intro" style="margin-bottom:0;">
         {e.section_intro && <p class="lead" style="margin-bottom:0;">{e.section_intro}</p>}
-        <BookingAction />
       </div>
     </div>
   </div>
@@ -90,8 +88,8 @@ const past = all.filter((ev) => !isUpcoming(ev.date)).reverse();
         </div>
       )}
 
+      <div class="program-value"><FoundingCohortCall founder="Miri" /></div>
       <div class="actions" style="margin-top:var(--space-10);">
-        <a class="btn btn-primary" href={contact.data.contact_redirect_url}>{contact.data.cta_label}</a>
         <a class="btn btn-pink" href="/">Back to home</a>
       </div>
     </div>

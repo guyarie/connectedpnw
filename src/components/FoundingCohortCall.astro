@@ -18,6 +18,7 @@ const { data: contact } = await getEntry('site', 'contact');
       <a class="btn btn-primary" href={contact.contact_redirect_url}>{contact.cta_label}</a>
     </div>
     <p class="pricing-note"><em>Founding cohort pricing for our spring group.</em></p>
+    <slot />
   </div>
   <img src={`/images/spring-cohort/${founder.toLowerCase()}-intro-zoom.webp`} alt={`Illustration of ${founder} on an introductory video call`} loading="lazy" width="1100" height={founder === 'Miri' ? 747 : 733} />
 </div>

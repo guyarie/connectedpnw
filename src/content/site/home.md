@@ -1,13 +1,13 @@
 ---
 title: Build relationship skills. Date with confidence. | ConnectEd PNW
-description: ConnectEd is an in-person program in Bellevue where small groups learn and practice relationship skills you can use from the first date through the life of a relationship.
-eyebrow: Now enrolling our founding spring cohort
+description: ConnectEd is an in-person program in Bellevue where small groups learn and practice skills you can use from the first date through the life of a relationship.
+eyebrow: Now enrolling our founding Spring cohort
 hero_heading: Build relationship skills.
 hero_accent: Date with confidence.
 hero_note: For singles 26+ who want more than the apps can offer.
 hero_lead: Dating doesn’t have to mean endless swiping, awkward first dates, and wondering where you stand. Nobody’s born knowing how to do this well, and these are skills you can learn.
 hero_paragraphs:
-  - ConnectEd is an in-person program in Bellevue where small groups learn and practice relationship skills you can use from the first date through the life of a relationship.
+  - ConnectEd is an in-person program in Bellevue where small groups learn and practice skills you can use from the first date through the life of a relationship.
 hero_image: /images/home/practice-mini-golf.webp
 hero_image_alt: Two people getting to know each other while playing mini-golf
 cta_primary_label: See what you’ll practice
@@ -22,7 +22,7 @@ phases_heading: The ConnectEd experience
 phases_intro: Six weeks of workshops and Social Nights, then about three months of practice dating with weekly coaching.
 features:
   - heading: Learn together
-    body: Learn relationship skills in workshops with other singles who want connection, too. Then put them to use at Social Nights.
+    body: In half-day workshops, you’ll build relationship skills alongside other singles who want connection, too. At Social Nights, you’ll put them into practice.
     image: /images/spring-cohort/learn-together.webp
     image_alt: Workshop participants sitting in a circle of chairs, listening as someone speaks
   - heading: Practice with support

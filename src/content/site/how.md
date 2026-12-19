@@ -6,17 +6,18 @@ section_heading: Your experience, step by step
 phases:
   - num: '01'
     heading: Learn & Meet
-    body: We’ll begin with three relationship workshops and shared social experiences over about six weeks. You’ll get to know the other people in your group, explore what you want in a relationship, and try new ways of connecting.
+    body: We’ll begin with a 90-minute meeting, just you and the two of us, to get to know you, your goals, and your strengths and challenges. From there, you’ll join three relationship workshops and Social Nights over about six weeks. You’ll get to know the other people in your group, explore what you want in a relationship, and try new ways of connecting.
     image: /images/journey-group-learning-wide.png
     image_alt: Participants in a workshop conversation
     detail:
-      - We’ll begin with three relationship workshops and shared social experiences over about six weeks. You’ll get to know the other people in your group, explore what you want in a relationship, and try new ways of connecting.
+      - We’ll begin with a 90-minute meeting, just you and the two of us, to get to know you, your goals, and your strengths and challenges. From there, you’ll join three relationship workshops and Social Nights over about six weeks. You’ll get to know the other people in your group, explore what you want in a relationship, and try new ways of connecting.
       - In workshops, we’ll introduce new skills. At Social Nights, you’ll try them out in a relaxed, social setting.
     list_heading: What you’ll experience
     list:
-      - Three four-hour relationship workshops
+      - A 90-minute personal meeting with Miri and Nina
+      - Three half-day relationship workshops
       - Guided exercises in listening, communication, and expressing what matters
-      - Time to explore your relationship patterns, along with boundaries, consent, attraction, and intimacy.
+      - Time to explore your relationship patterns, along with boundaries, consent, attraction, and intimacy
       - Social Nights where you can connect through shared activities
     list_footnote: Come as you are. You don’t need to arrive feeling confident or have a particular level of dating experience.
   - num: '02'
@@ -45,10 +46,10 @@ phases:
       image_alt: Miri listening to two practice partners during a coaching session
   - num: '04'
     heading: Stay Connected
-    body: Finishing the program doesn’t have to mean saying goodbye. You can stay connected through our ConnectEd Social Club for graduates.
+    body: Finishing the program doesn’t have to mean saying goodbye. Through our ConnectEd Social Club for graduates, you can keep in touch with your group and meet graduates from other cohorts who’ve been through the same experience.
     image: /images/journey-social-bowling.png
     image_alt: A relaxed group social outing
     detail:
-      - Finishing the program doesn’t have to mean saying goodbye. You can stay connected through our ConnectEd Social Club for graduates.
-      - Join optional ticketed social events when something interests you and fits your schedule. Keep using what you’ve learned, and spend time with people who’ve been through the program with you.
+      - Finishing the program doesn’t have to mean saying goodbye. Through our ConnectEd Social Club for graduates, you can keep in touch with your group and meet graduates from other cohorts who’ve been through the same experience.
+      - Join optional social events when something interests you and fits your schedule, and keep using what you’ve learned with people who understand the journey.
 ---
