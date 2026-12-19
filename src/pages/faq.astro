@@ -1,6 +1,6 @@
 ---
 import BrandHeading from '../components/BrandHeading.astro';
-import IntroCall from '../components/IntroCall.astro';
+import FoundingCohortCall from '../components/FoundingCohortCall.astro';
 import BookingAction from '../components/BookingAction.astro';
 import Base from '../layouts/Base.astro';
 import { getEntry } from 'astro:content';
@@ -47,7 +47,7 @@ const categories = [...new Set((f.faqs ?? []).map(item => item.category ?? ''))]
           ))}
         </div></div>))}</>
       )}
-      <div class="program-value"><IntroCall /></div>
+      <div class="program-value"><FoundingCohortCall founder="Nina" /></div>
       {f.actions && (
         <div class="actions" style="margin-top:var(--space-10);">
           {f.actions.map((a) => (

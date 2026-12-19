@@ -10,7 +10,7 @@ A multi-page static website for **Connected PNW**, a guided dating and relationa
 - **Hosting**: Self-hosted on **eli** (home mini PC). Nginx serves `dist/` on `127.0.0.1:8080` only. Visitors reach it through a **Cloudflare Tunnel** (`eli-connectedpnw`, service `cloudflared-connectedpnw` on eli) in the connectedpnw.com Cloudflare account — routes for `connectedpnw.com`, `www` and a test address `eli-test`. No port-forwards, no DuckDNS.
 - **Deploy**: A **GitHub Actions self-hosted runner runs on eli** (label `eli`). On push to `main` it builds on the box and publishes locally with `rsync` to `/var/www/connectedpnw/dist/` — no SSH, no deploy secrets (`.github/workflows/deploy.yml`).
 - **TLS**: Terminated by Cloudflare at the edge (Always Use HTTPS on); no origin certificate or certbot.
-- **Booking**: Scheduling buttons link straight to TidyCal (`contact_redirect_url` in `contact.md`), using the shared `src/components/BookingAction.astro` and `IntroCall.astro`. Booking does not go through Formspree or MailerLite.
+- **Booking**: Scheduling buttons link straight to TidyCal (`contact_redirect_url` in `contact.md`), using the shared `src/components/BookingAction.astro` and the bottom-of-page `FoundingCohortCall.astro` card (pass `founder="Miri"` or `"Nina"`, alternating page to page; `IntroCall.astro` is no longer used). Booking does not go through Formspree or MailerLite.
 - **Forms**: Formspree — form ID configured in `contact.md` (`contact_form_action`). The `/contact` form is an optional question form; MailerLite only receives visitors who tick the consent box
 - **Email**: Cloudflare Email Routing → personal Gmail accounts
 - **Analytics**: Plausible CE self-hosted at `analytics.16jets.com` (mini-PC, Docker, Cloudflare Tunnel)

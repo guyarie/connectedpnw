@@ -1,7 +1,7 @@
 ---
 import BrandHeading from '../../components/BrandHeading.astro';
 import Base from '../../layouts/Base.astro';
-import IntroCall from '../../components/IntroCall.astro';
+import FoundingCohortCall from '../../components/FoundingCohortCall.astro';
 import BlogCover from '../../components/BlogCover.astro';
 import PracticeTip from '../../components/PracticeTip.astro';
 import { getCollection, getEntry } from 'astro:content';
@@ -77,7 +77,7 @@ const formatDate = (date: Date) =>
           ))}
         </div>
       )}
-      <div class="program-value"><IntroCall /></div>
+      <div class="program-value"><FoundingCohortCall founder="Miri" /></div>
     </div>
   </section>
 </Base>
