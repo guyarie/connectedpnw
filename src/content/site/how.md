@@ -1,81 +1,57 @@
 ---
-title: "How we’ll work together"
-description: "Learn, meet other singles, and practice building a connection over time. Explore our 5–6 month program of workshops, introductory dates, and weekly coaching in Bellevue."
-kicker: "How It Works"
-section_heading: "From a first conversation to a deeper connection"
-section_intro: "A first date opens the door. What you do together over time gives a relationship room to grow. We’ll help you practice both: getting started and building what comes next. We meet in person in Bellevue, serving the Seattle/Eastside area, over approximately 5–6 months."
-timeline_heading: "Your experience, step by step"
-# Rendered as a responsive timeline, with the same steps as the detailed sections.
-timeline_steps:
-  - heading: "Learn & Meet"
-    body: "Get to know each other through three relationship workshops and shared social experiences over about six weeks."
-  - heading: "Explore Connections"
-    body: "Meet potential practice partners on three introductory dates, then choose someone to learn with who also chooses you."
-  - heading: "Practice Dating"
-    body: "Spend about three months practicing in everyday dating situations, with professional coaching every week."
-  - heading: "Stay Connected"
-    body: "Keep in touch and enjoy optional social events with others who’ve completed the program."
-# Extra buttons at the foot of the page. The scheduling button above them comes from contact.md.
+title: How it works
+description: See how singles 26+ learn and practice relationship skills through workshops, Social Nights, and weekly coaching in Bellevue.
+kicker: How it works
+section_heading: Your experience, step by step
 actions:
-  - label: "Have questions?"
-    url: "/faq"
+  - label: Have questions?
+    url: /faq
 phases:
-  - num: "01"
-    heading: "Learn & Meet"
-    body: "Get to know each other through three relationship workshops and shared social experiences over about six weeks."
-    image: "/images/journey-group-learning-wide.png"
-    image_alt: "Participants in a workshop conversation"
+  - num: '01'
+    heading: Learn & Meet
+    body: We’ll begin with three relationship workshops and shared social experiences over about six weeks. You’ll get to know the other people in your group, explore what you want in a relationship, and try new ways of connecting.
+    image: /images/journey-group-learning-wide.png
+    image_alt: Participants in a workshop conversation
     detail:
-      - "We’ll begin with three relationship workshops and shared social experiences over about six weeks. You’ll get to know the other people in your group, explore what you want in a relationship, and try new ways of connecting."
-      - "In workshops, we’ll introduce skills you can use. At Social Nights, you’ll have a chance to try them while spending time together."
-    list_heading: "What you’ll experience"
+      - We’ll begin with three relationship workshops and shared social experiences over about six weeks. You’ll get to know the other people in your group, explore what you want in a relationship, and try new ways of connecting.
+      - In workshops, we’ll introduce new skills. At Social Nights, you’ll try them out in a relaxed, social setting.
+    list_heading: What you’ll experience
     list:
-      - "Three four-hour relationship workshops"
-      - "Guided exercises in listening, communication, and expressing what matters"
-      - "Time to explore your patterns, boundaries, consent, attraction, and intimacy"
-      - "Social Nights where you can connect through shared activities"
-    list_footnote: "Come as you are. You don’t need to arrive feeling confident or have a particular level of dating experience."
-  - num: "02"
-    heading: "Explore Connections"
-    body: "Meet potential practice partners on three introductory dates, then choose someone to learn with who also chooses you."
-    image: "/images/journey-practice-walk.png"
-    image_alt: "Two people walking and talking outdoors"
+      - Three four-hour relationship workshops
+      - Guided exercises in listening, communication, and expressing what matters
+      - Time to explore your relationship patterns, along with boundaries, consent, attraction, and intimacy.
+      - Social Nights where you can connect through shared activities
+    list_footnote: Come as you are. You don’t need to arrive feeling confident or have a particular level of dating experience.
+  - num: '02'
+    heading: Explore Connections
+    body: Before Practice Dating begins, you’ll have three short meetings with potential practice partners to see how the conversation flows and who you’d feel comfortable learning with.
+    image: /images/journey-practice-walk.png
+    image_alt: Two people walking and talking outdoors
     detail:
-      - "You’ll meet potential practice partners through three introductory dates. Notice how conversation feels, what you enjoy, and whom you would feel comfortable learning with."
-      - "You and your practice partner both choose to work together. You’re making a commitment to learn together; romantic attraction and physical involvement aren’t expected."
-    list_heading: "What you’ll experience"
+      - Before Practice Dating begins, you’ll have three short meetings with potential practice partners to see how the conversation flows and who you’d feel comfortable learning with.
+      - 'Practice partnerships are mutual: you both choose to work together. It’s a commitment to learn side by side, with no expectation of romance or physical intimacy.'
+    list_heading: What you’ll experience
     list:
-      - "Three introductory dates with potential practice partners"
-      - "A chance to notice your preferences, boundaries, and ways of relating"
-      - "A choice you both make about continuing as practice partners"
-    list_footnote: "Have questions about partner selection? We’ll talk through the process during your free introductory conversation."
-  - num: "03"
-    heading: "Practice Dating"
-    body: "Spend about three months practicing in everyday dating situations, with professional coaching every week."
-    image: "/images/journey-practice-dinner-date.webp"
-    image_alt: "Two adults smiling and talking over dinner at a neighborhood restaurant"
+      - Three short meetings with potential practice partners
+      - A chance to notice your preferences, boundaries, and ways of relating
+      - A choice you both make about continuing as practice partners
+    list_footnote: Have questions about partner selection? We’ll talk through the process during your free introductory conversation.
+  - num: '03'
+    heading: Practice Dating
+    body: 'Once you’ve chosen each other, you’ll plan time together: a movie, dinner out or cooking at home, a concert, dancing, or an evening with friends. Coffee and walks count, too. Choose activities you’re both comfortable with, and practice sharing preferences, setting boundaries, and working through differences as you get to know each other.'
+    image: /images/journey-practice-dinner-date.webp
+    image_alt: Two adults smiling and talking over dinner at a neighborhood restaurant
+    coaching:
+      heading: Partner coaching
+      body: You’ll have coaching every week, alternating between one-on-one sessions with your coach and joint sessions with your practice partner. You’ll talk through what happened, practice giving and receiving feedback with care, and decide what to try next. Your coach can help you work through boundaries, disagreements, and repair.
+      image: /images/spring-cohort/miri-coaching.webp
+      image_alt: Miri listening to two practice partners during a coaching session
+  - num: '04'
+    heading: Stay Connected
+    body: Finishing the program doesn’t have to mean saying goodbye. You can stay connected through our ConnectEd Social Club for graduates.
+    image: /images/journey-social-bowling.png
+    image_alt: A relaxed group social outing
     detail:
-      - "This is where you get to practice what happens beyond the first few dates. For about three months, you and your practice partner will plan time together: a movie, dinner out or cooking together, a concert, dancing, or an evening with friends. Coffee and walks count, too. Choose things you both feel comfortable doing, and practice sharing preferences, setting boundaries, and working through differences as you get to know each other."
-      - "You’ll have coaching every week. One week, you each meet separately with a coach. The following week, you come together for “couple coaching.” That rhythm continues throughout your practice partnership. You’ll talk through what happened, notice patterns, and decide what to try next."
-    list_heading: "What you’ll experience"
-    list:
-      - "Regular real-world practice outside coaching sessions"
-      - "Alternating weeks of separate individual coaching and joint “couple coaching”"
-      - "Time to talk through what happened, with thoughtful feedback"
-      - "Support with communication, boundaries, disagreements, and repair"
-    list_footnote_style: "box"
-    list_footnote: "What might a week at ConnectEd look like?\n\nYou and your practice partner might choose a movie, make dinner together, or join friends for an evening out. Deciding what to do, sharing the planning, and spending time together all offer opportunities to practice expressing preferences, communicating boundaries, and navigating differences.\n\nIn coaching, you reflect on the experience and choose what to practice next. We recommend at least two hours of paired practice per week, with the timing arranged together."
-  - num: "04"
-    heading: "Stay Connected"
-    body: "Keep in touch and enjoy optional social events with others who’ve completed the program."
-    image: "/images/journey-social-bowling.png"
-    image_alt: "A relaxed group social outing"
-    detail:
-      - "Finishing the program doesn’t have to mean saying goodbye. You can stay connected through our ConnectEd Social Club for graduates."
-      - "Join optional ticketed social events when something interests you and fits your schedule. You’ll keep putting what you’ve learned into everyday relationships, with opportunities to spend time with people who’ve shared the experience."
-value_heading: "What’s included, and what it costs"
-benefit_heading: "Have Perks at Work through your employer?"
-benefit_body: "You may have access to a program discount through your employer’s Perks at Work account. Log in and search ConnectEd to see your offer, or ask us when we talk."
-value_intro: "The program costs $6,000 for our first group’s approximately 5–6 months together. That includes three workshops and social experiences, three introductory dates, choosing a practice partner together, and about three months of guided practice with weekly professional coaching. Afterward, you can join optional ticketed Social Club events."
-value_note: "Our first group begins in January 2027 and is for heterosexual adults ages 26 and up. We’ll talk with you about the schedule, your goals, and whether the group feels right for you during your free conversation."
+      - Finishing the program doesn’t have to mean saying goodbye. You can stay connected through our ConnectEd Social Club for graduates.
+      - Join optional ticketed social events when something interests you and fits your schedule. Keep using what you’ve learned, and spend time with people who’ve been through the program with you.
 ---

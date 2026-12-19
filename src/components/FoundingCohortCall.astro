@@ -1,0 +1,41 @@
+---
+import { getEntry } from 'astro:content';
+
+interface Props {
+  founder: 'Miri' | 'Nina';
+  headingId?: string;
+}
+
+const { founder, headingId } = Astro.props;
+const { data: contact } = await getEntry('site', 'contact');
+---
+
+<div class="cta-band cohort-call">
+  <div class="call-copy">
+    <h2 id={headingId}>Meet Miri or Nina</h2>
+    <p>Bring your toughest questions to a free 20-minute Zoom call. No sales pressure.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href={contact.contact_redirect_url}>{contact.cta_label}</a>
+    </div>
+    <p class="pricing-note"><em>Founding cohort pricing for our spring group.</em></p>
+  </div>
+  <img src={`/images/spring-cohort/${founder.toLowerCase()}-intro-zoom.webp`} alt={`Illustration of ${founder} on an introductory video call`} loading="lazy" width="1100" height={founder === 'Miri' ? 747 : 733} />
+</div>
+
+<style>
+  .cohort-call {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(1.25rem, 4vw, 3rem);
+    padding: clamp(1.25rem, 4vw, 3rem);
+    text-align: left;
+  }
+  .call-copy h2, .call-copy p { margin-inline: 0; }
+  .call-copy .actions { justify-content: flex-start; margin-bottom: 0; }
+  .call-copy .pricing-note { margin-top: .4rem; margin-bottom: 0; color: #3e342f; font-size: .8125rem; line-height: 1.4; }
+  .cohort-call img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); }
+  @media (max-width: 760px) {
+    .cohort-call { grid-template-columns: 1fr; }
+  }
+</style>

@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import { getEntry } from 'astro:content';
+
+const { data: pricing } = await getEntry('site', 'pricing');
+const { data: contact } = await getEntry('site', 'contact');
+---
+
+<Base title={`${pricing.title} | ConnectEd PNW`} description={pricing.value_intro}>
+  <section aria-labelledby="pricing-heading">
+    <div class="container">
+      <div class="panel pricing-panel">
+        <h1 id="pricing-heading">{pricing.title}</h1>
+        <p><strong>{pricing.value_heading}</strong><br />{pricing.value_intro}</p>
+        <p>{pricing.section_intro}</p>
+        <ul class="phase-list">
+          {pricing.value_inclusions?.map((inclusion) => <li>{inclusion}</li>)}
+        </ul>
+        <p>{pricing.value_after}</p>
+        <p class="muted">{pricing.value_note}</p>
+        <div class="program-benefit">
+          <h2>{pricing.benefit_heading}</h2>
+          <p>{pricing.benefit_body}</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href={contact.contact_redirect_url}>{contact.cta_label}</a>
+          <a class="btn btn-secondary" href="/how-it-works/">Back to how it works</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .pricing-panel { max-width: 52rem; margin-inline: auto; color: var(--color-text); }
+  h1 { max-width: none; font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  .phase-list { margin-block: 1rem; }
+</style>
