@@ -418,6 +418,15 @@ h3 { font-size: 1.35rem; margin-bottom: 0.75rem; }
   background: color-mix(in srgb, var(--color-text) 5%, transparent);
 }
 
+/* Pink “Back to home” style button (brand pink fill, forest text) */
+.btn-pink {
+  background: var(--color-brand-pink);
+  border-color: var(--color-brand-pink);
+  color: var(--color-brand-forest);
+}
+
+.btn-pink:hover { background: var(--color-brand-cream); }
+
 /* ── Cards / Panels ── */
 
 .panel,
