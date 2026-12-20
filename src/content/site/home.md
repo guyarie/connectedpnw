@@ -15,7 +15,7 @@ cta_primary_url: '#experience'
 founder_intro_heading: Hi, we’re Miri and Nina
 founder_intro_paragraphs:
   - By day, we’re therapists. Outside our clinical practice, we started ConnectEd, a coaching program that helps people move past loneliness and find more connection, joy, and possibility.
-  - We created ConnectEd because we’ve seen how hard it can be to want a relationship and feel unsure how to get there. For some people, it’s hard enough that they stop trying altogether. So we built a place where you can meet people, try something new, laugh a little, and practice building connection—with support along the way.
+  - We created ConnectEd because we’ve seen how hard it can be to want a relationship and feel unsure how to get there. For some people, it’s hard enough that they stop trying altogether. So we built a place where you can meet people, try something new, laugh a little, and practice building connection, with support along the way.
 features_heading: Skills you’ll use for life
 features_intro: From staying curious when someone surprises you, to saying what you want without overthinking it, to staying steady when things get uncomfortable, you’ll practice the skills that help relationships begin and last. Not in theory, but with real people, and with coaching feedback along the way.
 phases_heading: The ConnectEd experience

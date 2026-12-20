@@ -81,7 +81,7 @@ const dismissKey =
     try {
       dismissed = !!key && localStorage.getItem(key) === '1';
     } catch {
-      // Storage blocked — show the banner rather than hiding it.
+      // Storage blocked: show the banner rather than hiding it.
     }
 
     if (expired || dismissed) {
@@ -93,7 +93,7 @@ const dismissKey =
         try {
           if (key) localStorage.setItem(key, '1');
         } catch {
-          // Ignore — dismissed for this page view only.
+          // Ignore. Dismissed for this page view only.
         }
       });
     }

@@ -23,8 +23,8 @@ contact_commitment: "We’ll work together over approximately 5–6 months."
 contact_button_label: "Send my question"
 
 contact_sending_label: "Sending…"
-contact_error_message: "Something went wrong — please try again."
-contact_subject: "Website question — ConnectEd PNW"
+contact_error_message: "Something went wrong. Please try again."
+contact_subject: "Website question | ConnectEd PNW"
 
 cta_label: "Book a free intro Zoom"
 

@@ -14,7 +14,7 @@ rsvp_details:
   - strong: "Admission"
     text: "Free to attend. Come solo or bring a single friend."
 contact_form_action: "https://formspree.io/f/maqkzqvl"
-contact_subject: "New registration: Meet the Founders + Other Singles — December 2"
+contact_subject: "New registration: Meet the Founders + Other Singles | December 2"
 contact_button_label: "Register for the singles event"
 contact_sending_label: "Registering…"
 contact_error_message: "We couldn’t complete your registration. Please try again."

@@ -7,7 +7,7 @@ const entry = await getEntry('site', 'clinicians');
 const r = entry.data;
 ---
 
-<Base title={`${r.title} — ConnectEd PNW`} description={r.description}>
+<Base title={`${r.title} | ConnectEd PNW`} description={r.description}>
   <div class="page-hero">
     <div class="container">
       <BrandHeading eyebrow={r.kicker} heading={r.title} />
@@ -25,7 +25,7 @@ const r = entry.data;
       </div>
       <div>
         <ul class="event-perks clinician-details">
-          {r.rsvp_details?.map((item) => <li><span class="dot" aria-hidden="true"></span><span><strong>{item.strong}</strong> — {item.text}</span></li>)}
+          {r.rsvp_details?.map((item) => <li><span class="dot" aria-hidden="true"></span><span><strong>{item.strong}:</strong> {item.text}</span></li>)}
         </ul>
         <div class="panel">
           <form id="clinician-form" method="POST" action={r.contact_form_action} data-sending={r.contact_sending_label} data-error={r.contact_error_message}>

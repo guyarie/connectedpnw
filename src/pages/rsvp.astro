@@ -7,7 +7,7 @@ const rsvp = await getEntry('site', 'rsvp');
 const r = rsvp.data;
 ---
 
-<Base title={`${r.title} — ConnectEd PNW`} description={r.description}>
+<Base title={`${r.title} | ConnectEd PNW`} description={r.description}>
 
   <div class="page-hero">
     <div class="container">
@@ -26,7 +26,7 @@ const r = rsvp.data;
           {r.rsvp_details.map((item) => (
             <li>
               <span class="dot" aria-hidden="true"></span>
-              <span><strong>{item.strong}</strong> — {item.text}</span>
+              <span><strong>{item.strong}:</strong> {item.text}</span>
             </li>
           ))}
         </ul>

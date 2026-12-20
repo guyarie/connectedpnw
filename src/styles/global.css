@@ -791,7 +791,7 @@ footer {
   display: block;
 }
 
-/* Only placeholders reserve height — a real photo sizes to its own aspect
+/* Only placeholders reserve height. A real photo sizes to its own aspect
    ratio, so the box never shows filler below the image. */
 .image-slot.is-placeholder {
   display: grid;
@@ -1112,8 +1112,8 @@ footer {
   .founder-grid { grid-template-columns: 1fr; }
 
   /* The even-row track swap is `.x:nth-child(even)` (0,2,0), which outranks
-     the plain `.story` / `.phase` rules above — specificity beats the media
-     query — so those rows need collapsing at matching specificity. */
+     the plain `.story` / `.phase` rules above. Specificity beats the media
+     query, so those rows need collapsing at matching specificity. */
   .story:nth-child(even),
   .phase:nth-child(even) { grid-template-columns: 1fr; }
 

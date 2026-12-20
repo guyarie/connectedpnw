@@ -1,6 +1,6 @@
 ---
 title: "What Does \"Practice Dating\" Actually Mean?"
-description: "Practice dating isn't role-play or a script—it's real interactions in a context built for noticing, feedback, and trying again."
+description: "Practice dating isn't role-play or a script. It's real interactions in a context built for noticing, feedback, and trying again."
 date: 2026-09-21
 author: "ConnectEd PNW"
 image: "/images/blog/practice-dating.webp"
@@ -29,7 +29,7 @@ When we talk about "practice dating" at ConnectEd, we don't mean role-playing a 
 
 The interactions are real.
 
-You're spending time with another person. You're having conversations. You're deciding what you'd like to do together. You may feel comfortable, awkward, interested, uncertain, attracted, disappointed—or several of those things at once.
+You're spending time with another person. You're having conversations. You're deciding what you'd like to do together. You may feel comfortable, awkward, interested, uncertain, attracted, disappointed, or several of those things at once.
 
 That's precisely what makes the experience useful.
 
@@ -83,7 +83,7 @@ Can I let someone know me, or do I stay in the safer role of asking about them?
 
 Can I say what I want?
 
-Can I hear what the other person wants—even when it's different from what I hoped to hear?
+Can I hear what the other person wants, even when it's different from what I hoped to hear?
 
 What happens when there's an awkward moment?
 
@@ -145,7 +145,7 @@ Guided practice doesn't eliminate trial and error.
 
 It actually makes more room for it.
 
-You might try something and discover it doesn't work for you. You might receive feedback that surprises you. You may realize that something you've thought of as a weakness isn't actually a problem—or notice a pattern you hadn't been able to see before.
+You might try something and discover it doesn't work for you. You might receive feedback that surprises you. You may realize that something you've thought of as a weakness isn't actually a problem, or notice a pattern you hadn't been able to see before.
 
 The goal isn't perfect dating.
 

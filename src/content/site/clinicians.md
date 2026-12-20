@@ -19,7 +19,7 @@ rsvp_details:
   - strong: "Who"
     text: "Clinicians interested in supporting clients with dating, friendship, and relationship skills."
 contact_form_action: "https://formspree.io/f/maqkzqvl"
-contact_subject: "New registration: Meet the Founders for Clinicians — November 6"
+contact_subject: "New registration: Meet the Founders for Clinicians | November 6"
 contact_button_label: "Register for the clinician conversation"
 contact_sending_label: "Registering…"
 contact_error_message: "We couldn’t complete your registration. Please try again."
