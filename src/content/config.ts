@@ -47,7 +47,7 @@ const founderBio = z.object({
   role: z.string().optional(),
   image: z.string().optional(),
   image_alt: z.string().optional(),
-  // Short bio — a single paragraph. Use `sections` instead for a long,
+  // Short bio: a single paragraph. Use `sections` instead for a long,
   // multi-part bio with subheadings.
   bio: z.string().optional(),
   sections: z.array(founderSection).optional(),
@@ -56,7 +56,7 @@ const founderBio = z.object({
 const event = z.object({
   id: z.string().optional(), // Stable anchor for links from the homepage
   summary: z.string().optional(), // Short homepage description
-  date: z.string(), // YYYY-MM-DD — used for sorting and upcoming/past split
+  date: z.string(), // YYYY-MM-DD, used for sorting and upcoming/past split
   display_date: z.string().optional(),
   time: z.string().optional(),
   name: z.string(),
@@ -133,7 +133,7 @@ const site = defineCollection({
     timeline_heading: z.string().optional(),
     timeline_image: z.string().optional(),
     timeline_steps: z.array(card).optional(),
-    // Program phases — short form on home, long form on /how-it-works
+    // Program phases: short form on home, long form on /how-it-works
     phases_heading: z.string().optional(),
     experience_button_label: z.string().optional(),
     phases_intro: z.string().optional(),
@@ -216,7 +216,7 @@ const site = defineCollection({
     enabled: z.boolean().optional(),
     banner_image: z.string().optional(),
     banner_image_mobile: z.string().optional(),
-    banner_mobile_ratio: z.string().optional(), // e.g. '3 / 2' — shape of the mobile image
+    banner_mobile_ratio: z.string().optional(), // e.g. '3 / 2', shape of the mobile image
     banner_alt: z.string().optional(),
     banner_link_url: z.string().optional(),
     banner_dismissible: z.boolean().optional(),

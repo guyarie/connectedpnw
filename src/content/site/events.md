@@ -5,7 +5,7 @@ section_heading: "Come meet us in person"
 section_intro: "Come spend some time with us, meet other singles, or try a relationship-skills workshop. Our events are a chance to get to know each other and see what learning with us feels like."
 
 # Shown when there are no upcoming events listed.
-events_empty_note: "We don’t have any upcoming events on the calendar right now. We’d still love to meet you—book a free conversation with one of us to talk about what you’re looking for."
+events_empty_note: "We don’t have any upcoming events on the calendar right now. We’d still love to meet you. Book a free conversation with one of us to talk about what you’re looking for."
 events:
   - id: 'what-if-session-december-11'
     summary: 'A coffee meetup for therapists to meet colleagues, share referral interests, and explore ideas together.'
@@ -119,7 +119,7 @@ events:
     time: '7:00–8:30 pm'
     name: "Workshop 2: From Mutual Interest to a First Date"
     location: '14655 Bel Red Rd., Building F, Suite 203, Bellevue, WA 98007'
-    body: "Expressing romantic interest takes vulnerability—and knowing what you want matters, too. Explore your preferences and patterns, recognize mutual interest and red flags, and practice expressing your intentions authentically. Learn to take thoughtful interpersonal risks, respect your own and others’ boundaries, and suggest a first date while leaving room for an honest response. Exercises use hypothetical scenarios, with no pressure to express interest in other participants."
+    body: "Expressing romantic interest takes vulnerability, and knowing what you want matters, too. Explore your preferences and patterns, recognize mutual interest and red flags, and practice expressing your intentions authentically. Learn to take thoughtful interpersonal risks, respect your own and others’ boundaries, and suggest a first date while leaving room for an honest response. Exercises use hypothetical scenarios, with no pressure to express interest in other participants."
     perks:
       - strong: 'Doors open at 6:30 pm'
         text: 'Settle in and mingle before the workshop, which runs from 7:00 to 8:30 pm.'
@@ -134,9 +134,9 @@ events:
   - date: '2026-07-31'
     display_date: 'Thursday, July 31, 2026'
     time: ''
-    name: "Fika Seattle Launch Party — we'll see you on the rooftop!"
+    name: "Fika Seattle Launch Party: we'll see you on the rooftop!"
     location: 'Private rooftop · Belltown, Seattle · Seattle Tech Week'
-    body: "ConnectEd is popping up at the Fika Seattle launch party — a private Belltown rooftop with Space Needle views, a live DJ, a cocktail bar, and sunset over the city. Come find us at our booth and say hello. Hosted by Fika, the social membership club; 21+, and RSVP is approved individually through their page."
+    body: "ConnectEd is popping up at the Fika Seattle launch party on a private Belltown rooftop with Space Needle views, a live DJ, a cocktail bar, and sunset over the city. Come find us at our booth and say hello. Hosted by Fika, the social membership club; 21+, and RSVP is approved individually through their page."
     perks:
       - strong: 'Free Entry'
         text: "Sign up to the ConnectEd list and we'll register you for the party"
@@ -146,7 +146,7 @@ events:
         text: 'Meet us there and get 10% off the regular ConnectEd program price'
       - strong: 'Win big'
         text: 'Meet us there for a chance at a free spot in the ConnectEd program'
-    # Optional photo — put the file in public/images/ and reference it as /images/your-file.jpg
+    # Optional photo: put the file in public/images/ and reference it as /images/your-file.jpg
     image: '/images/miri-nina-fika-collage-bright-v2.jpg'
     image_alt: 'Miri and Nina, co-founders of ConnectEd, at Fika’s Seattle launch party, alongside the ConnectEd event table. Caption: celebrating new beginnings and opportunities to connect.'
     link_label: 'RSVP on Luma'

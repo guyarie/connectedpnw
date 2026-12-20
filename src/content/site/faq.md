@@ -69,7 +69,7 @@ faqs:
     answer: "There are three half-day relationship workshops, each followed by a Social Night. Workshops explore relationship goals, communication, listening, boundaries, consent, attraction, intimacy, and staying present when dating feels uncertain."
   - category: "Paired practice"
     question: "What is paired practice?"
-    answer: "Paired practice is approximately three months of real-world dating practice with a mutually selected practice partner and weekly professional coaching. You arrange activities you might enjoy on a date—such as a movie, dinner, dancing, or an evening with friends—try skills you’re learning, and reflect on those experiences in coaching. It is a learning partnership, with no expectation of romantic attraction or physical involvement."
+    answer: "Paired practice is approximately three months of real-world dating practice with a mutually selected practice partner and weekly professional coaching. You arrange activities you might enjoy on a date, such as a movie, dinner, dancing, or an evening with friends. You try skills you’re learning and reflect on those experiences in coaching. It is a learning partnership, with no expectation of romantic attraction or physical involvement."
     comparison_headings:
       - "A practice partnership is"
       - "A practice partnership isn't"
@@ -90,7 +90,7 @@ faqs:
     answer: "Feedback is introduced gradually, with care and guidance. Especially at the beginning, most feedback is explored during coaching sessions."
   - category: "Paired practice"
     question: "How many hours per week should someone expect to commit?"
-    answer: "We recommend a minimum of two hours of paired practice per week. You and your practice partner decide what works best for you. The more you practice, the more experience you bring to coaching—and the more effective that coaching can be."
+    answer: "We recommend a minimum of two hours of paired practice per week. You and your practice partner decide what works best for you. The more you practice, the more experience you bring to coaching, and the more effective that coaching can be."
   - category: "Paired practice"
     question: "Where does paired practice typically happen?"
     answer: "You and your practice partner choose activities you might enjoy on a date: seeing a movie, going out to dinner or cooking together, attending a concert or a game, going dancing, or spending time with friends. Coffee and walks are options, too. Choose experiences you both feel comfortable with. Practice takes place outside coaching sessions, giving you opportunities to try what you’re learning in everyday settings."

@@ -8,7 +8,7 @@ const contact = await getEntry('site', 'contact');
 const c = contact.data;
 ---
 
-<Base title={`${c.title} — ConnectEd PNW`} description={c.description}>
+<Base title={`${c.title} | ConnectEd PNW`} description={c.description}>
 
   <div class="page-hero">
     <div class="container">
@@ -141,7 +141,7 @@ const c = contact.data;
     // With explicit consent only, dual submit: Formspree emails the founders the full submission (incl. the
     // message); MailerLite adds the subscriber to the interest list group so the
     // nurture sequence starts. The message field is deliberately NOT sent to
-    // MailerLite — it may contain personal detail that belongs in the founders'
+    // MailerLite: it may contain personal detail that belongs in the founders'
     // inbox, not in an ESP profile.
     const submits: Promise<Response>[] = [
       fetch(form.action, {

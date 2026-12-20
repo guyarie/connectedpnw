@@ -20,7 +20,7 @@ No wonder first dates can feel exhausting.
 
 It's easy to approach dating as though the goal is to make a good impression.
 
-Of course, we all want to be liked. But when too much attention goes toward *How am I doing?*, something important gets lost: curiosity about the other person—and about what is actually happening between you.
+Of course, we all want to be liked. But when too much attention goes toward *How am I doing?*, something important gets lost: curiosity about the other person and about what is actually happening between you.
 
 A date isn't a job interview. There isn't one person evaluating another.
 
@@ -51,7 +51,7 @@ Then the two of you create something together.
 
 That means a conversation that doesn't flow isn't necessarily evidence that either person "failed." It may simply tell you something about this particular interaction.
 
-At the same time, noticing patterns can be valuable. If conversations repeatedly stall, if you rarely express interest even when you feel it, or if you become so focused on being liked that you have trouble noticing whether you like the other person, those are things you can learn about—and practice doing differently.
+At the same time, noticing patterns can be valuable. If conversations repeatedly stall, if you rarely express interest even when you feel it, or if you become so focused on being liked that you have trouble noticing whether you like the other person, those are things you can learn about and practice doing differently.
 
 ## Awkwardness Isn't the Opposite of Connection
 

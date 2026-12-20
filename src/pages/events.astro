@@ -13,7 +13,7 @@ const upcoming = all.filter((ev) => isUpcoming(ev.date));
 const past = all.filter((ev) => !isUpcoming(ev.date)).reverse();
 ---
 
-<Base title={`${e.title} — ConnectEd PNW`} description={e.section_intro}>
+<Base title={`${e.title} | ConnectEd PNW`} description={e.section_intro}>
 
   <div class="page-hero events-page-hero">
     <div class="container">
@@ -48,7 +48,7 @@ const past = all.filter((ev) => !isUpcoming(ev.date)).reverse();
                   {ev.perks.map((perk) => (
                     <li>
                       <span class="dot" aria-hidden="true"></span>
-                      <span><strong>{perk.strong}</strong> — {perk.text}</span>
+                      <span><strong>{perk.strong}:</strong> {perk.text}</span>
                     </li>
                   ))}
                 </ul>

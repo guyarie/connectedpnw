@@ -122,7 +122,7 @@ Choose words that fit what you actually feel. You can express a small amount of 
 
 Specific, honest words give the other person something clear to respond to. A smile or friendly body language can feel encouraging, but it doesn’t tell you for certain that someone is romantically interested. You can stay curious and communicate directly.
 
-## Give attraction time—and notice how you feel
+## Give attraction time and notice how you feel
 
 Chemistry can be exciting. It’s also only one part of getting to know someone.
 
@@ -134,7 +134,7 @@ Interest can develop over time. If you feel curious and comfortable, you can cho
 
 When you’d like to see someone again, a specific invitation can make the next step easier:
 
-> “I’ve enjoyed getting to know you. Would you like to go on another date next week—maybe coffee on Saturday?”
+> “I’ve enjoyed getting to know you. Would you like to go on another date next week, maybe coffee on Saturday?”
 
 You’ve said what you’d like and offered a plan they can respond to. Give them room to say yes, suggest something else, or decline.
 
@@ -142,7 +142,7 @@ If they’re interested but Saturday doesn’t work, you can ask:
 
 > “Would another day work better for you?”
 
-If their answer stays uncertain—“Maybe, I’m pretty busy”—you can leave the next step with them:
+If their answer stays uncertain, such as “Maybe, I’m pretty busy,” you can leave the next step with them:
 
 > “Okay. If you’d like to meet again, feel free to suggest a time.”
 
