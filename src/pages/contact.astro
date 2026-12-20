@@ -1,5 +1,6 @@
 ---
 import BrandHeading from '../components/BrandHeading.astro';
+import FoundingCohortCall from '../components/FoundingCohortCall.astro';
 import Base from '../layouts/Base.astro';
 import { getEntry } from 'astro:content';
 
@@ -12,125 +13,120 @@ const c = contact.data;
   <div class="page-hero">
     <div class="container">
       <BrandHeading eyebrow={c.kicker} heading={c.section_heading} />
-      <div class="page-intro" style="margin-bottom:0;">
+      <div class="page-intro contact-intro">
 
         {c.section_intro && c.section_intro.trim().split(/\n\s*\n/).map((paragraph, index, paragraphs) => (<p class="lead" style={index === paragraphs.length - 1 ? "margin-bottom:0;" : undefined}>{paragraph}</p>))}
+        <div class="actions">
+          <a class="btn btn-primary" href={c.contact_redirect_url}>{c.cta_label}</a>
+        </div>
       </div>
     </div>
   </div>
 
   <section>
-    <div class="container" style="max-width:640px;">
-      <div id="schedule" class="cta-band">
-        <a class="btn btn-primary" href={c.contact_redirect_url}>{c.cta_label}</a>
-        <p class="call-note">{c.scheduling_note}</p>
-        {c.contact_phone ? <p>{c.scheduling_fallback} <a href={`tel:${c.contact_phone.replace(/[^\d+]/g, '')}`}>{c.contact_phone}</a></p> : c.scheduling_fallback_no_phone && <p>{c.scheduling_fallback_no_phone}</p>}
-        <a class="btn btn-secondary" href="/events">{c.events_cta_label}</a>
-      </div>
-      {c.contact_program_details && <p>{c.contact_program_details}</p>}
-      {c.contact_commitment && <p><strong>{c.contact_commitment}</strong></p>}
-      <details class="optional-question" id="questions">
-        <summary>{c.form_heading}</summary>
+    <div class="container">
+      {c.contact_program_details && <p class="contact-program-details">{c.contact_program_details}</p>}
+      <section class="question-section" id="questions" aria-labelledby="questions-heading">
+        <h2 id="questions-heading">{c.form_heading}</h2>
         <p>{c.form_intro}</p>
-      <div class="panel">
-        <form
-          id="contact-form"
-          method="POST"
-          action={c.contact_form_action ?? '#'}
-          data-mailerlite={c.mailerlite_form_action ?? ''}
-          data-success={c.contact_success_message}
-          data-sending={c.contact_sending_label}
-          data-error={c.contact_error_message}
-        >
-          <input type="hidden" name="_subject" value={c.contact_subject} />
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+        <div class="panel">
+          <form
+            id="contact-form"
+            method="POST"
+            action={c.contact_form_action ?? '#'}
+            data-mailerlite={c.mailerlite_form_action ?? ''}
+            data-success={c.contact_success_message}
+            data-sending={c.contact_sending_label}
+            data-error={c.contact_error_message}
+          >
+            <input type="hidden" name="_subject" value={c.contact_subject} />
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
 
-          <div style="display:grid;gap:var(--space-5);">
+            <div style="display:grid;gap:var(--space-5);">
 
-            <div class="form-grid">
-              <div class="form-field">
-                <label for="first_name">First name</label>
-                <input type="text" id="first_name" name="first_name" autocomplete="given-name" required />
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="first_name">First name</label>
+                  <input type="text" id="first_name" name="first_name" autocomplete="given-name" required />
+                </div>
+                <div class="form-field">
+                  <label for="last_name">{c.form_last_name_label}</label>
+                  <input type="text" id="last_name" name="last_name" autocomplete="family-name" />
+                </div>
               </div>
+
               <div class="form-field">
-                <label for="last_name">{c.form_last_name_label}</label>
-                <input type="text" id="last_name" name="last_name" autocomplete="family-name" />
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required />
               </div>
+
+              <div class="form-field">
+                <label for="phone">{c.form_phone_label}</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" />
+              </div>
+
+              <div class="form-field">
+                <label for="instagram">Instagram handle <span class="muted">(optional)</span></label>
+                <input
+                  type="text"
+                  id="instagram"
+                  name="instagram"
+                  autocomplete="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  placeholder="@yourhandle"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="hear_about">How did you hear about ConnectEd PNW?</label>
+                <select id="hear_about" name="hear_about">
+                  <option value="">Select one…</option>
+                  <option value="friend">Friend or colleague</option>
+                  <option value="therapist">Therapist or coach</option>
+                  <option value="social">Social media</option>
+                  <option value="search">Web search</option>
+                  <option value="perks-at-work">Perks at Work</option>
+                  <option value="event">Event</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="message">{c.form_message_label}</label>
+                <textarea id="message" name="message" required></textarea>
+              </div>
+
+              <label class="form-consent"><input type="checkbox" name="marketing_consent" value="yes" /> <span>{c.marketing_consent_label}</span></label>
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                {c.contact_button_label}
+              </button>
+
             </div>
+          </form>
+          <p id="contact-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+        </div>
 
-            <div class="form-field">
-              <label for="email">Email address</label>
-              <input type="email" id="email" name="email" autocomplete="email" required />
-            </div>
-
-            <div class="form-field">
-              <label for="phone">{c.form_phone_label}</label>
-              <input type="tel" id="phone" name="phone" autocomplete="tel" />
-            </div>
-
-            <div class="form-field">
-              <label for="instagram">Instagram handle <span class="muted">(optional)</span></label>
-              <input
-                type="text"
-                id="instagram"
-                name="instagram"
-                autocomplete="off"
-                autocapitalize="none"
-                spellcheck="false"
-                placeholder="@yourhandle"
-              />
-            </div>
-
-            <div class="form-field">
-              <label for="hear_about">How did you hear about ConnectEd PNW?</label>
-              <select id="hear_about" name="hear_about">
-                <option value="">Select one…</option>
-                <option value="friend">Friend or colleague</option>
-                <option value="therapist">Therapist or coach</option>
-                <option value="social">Social media</option>
-                <option value="search">Web search</option>
-                <option value="other">Other</option>
-              </select>
-            </div>
-
-            <div class="form-field">
-              <label for="message">{c.form_message_label}</label>
-              <textarea id="message" name="message" required></textarea>
-            </div>
-
-            <label class="form-consent"><input type="checkbox" name="marketing_consent" value="yes" /> <span>{c.marketing_consent_label}</span></label>
-            <button type="submit" class="btn btn-primary" style="width:100%;">
-              {c.contact_button_label}
-            </button>
-
-          </div>
-        </form>
-        <p id="contact-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+        {c.contact_note && (
+          <p class="muted" style="font-size:var(--text-sm);margin-top:var(--space-5);text-align:center;">
+            {c.contact_note}
+          </p>
+        )}
+      </section>
+      <div class="program-value" id="schedule">
+        <FoundingCohortCall founder="Miri">
+          <p class="call-note">{c.scheduling_note}</p>
+          {c.contact_phone ? (
+            <p>{c.scheduling_fallback} <a class="scheduling-phone" href={`tel:${c.contact_phone.replace(/[^\d+]/g, '')}`}>{c.contact_phone}</a>.</p>
+          ) : c.scheduling_fallback_no_phone && <p>{c.scheduling_fallback_no_phone}</p>}
+        </FoundingCohortCall>
       </div>
-
-      {c.contact_note && (
-        <p class="muted" style="font-size:var(--text-sm);margin-top:var(--space-5);text-align:center;">
-          {c.contact_note}
-        </p>
-      )}
-      </details>
     </div>
   </section>
 
 </Base>
 
 <script>
-  const questionForm = document.querySelector<HTMLDetailsElement>('details#questions');
-  const openQuestionForm = () => {
-    if (location.hash !== '#questions' || !questionForm) return;
-    questionForm.open = true;
-    questionForm.scrollIntoView({ block: 'start' });
-  };
-
-  openQuestionForm();
-  window.addEventListener('hashchange', openQuestionForm);
-  window.addEventListener('pageshow', openQuestionForm);
-
   const form = document.getElementById('contact-form') as HTMLFormElement;
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -188,3 +184,11 @@ const c = contact.data;
     if (formDelivered) form.reset();
   });
 </script>
+
+<style>
+  .contact-intro, .contact-intro .lead { max-width: none; }
+  .contact-intro { margin-bottom: 0; }
+  .contact-intro > .actions { justify-content: center; }
+  .question-section { margin-top: var(--space-8); padding: 0; }
+  .scheduling-phone { white-space: nowrap; }
+</style>

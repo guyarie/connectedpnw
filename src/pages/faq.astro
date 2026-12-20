@@ -15,7 +15,7 @@ const categories = [...new Set((f.faqs ?? []).map(item => item.category ?? ''))]
   <div class="page-hero">
     <div class="container">
       <BrandHeading eyebrow={f.kicker} heading={f.section_heading} />
-      <div class="page-intro" style="margin-bottom:0;">
+      <div class="page-intro faq-intro" style="margin-bottom:0;">
         {f.section_intro && <p class="lead" style="margin-bottom:0;">{f.section_intro}</p>}
         <BookingAction />
       </div>
@@ -47,15 +47,20 @@ const categories = [...new Set((f.faqs ?? []).map(item => item.category ?? ''))]
           ))}
         </div></div>))}</>
       )}
-      <div class="program-value"><FoundingCohortCall founder="Nina" /></div>
       {f.actions && (
-        <div class="actions" style="margin-top:var(--space-10);">
+        <div class="actions faq-actions">
           {f.actions.map((a) => (
             <a class={`btn btn-${a.style ?? 'secondary'}`} href={a.url}>{a.label}</a>
           ))}
         </div>
       )}
+      <div class="program-value"><FoundingCohortCall founder="Nina" /></div>
     </div>
   </section>
 
 </Base>
+
+<style>
+  .faq-intro, .faq-intro .lead { max-width: none; }
+  .faq-actions { justify-content: center; }
+</style>

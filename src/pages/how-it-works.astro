@@ -46,7 +46,7 @@ const phases = how.phases ?? [];
                   {(phase.detail ?? [phase.body]).map((paragraph) => <p>{paragraph}</p>)}
                   {phase.list?.length > 0 && (
                     <>
-                      {phase.list_heading && <h3>{phase.list_heading}</h3>}
+                      {phase.list_heading && <h3 class="experience-list-heading">{phase.list_heading}</h3>}
                       <ul class="phase-list">
                         {phase.list.map((item) => <li>{item}</li>)}
                       </ul>
@@ -62,7 +62,7 @@ const phases = how.phases ?? [];
       </ol>
 
       <div class="program-value pricing-link" id="program-investment">
-        <p><em>Now enrolling our founding spring cohort for singles 26+</em></p>
+        <p><em>Now enrolling our founding Spring cohort for singles 26+</em></p>
         <a class="btn btn-secondary pink-outline" href="/pricing/">See what’s included and what it costs</a>
       </div>
 
@@ -112,6 +112,7 @@ const phases = how.phases ?? [];
     gap: clamp(1rem, 4vw, 3rem);
   }
   .step-content h3 { font-size: 1.125rem; }
+  .step-content .experience-list-heading { margin-top: 1.5rem; }
   .coaching-row { margin-top: clamp(1rem, 4vw, 3rem); }
   .step-note { margin-top: 1rem; }
   .pricing-link, .page-actions { text-align: center; }
